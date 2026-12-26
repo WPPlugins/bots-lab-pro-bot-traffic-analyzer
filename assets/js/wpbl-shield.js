@@ -124,10 +124,11 @@
 			S.on(sec, 'click', '[data-r]', function () { load(sec, 1); });
 			S.on(sec, 'click', '[data-vid]', function (e, t) { visitor(t.dataset.vid); });
 			S.on(sec, 'click', '[data-hidecache]', function () { try { localStorage.setItem('wpbl_cache_note', '1'); } catch (e) {} var n = sec.querySelector('[data-cachenote]'); if (n) n.remove(); });
+			sec.refreshThreats = S.dashboardThreats && S.dashboardThreats(sec);
 			load(sec);
 			S.poll(function () { if (S.current() === 'overview') load(sec); }, 60000);
 		},
-		show: function (sec) { load(sec); }
+		show: function (sec) { if (sec.refreshThreats) sec.refreshThreats(); load(sec); }
 	});
 	function delta(cur, prev, goodUp) {
 		cur = +cur || 0; prev = +prev || 0;
@@ -443,7 +444,7 @@
 	}
 
 	/* ---- Autopilot ---- */
-	function proLink(label) { return '<a class="wpbl-btn grad" href="https://wp-store.net/bots-lab-pro-anti-bot-protection" target="_blank" rel="noopener noreferrer">' + ic('lock') + esc(label) + '</a>'; }
+	function proLink(label) { return '<a class="wpbl-btn grad" href="' + esc(D.free.url) + '" target="_blank" rel="noopener noreferrer">' + ic('lock') + esc(label) + '</a>'; }
 	function apCard() {
 		return '<div class="wpbl-ap off"><div class="wpbl-ap-ico">' + ic('zap') + '</div><div class="wpbl-ap-txt"><h3>' + T('Piloto automático') + ' <span class="wpbl-badge outline">PRO</span></h3><p>' + T('Protección automática disponible en el plugin Pro independiente.') + '</p></div><div class="wpbl-ap-act">' + proLink(T('Ver Pro')) + '</div></div>';
 	}

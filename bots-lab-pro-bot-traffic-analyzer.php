@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Bots Lab Pro - Bot Traffic Analyzer
- * Plugin URI:        https://wp-store.net/bots-lab-pro-anti-bot-protection
+ * Plugin URI:        https://wp-store.net/bots-lab-pro-anti-bot-protection/
  * Description:       Análisis completo de los bots que visitan tu web: cuántos son, quiénes son y lo peligrosos que son, con verificación opcional de buscadores y monitor del servidor. Para bloquearlos, Bots Lab Pro. Por WP Pro Lab.
- * Version:           2.3.30
+ * Version:           2.3.31
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            WP Pro Lab
@@ -16,9 +16,9 @@
 defined( 'ABSPATH' ) || exit;
 
 define( 'WPBL_FREE', true );
-define( 'WPBL_PRO_URL', 'https://wp-store.net/bots-lab-pro-anti-bot-protection' );
-define( 'WPBL_VERSION', '2.3.30' );
-define( 'WPBL_FREE_VERSION', '2.3.30' );
+define( 'WPBL_PRO_URL', 'https://wp-store.net/bots-lab-pro-anti-bot-protection/' );
+define( 'WPBL_VERSION', '2.3.31' );
+define( 'WPBL_FREE_VERSION', '2.3.31' );
 define( 'WPBL_DB_VERSION', '2.5.0' );
 define( 'WPBL_PLUGIN_FILE', __FILE__ );
 define( 'WPBL_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );

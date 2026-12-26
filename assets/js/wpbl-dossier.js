@@ -64,7 +64,7 @@
 	var GORDER = ['attack', 'spam', 'scrape', 'noise'];
 
 	S.route('dossier', {
-		init: function (sec) {
+		init: function (sec, params) {
 			sec.innerHTML = '<div class="wpbl-dx-head"><div class="wpbl-dx-title"><span class="wpbl-dx-badge">' + ic('target') + '</span><div><h2>' + T('Expedientes de amenazas') + '</h2><p>' + T('Todo lo que hacen en tu web los bots peligrosos: cuántas veces entran, cuánto tiempo se quedan, qué páginas visitan y qué intentan, explicado paso a paso.') + '</p></div></div>' +
 				'<div class="wpbl-row wpbl-gap-s">' + H.seg('period', [['24h', T('24 h')], ['7d', T('7 días')], ['30d', T('30 días')]], st.period) + '<button class="wpbl-btn" data-reload>' + ic('refresh') + T('Actualizar') + '</button></div></div><div data-body><div class="wpbl-skeleton"><i></i><i></i><i></i></div></div>';
 			S.bindSeg(sec, 'period', function (v) { st.period = v; load(sec); });
@@ -74,27 +74,38 @@
 			S.on(sec, 'click', '[data-dact]', function (e, b) { e.stopPropagation(); var v = find(+b.dataset.dact); if (v) S.actions(v, function () { load(sec); }); });
 			S.on(sec, 'click', '.wpbl-dx-card', function (e, c) { if (!e.target.closest('button, a')) open(+c.dataset.id); });
 			S.on(sec, 'click', '[data-gofilter]', function (e, b) { var f = sec.querySelector('[data-dfilter] button[data-v="' + b.dataset.gofilter + '"]'); if (f) { f.click(); sec.querySelector('[data-cards]').scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
-			load(sec);
+			load(sec, params);
 		},
-		show: function (sec) { load(sec); }
+		show: function (sec, params) { load(sec, params); }
 	});
 
 	function find(id) { return st.data && st.data.bots.filter(function (b) { return +b.id === id; })[0]; }
-	function load(sec) { S.api('dossier', { period: st.period }).then(function (r) { st.data = r; render(sec, r); }).catch(function () {}); }
+	var requestId = 0;
+	function load(sec, params) {
+		var id = ++requestId, filter = params && params.dashboardFilter;
+		if (filter) {
+			st.period = '7d';
+			st.filter = filter;
+			sec.querySelectorAll('[data-seg="period"] button').forEach(function (b) { b.classList.toggle('is-active', b.dataset.v === st.period); });
+		}
+		S.api('dossier', { period: st.period }).then(function (r) {
+			if (id !== requestId) return;
+			st.data = r;
+			render(sec, r);
+			var cards = sec.querySelector('[data-cards]');
+			if (filter && cards && S.current() === 'dossier') cards.scrollIntoView({ block: 'start' });
+		}).catch(function () {});
+	}
 	function icoKpi(icon, tone, label, value, sub) { return '<div class="wpbl-dx-kpi tone-' + tone + '"><span class="wpbl-dx-kpi-ico">' + ic(icon) + '</span><div><span>' + esc(label) + '</span><b>' + value + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</div></div>'; }
 
-	function render(sec, r) {
-		var body = sec.querySelector('[data-body]'), t = r.totals;
-		if (!r.bots.length) {
-			body.innerHTML = '<div class="wpbl-dx-empty">' + ic('shieldCheck') + '<h3>' + T('Ningún bot peligroso en este periodo') + '</h3><p>' + T('Cuando un bot con riesgo alto o un buscador falso visite tu web, aquí verás todo lo que hace.') + '</p></div>';
-			return;
-		}
+	function threatHero(r) {
+		var t = r.totals;
 		var exposed = t.hits ? Math.round((t.hits - t.blocked) / t.hits * 100) : 0;
 		var ecol = exposed > 50 ? '#ef4444' : exposed > 10 ? '#f59e0b' : '#22c55e';
 		var monitor = r.mode !== 'protect';
 
 		/* Hero */
-		var h = '<div class="wpbl-dx-hero">' +
+		return '<div class="wpbl-dx-hero">' +
 			'<div class="wpbl-dx-expo">' + ring(exposed, 150, ecol, exposed + '%') + '<div class="wpbl-dx-expo-l"><b>' + T('Exposición') + '</b><span>' + T('de su tráfico entra sin bloquear') + '</span></div></div>' +
 			'<div class="wpbl-dx-hero-main"><div class="wpbl-dx-tag"><i></i>' + T('Informe de amenazas') + ' · ' + esc(PERIOD[r.period]) + '</div>' +
 			'<p class="wpbl-dx-lead">' + T('En') + ' ' + esc(PERIOD[r.period]) + ', <b>' + F.num(t.bots) + ' ' + (t.bots === 1 ? T('bot peligroso') : T('bots peligrosos')) + '</b> ' + T('entraron') + ' <b>' + F.num(t.hits) + ' ' + T('veces') + '</b> ' + T('en tu web, pasaron') + ' <b>' + dur(t.time) + '</b> ' + T('dentro y visitaron') + ' <b>' + F.num(t.pages) + ' ' + T('páginas') + '</b>.</p>' +
@@ -110,6 +121,37 @@
 			icoKpi('cpu', 'violet', T('Servidor consumido'), dur(t.rt / 1000), T('tiempo de CPU para atenderlos')) +
 			'</div></div>';
 
+	}
+
+	S.dashboardThreats = function (sec) {
+		var panel = document.createElement('div'), pending = false;
+		panel.style.marginBottom = '16px';
+		panel.innerHTML = '<div class="wpbl-skeleton"><i></i><i></i></div>';
+		sec.prepend(panel);
+		function refresh() {
+			if (pending) return;
+			pending = true;
+			S.api('dossier', { period: '7d' }, { silent: true }).then(function (r) {
+				panel.innerHTML = r.bots.length ? threatHero(r) : '<div class="wpbl-dx-empty">' + ic('shieldCheck') + '<h3>' + T('Ningún bot peligroso en este periodo') + '</h3><p>' + T('Cuando un bot con riesgo alto o un buscador falso visite tu web, aquí verás todo lo que hace.') + '</p></div>';
+				panel.hidden = false;
+			}).catch(function () { panel.hidden = true; }).then(function () { pending = false; });
+		}
+		S.on(panel, 'click', '[data-gofilter]', function (e, b) {
+			S.go('dossier', { dashboardFilter: b.dataset.gofilter });
+		});
+		S.on(sec, 'click', '[data-r]', refresh);
+		S.poll(function () { if (S.current() === 'overview') refresh(); }, 60000);
+		refresh();
+		return refresh;
+	};
+
+	function render(sec, r) {
+		var body = sec.querySelector('[data-body]'), t = r.totals;
+		if (!r.bots.length) {
+			body.innerHTML = '<div class="wpbl-dx-empty">' + ic('shieldCheck') + '<h3>' + T('Ningún bot peligroso en este periodo') + '</h3><p>' + T('Cuando un bot con riesgo alto o un buscador falso visite tu web, aquí verás todo lo que hace.') + '</p></div>';
+			return;
+		}
+		var h = threatHero(r);
 		/* What they do */
 		var beh = Object.keys(r.behaviour).filter(function (k) { return r.behaviour[k] > 0; });
 		var total = beh.reduce(function (a, k) { return a + r.behaviour[k]; }, 0) || 1;

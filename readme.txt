@@ -4,7 +4,7 @@ Tags: bots, security, bot analyzer, bad bots, server monitor
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.30
+Stable tag: 2.3.31
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,29 +12,261 @@ See which bots visit your WordPress site and how dangerous they are: full analys
 
 == Description ==
 
-Bots Lab Pro - Bot Traffic Analyzer analyses every visit to your site with the same engine as Bots Lab Pro and shows it in the same panel:
+The free edition analyzes traffic. The description below covers the full version.
 
-* Total visitors, bots and humans, by category (search engines, AI crawlers, SEO tools, scrapers, scanners…).
-* Risk score of every visitor and the signals behind it.
-* Optional search engine verification by forward-confirmed reverse DNS (off by default) to detect fake Googlebots.
-* Threat control with a real protection score and the threats found on your site.
-* Live traffic, visitors, rules evaluated in simulation (what would have been blocked), access-log analysis and server monitor.
-* AI crawlers: which AI companies read your site, what for and which content they take.
-* Coordinated attacks: IPs acting together grouped into one campaign, with the reasons.
-* WooCommerce: price checks, catalogue copying, coupon testing, automated checkouts and cart abuse detected.
-* Full detail of every visitor: IP, user agent, network, pages, sessions and request log.
-* Read-only analytical summaries and informational previews of commercial modules (threat intelligence, reports and alerts, agency dashboard, early protection, server rules, privacy tools and tests), so you can see exactly what you get.
-* Informational cards describe the separately distributed commercial plugin and link to its website. No commercial protection action is implemented by this analyzer.
+[Full version](https://wp-store.net/bots-lab-pro-anti-bot-protection/) | [Live demo](https://wp-store.net/bot-shield-demo/) | [Screenshots](https://wordpress.org/plugins/bots-lab-pro-bot-traffic-analyzer/#screenshots)
 
-The free version only analyses: it never blocks, challenges or slows down any visitor, and it never enforces simulated protection decisions. It stores analytical data locally.
+= Intelligent Bot Detection & Advanced Firewall Protection =
 
-= Bots Lab Pro =
+Bots Lab Pro is an intelligent application-level firewall designed to identify, analyze and protect your WordPress website from malicious automated traffic.
 
-Everything the free version shows, plus the protection: blocking before your theme and other plugins run (or, with the optional early protection, before regular plugins load), autopilot, 20+ firewall rules, IP/network/country lists, emergency mode, AI crawler policies, WooCommerce anti-fraud, branded PDF reports, Telegram alerts, agency dashboard, GDPR tools and exports.
+Unlike traditional security solutions that rely primarily on IP blocklists, Bots Lab Pro analyzes visitor behavior, request patterns, browser information, access activity and multiple risk signals to identify suspicious visitors and distinguish legitimate users from malicious bots.
 
-https://wp-store.net/bots-lab-pro-anti-bot-protection
+Every visitor receives a risk score based on the signals detected, allowing you to understand exactly who is accessing your website, what they are doing and how dangerous their activity may be.
 
-The analyzer is independently functional and stores its own analytical data.
+The firewall works directly inside WordPress and complements Cloudflare and other external security solutions.
+
+= Complete Visitor Analysis & Real-Time Traffic Monitoring =
+
+Monitor every visitor accessing your website, including humans, search engines, AI crawlers, SEO tools, scrapers, scanners and other automated agents.
+
+* Real-time visitor and traffic monitoring.
+* Detailed visitor profiles, sessions and browsing activity.
+* Risk scores and explanations of detected suspicious behavior.
+* Country identification and IP address analysis.
+* Individual bot resource consumption and server impact.
+* Live traffic updates and historical activity.
+* Detailed bot dossiers with visits, duration, pages accessed and individual requests.
+* Identification of the most frequently attacked pages and resources.
+* Investigation tools for suspicious visitors and attacking networks.
+
+Understand not only which bots visit your website, but also what they do, how frequently they return and which resources they consume.
+
+= Advanced Firewall Rules & Automated Protection =
+
+Take complete control of incoming traffic with an advanced firewall engine featuring more than 20 built-in protection rules and the ability to create your own custom rules.
+
+Choose how Bots Lab Pro handles suspicious visitors according to their behavior, risk level, IP address, country, request patterns and other detection signals.
+
+Available protection actions include:
+
+* Allow legitimate visitors and trusted traffic.
+* Block malicious IP addresses and visitors.
+* JavaScript challenges to verify suspicious traffic.
+* Throttle excessive requests with HTTP 429 responses.
+* Apply temporary bans against persistent attackers.
+* Manage individual IP addresses, IP ranges and networks.
+* Create custom rules and protection conditions.
+* Test rules against real traffic before activation.
+* Duplicate rules and use predefined templates.
+* Monitor mode to evaluate protection without blocking visitors.
+
+The advanced rule simulator provides false-positive statistics and a safety mechanism that automatically disables newly created rules if they begin blocking legitimate traffic.
+
+= Automatic Threat Protection & Autopilot =
+
+Activate Autopilot to let Bots Lab Pro manage threats automatically without requiring constant manual intervention.
+
+The system can automatically activate recommended protection settings, apply risk-based blocking, identify attacking networks and periodically review suspicious activity.
+
+Features include:
+
+* Automatic protection based on visitor risk scores.
+* Automatic blocking of high-risk visitors.
+* Detection and blocking of coordinated attacking networks.
+* Periodic threat reviews and automated security checks.
+* Protection decision history with supporting evidence.
+* Bulk undo of automatic protection decisions.
+* Automatic email notifications about detected and blocked threats.
+* One-click protection management.
+
+You can also investigate suspicious visitors individually, monitor their activity or apply targeted protection directly from their visitor dossiers.
+
+= AI Crawler Detection & Management =
+
+Understand how artificial intelligence companies access and consume your website content.
+
+Bots Lab Pro identifies AI crawlers by company and purpose, helping you distinguish between crawlers used for AI training, search engines, assistants and data collection.
+
+Analyze activity from major AI platforms and control how their crawlers interact with your website.
+
+* AI crawler identification by company and purpose.
+* Detection of GPTBot, ClaudeBot, PerplexityBot and other AI crawlers.
+* Individual crawler policies and access controls.
+* Allow, limit or block AI crawlers.
+* Configurable request limits for individual crawlers.
+* AI crawler activity and content consumption analysis.
+* AI referral traffic monitoring.
+* Comparison between content consumed and traffic generated.
+* Estimated server resource costs associated with AI crawlers.
+* Automatic updates to the public AI crawler catalog.
+* Verification against official crawler IP lists.
+* Detection and blocking of bots impersonating legitimate AI crawlers.
+* TDMRep legal signals for text and data mining reservations.
+* noai and noimageai content signals.
+* Automatic generation of an /llms.txt file.
+* AI crawler directives published through robots.txt.
+
+Make informed decisions about which AI companies can access your content and how their automated traffic affects your website.
+
+= Advanced WooCommerce Protection & Anti-Fraud =
+
+Protect your online store against automated attacks, abusive traffic and fraudulent checkout activity.
+
+Bots Lab Pro analyzes WooCommerce activity to identify suspicious behavior affecting your catalogue, prices, searches, coupons, stock, customer accounts and checkout process.
+
+Protection includes:
+
+* Automated price scraping and excessive product requests.
+* Catalogue copying and bulk product extraction.
+* Abusive product searches and filters.
+* Automated cart creation and checkout activity.
+* Coupon testing and automated discount abuse.
+* Stock hoarding and inventory abuse.
+* Fake customer account creation.
+* Automated review and rating spam.
+* Failed payment and suspicious order analysis.
+* Card-testing attack detection.
+* Invisible honeypot traps.
+* Order velocity monitoring.
+* Disposable email detection.
+* Suspicious checkout behavior and automated submissions.
+
+The checkout anti-fraud system analyzes multiple behavioral signals and can identify suspicious payment patterns, repeated failed transactions and automated card-testing attempts.
+
+Progressive protection can slow suspicious activity, challenge repeat offenders and temporarily block persistent attacks.
+
+Legitimate customers, verified search engines, payment gateways and trusted WooCommerce integrations are taken into account to minimize false positives.
+
+= Advanced Threat Intelligence & Coordinated Attack Detection =
+
+Go beyond individual IP analysis with a complete overview of the threats targeting your website.
+
+Bots Lab Pro identifies coordinated campaigns by grouping suspicious IP addresses that share common behavior, requested URLs, user agents or network characteristics.
+
+The threat intelligence system provides:
+
+* Real-time threat and attack levels.
+* Comparison with previous monitoring periods.
+* Attack classification and behavior analysis.
+* Geographic distribution of attacks.
+* Attacking networks and IP ranges.
+* Threat activity heat maps.
+* Attack timelines and historical trends.
+* Detection of coordinated bot campaigns.
+* Campaign confidence scores and supporting evidence.
+* Bulk actions against identified attacking networks.
+* Automatic protection decision history.
+
+Understand whether your website is facing isolated suspicious visitors or coordinated automated attacks.
+
+= Professional Security Reports & Instant Alerts =
+
+Keep track of your website’s security with automatically generated reports and real-time notifications.
+
+Generate professional PDF security reports featuring your own branding and receive scheduled summaries of website activity.
+
+* Branded and white-label PDF reports.
+* Automatic weekly or monthly reports.
+* Security activity and threat summaries.
+* Attack statistics and protection results.
+* Instant Telegram notifications.
+* Alerts about attacks in progress.
+* Notifications about automatic blocking.
+* WooCommerce fraud alerts.
+* Weekly security summaries.
+* Configurable quiet hours.
+
+= Agency Dashboard & Multi-Site Management =
+
+Manage the security of multiple WordPress websites from a centralized dashboard.
+
+Bots Lab Pro includes an agency management system that allows you to connect and control 5, 50 or 100 websites from a single WordPress installation.
+
+* Centralized multi-site security overview.
+* Signed connections between websites.
+* Remote security actions.
+* Centralized threat monitoring.
+* Multi-site management and administration.
+* Agency-oriented website organization.
+
+A practical solution for WordPress agencies, developers and professionals managing multiple client websites.
+
+= Advanced Server Monitoring & Resource Optimization =
+
+Monitor your hosting environment and understand how website activity affects server performance.
+
+Bots Lab Pro tracks the main system resources and provides historical information, comparisons, forecasts and recommendations.
+
+Monitor:
+
+* RAM and memory consumption.
+* CPU usage and load average.
+* Disk space and storage.
+* MySQL connections and database performance.
+* InnoDB activity.
+* OPcache usage.
+* Network activity.
+* Top resource-consuming processes.
+* Running MySQL queries, when supported by the hosting environment.
+
+Configure individual alert thresholds for different resources, compare monitoring periods and identify potential performance problems before they affect your website.
+
+The system also includes configurable traffic sampling, separate data retention policies, storage limits and an emergency logging mode that reduces database activity during traffic floods without weakening firewall protection.
+
+Metrics unavailable from your hosting environment are clearly identified rather than presented as misleading zero values.
+
+= Advanced Protection, Privacy & Technical Tools =
+
+Bots Lab Pro also includes advanced tools designed for developers, administrators and security professionals.
+
+= Early Protection =
+
+An optional MU-plugin protection layer applies the IP blocklist before regular plugins and the theme are loaded. The normal firewall also runs at the beginning of plugin loading.
+
+= Server Rule Export =
+
+Export protection rules for:
+
+* Nginx
+* Apache
+* Cloudflare WAF
+* iptables
+
+= GDPR & Privacy Management =
+
+* Configurable IP anonymization.
+* Independent data retention settings.
+* Privacy policy information.
+* IP-based data export and erasure.
+* Individual visitor profile export and deletion.
+* Integration with WordPress personal data export and erasure tools.
+
+= Diagnostics & Compatibility =
+
+* Comprehensive component self-tests.
+* Firewall diagnostics.
+* Cloudflare and real IP detection checks.
+* Search engine verification.
+* Request simulator explaining individual firewall decisions.
+* Hosting compatibility checks.
+* Background task and logging diagnostics.
+
+= Built for WordPress. Designed for Real Protection. =
+
+Bots Lab Pro combines intelligent visitor analysis, advanced firewall technology, AI crawler management, WooCommerce security and server monitoring in a single WordPress plugin.
+
+It works alongside Cloudflare and other external security solutions, providing application-level visibility and protection that external firewalls cannot obtain from WordPress-specific activity.
+
+Protect your website, understand your traffic and take control of automated threats with Bots Lab Pro.
+
+[Full version](https://wp-store.net/bots-lab-pro-anti-bot-protection/) | [Live demo](https://wp-store.net/bot-shield-demo/) | [Screenshots](https://wordpress.org/plugins/bots-lab-pro-bot-traffic-analyzer/#screenshots)
+
+== Screenshots ==
+
+1. Dashboard with the seven-day threat report, exposure and traffic statistics.
+2. Visitor profiles with risk scores and bot identification.
+3. Live traffic with requests and firewall decisions.
 
 == External services ==
 
@@ -55,18 +287,10 @@ The optional browser signal is OFF by default (including upgrades until explicit
 
 Private log uploads and MMDB databases are stored in the plugin-specific uploads directory. Before writing private files the plugin checks direct HTTP access using harmless probe files and refuses the upload if access denial cannot be confirmed. Apache/IIS deny rules are supplied; Nginx or other servers must deny all direct web access to this directory (including temporary files). Existing files from older installations must be protected by the server as well. A failed or inconclusive check does not affect database-based traffic analysis or reading uncompressed server logs.
 
-== Screenshots ==
-
-1. Main dashboard with total visitors, bots vs humans and category breakdown.
-2. Detailed visitor profile with risk score, signals and request log.
-3. AI crawlers analysis showing which AI companies are reading the site.
-4. Coordinated attack detection with grouped IPs and campaign reasons.
-5. Live traffic view and access log analysis.
-6. Server monitor with performance metrics.
-7. Threat control panel with protection score and detected threats.
-8. WooCommerce-specific detections (price checks, cart abuse, automated checkouts).
-
 == Changelog ==
+
+= 2.3.31 =
+* Added the seven-day threat report to the dashboard and updated links and screenshots.
 
 = 2.3.30 =
 * Automatic search engine verification by DNS is now opt-in and OFF by default, also after updating. No visitor IP is queried unless an administrator enables it or presses "Verify DNS".
@@ -132,6 +356,7 @@ Private log uploads and MMDB databases are stored in the plugin-specific uploads
 * Informational protection cards instead of disabled settings fields.
 * Opt-in browser signal with endpoint enforcement and HTTPS-only remote geolocation.
 * Fail-closed checks before writing private upload files; prefer official translations.
+
 
 = 2.3.11 =
 * Removed residual commercial configuration and server export preparation.

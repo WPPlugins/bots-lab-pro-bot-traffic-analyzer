@@ -1,0 +1,8290 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Bots Lab Pro 2.3.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-07 14:46+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Bots Lab Pro está activo: ya no necesitas Bots Lab Pro - Bot Traffic Analyzer. Puedes desactivarlo; todos los datos se conservan."
+msgstr ""
+
+#, python-format
+msgid "Cada %d minutos"
+msgstr ""
+
+msgid "CRÍTICO"
+msgstr ""
+
+msgid "AVISO"
+msgstr ""
+
+msgid "Métrica"
+msgstr ""
+
+msgid "Valor"
+msgstr ""
+
+msgid "Hora"
+msgstr ""
+
+msgid "Este aviso lo ha generado Bots Lab Pro."
+msgstr ""
+
+msgid "Informe diario del servidor"
+msgstr ""
+
+msgid "Informe semanal del servidor"
+msgstr ""
+
+#, python-format
+msgid "%d núcleos"
+msgstr ""
+
+msgid "Memoria media %"
+msgstr ""
+
+msgid "Pico de memoria %"
+msgstr ""
+
+msgid "Carga media (1 min)"
+msgstr ""
+
+msgid "Pico de carga (1 min)"
+msgstr ""
+
+msgid "Disco medio"
+msgstr ""
+
+msgid "Pico de disco"
+msgstr ""
+
+#, python-format
+msgid "Basado en %d muestras. La memoria usa la RAM del contenedor o del sistema cuando está disponible; si no, la del proceso PHP."
+msgstr ""
+
+msgid "Disponible en Bots Lab Pro"
+msgstr ""
+
+msgid "Exportar datos y reglas forma parte de Bots Lab Pro."
+msgstr ""
+
+msgid "Conseguir Bots Lab Pro"
+msgstr ""
+
+msgid "Volver"
+msgstr ""
+
+msgid "Bots Lab Pro"
+msgstr ""
+
+msgid "La IP real de los visitantes no se detecta"
+msgstr ""
+
+#, python-format
+msgid "Todas las visitas llegan con la IP interna %s (tu proxy o balanceador). Bloquear esa IP bloquearía a todo el mundo."
+msgstr ""
+
+msgid "En Ajustes → Origen de la IP elige la cabecera que usa tu proxy (X-Forwarded-For o X-Real-IP) y añade su IP como proxy de confianza."
+msgstr ""
+
+msgid "Se está usando la IP del proxy, no la del visitante"
+msgstr ""
+
+#, python-format
+msgid "La IP detectada (%s) pertenece a un proxy. Todas las visitas parecerían venir del mismo sitio."
+msgstr ""
+
+msgid "En Ajustes → Origen de la IP elige \"Automático\" o la cabecera de tu proxy."
+msgstr ""
+
+msgid "La IP real se detecta correctamente"
+msgstr ""
+
+msgid "Tu IP vista por Bots Lab Pro: %1$s (origen: %2$s). Compárala con la que te muestra cualquier web de \"cuál es mi IP\"."
+msgstr ""
+
+msgid "Cloudflare detectado y bien configurado"
+msgstr ""
+
+msgid "Las visitas llegan a través de Cloudflare y se usa la IP real (CF-Connecting-IP). Bots Lab Pro y Cloudflare se complementan."
+msgstr ""
+
+msgid "Cabecera de Cloudflare desde una IP que no es de Cloudflare"
+msgstr ""
+
+msgid "Alguien envía cabeceras de Cloudflare sin pasar por Cloudflare, o tu servidor no está detrás de él. Por seguridad esa cabecera se ignora."
+msgstr ""
+
+msgid "Si usas Cloudflare, cierra tu servidor para que solo acepte conexiones de sus IPs."
+msgstr ""
+
+msgid "Cloudflare detrás de un proxy local"
+msgstr ""
+
+msgid "Cloudflare → proxy local → WordPress. Se usa CF-Connecting-IP porque el proxy es de confianza."
+msgstr ""
+
+msgid "Cloudflare detectado pero no se usa su IP"
+msgstr ""
+
+msgid "Con el origen de IP actual todas las visitas parecen venir de Cloudflare."
+msgstr ""
+
+msgid "En Ajustes → Origen de la IP elige \"Automático\" o \"Cloudflare\"."
+msgstr ""
+
+msgid "No usas Cloudflare (o no en esta petición)"
+msgstr ""
+
+msgid "Bots Lab Pro funciona sin Cloudflare. Si recibes ataques masivos, ponerlo delante filtra el tráfico antes de que llegue a tu servidor."
+msgstr ""
+
+msgid "No se pueden verificar los buscadores"
+msgstr ""
+
+msgid "Tu hosting ha deshabilitado las funciones DNS de PHP. Los buscadores quedan \"sin confirmar\": nunca se bloquean por suplantación, pero los Googlebots falsos tampoco se detectan."
+msgstr ""
+
+msgid "Pide a tu hosting que habilite dns_get_record() y gethostbynamel()."
+msgstr ""
+
+msgid "El DNS del servidor no responde ahora mismo"
+msgstr ""
+
+msgid "Mientras el DNS falle, ningún buscador se marca como falso: quedan \"sin confirmar\" y se reintenta cada 15 minutos. Tu SEO está a salvo."
+msgstr ""
+
+msgid "Google, Bing, Apple, Yandex… se verifican por DNS inverso y directo. Un fallo de DNS nunca marca a un buscador como falso."
+msgstr ""
+
+msgid "Hoy: %1$d confirmados, %2$d falsos, %3$d sin confirmar."
+msgstr ""
+
+msgid "Los buscadores se pueden verificar"
+msgstr ""
+
+msgid "Verificaciones antiguas corregidas"
+msgstr ""
+
+#, python-format
+msgid "Al actualizar se revisaron %d visitantes marcados como buscador falso sin prueba suficiente. Se han vuelto a comprobar y se deshicieron sus bloqueos automáticos."
+msgstr ""
+
+msgid "Modo SEO seguro activado"
+msgstr ""
+
+msgid "Modo SEO seguro desactivado"
+msgstr ""
+
+msgid "Buscadores verificados, robots.txt y sitemaps pasan siempre, pase lo que pase con las reglas."
+msgstr ""
+
+msgid "Una regla mal hecha podría bloquear a Google."
+msgstr ""
+
+msgid "Actívalo en Ajustes."
+msgstr ""
+
+msgid "El cortafuegos está apagado desde wp-config.php"
+msgstr ""
+
+msgid "WPBL_SHIELD_DISABLE está activo: no se filtra ni se registra nada."
+msgstr ""
+
+msgid "Quita esa línea de wp-config.php cuando quieras volver a protegerte."
+msgstr ""
+
+msgid "Protección activa"
+msgstr ""
+
+msgid "Las reglas bloquean de verdad."
+msgstr ""
+
+msgid "Solo simulando (modo Monitor)"
+msgstr ""
+
+msgid "Se registra lo que se bloquearía, pero no se bloquea a nadie."
+msgstr ""
+
+msgid "Cuando hayas revisado el tráfico, pasa a modo Protección."
+msgstr ""
+
+msgid "Cortafuegos apagado"
+msgstr ""
+
+msgid "No se filtra ni se registra nada."
+msgstr ""
+
+msgid "Bloqueo automático activado"
+msgstr ""
+
+msgid "Bloqueo automático desactivado"
+msgstr ""
+
+msgid "Las amenazas nuevas se bloquean solas y recibes un resumen por email."
+msgstr ""
+
+msgid "Las amenazas nuevas se registran, pero tienes que bloquearlas tú."
+msgstr ""
+
+msgid "Faltan las tablas de Bots Lab Pro"
+msgstr ""
+
+msgid "No se puede registrar el tráfico."
+msgstr ""
+
+msgid "Desactiva y vuelve a activar el plugin para crearlas."
+msgstr ""
+
+msgid "No se ha registrado tráfico en las últimas 6 horas"
+msgstr ""
+
+msgid "Puede que la web no tenga visitas, o que una caché de página completa sirva las páginas sin ejecutar WordPress."
+msgstr ""
+
+msgid "Las páginas servidas desde caché (LiteSpeed, Varnish, WP Rocket, Cloudflare APO…) no pasan por PHP: Bots Lab Pro no las ve. Es normal; los ataques a wp-login, xmlrpc o la API sí se ven."
+msgstr ""
+
+msgid "El registro funciona"
+msgstr ""
+
+#, python-format
+msgid "Última petición registrada hace %s."
+msgstr ""
+
+msgid "Todavía sin peticiones."
+msgstr ""
+
+msgid "Error de base de datos"
+msgstr ""
+
+msgid "Las tareas en segundo plano no se ejecutan"
+msgstr ""
+
+msgid "WP-Cron está desactivado y no hay un cron del sistema llamándolo: la verificación de buscadores, el bloqueo automático y la limpieza no corren."
+msgstr ""
+
+msgid "Configura un cron del sistema que llame a wp-cron.php cada 5 minutos."
+msgstr ""
+
+msgid "Tareas en segundo plano retrasadas"
+msgstr ""
+
+#, python-format
+msgid "La última ejecución fue hace %s. WP-Cron solo corre cuando hay visitas."
+msgstr ""
+
+msgid "En webs con poco tráfico conviene un cron del sistema cada 5 minutos."
+msgstr ""
+
+msgid "Tareas en segundo plano al día"
+msgstr ""
+
+#, python-format
+msgid "Última ejecución hace %s."
+msgstr ""
+
+msgid "Se ejecutarán en los próximos minutos."
+msgstr ""
+
+msgid "Modo de emergencia activo"
+msgstr ""
+
+msgid "Se está guardando solo una muestra mínima del tráfico para proteger la base de datos. El cortafuegos sigue bloqueando igual."
+msgstr ""
+
+msgid "Sin caché de objetos persistente"
+msgstr ""
+
+msgid "Bots Lab Pro funciona igual. Con Redis o Memcached, WordPress (y WP Bots Lab Pro) hacen menos consultas por visita."
+msgstr ""
+
+msgid "Memoria del sistema"
+msgstr ""
+
+msgid "Uso de CPU"
+msgstr ""
+
+msgid "Carga media"
+msgstr ""
+
+msgid "Disco"
+msgstr ""
+
+msgid "Estado de MySQL"
+msgstr ""
+
+msgid "Tráfico de red"
+msgstr ""
+
+msgid "Procesos del servidor"
+msgstr ""
+
+msgid "País de las visitas (sube una base GeoLite2 en Ajustes o usa Cloudflare)"
+msgstr ""
+
+msgid "Funciones limitadas por tu hosting"
+msgstr ""
+
+msgid "Tu hosting permite todas las mediciones"
+msgstr ""
+
+msgid "Memoria, CPU, disco, MySQL, OPcache, red y procesos disponibles."
+msgstr ""
+
+msgid "Estos datos aparecen como \"No disponible\", nunca como cero. El cortafuegos funciona igual."
+msgstr ""
+
+msgid "Cortafuegos de aplicación, complementario a Cloudflare"
+msgstr ""
+
+msgid "Bots Lab Pro actúa dentro de WordPress: la petición tiene que llegar a tu servidor y ejecutar PHP antes de que pueda decidir. Es muy eficaz contra bots, scrapers, fuerza bruta, escáneres y abuso de la API, y te da el detalle de cada visitante. No puede frenar ataques de saturación de conexiones (DDoS), tráfico que consume ancho de banda antes de llegar a PHP ni ataques contra el servidor web: para eso necesitas un WAF externo o un CDN como Cloudflare delante."
+msgstr ""
+
+msgid "El hosting no permite leer /proc/meminfo. Se usa la memoria de PHP como referencia."
+msgstr ""
+
+msgid "El hosting no permite leer /proc/stat."
+msgstr ""
+
+msgid "sys_getloadavg() está deshabilitada."
+msgstr ""
+
+msgid "disk_total_space() está deshabilitada o sin permisos."
+msgstr ""
+
+msgid "Tu usuario de MySQL no puede leer el estado global del servidor."
+msgstr ""
+
+msgid "Estadísticas de InnoDB no accesibles."
+msgstr ""
+
+msgid "OPcache desactivado o restringido (opcache.restrict_api)."
+msgstr ""
+
+msgid "OPcache no está instalado."
+msgstr ""
+
+msgid "El hosting no permite leer /proc/net/dev."
+msgstr ""
+
+msgid "El hosting no deja ver los procesos del servidor."
+msgstr ""
+
+msgid "El hosting no permite leer /proc/meminfo."
+msgstr ""
+
+msgid "El servidor no tiene swap."
+msgstr ""
+
+msgid "No es un contenedor con límite de memoria propio."
+msgstr ""
+
+msgid "RAM del contenedor"
+msgstr ""
+
+msgid "RAM del sistema"
+msgstr ""
+
+msgid "Memoria PHP"
+msgstr ""
+
+msgid "Memoria"
+msgstr ""
+
+msgid "Visitante no encontrado."
+msgstr ""
+
+msgid "El archivo está vacío."
+msgstr ""
+
+#, python-format
+msgid "El archivo supera el máximo de %s."
+msgstr ""
+
+msgid "Trabajo no válido."
+msgstr ""
+
+msgid "No se pudo leer el fragmento."
+msgstr ""
+
+msgid "El archivo no parece un log de texto."
+msgstr ""
+
+msgid "Tamaño máximo superado."
+msgstr ""
+
+msgid "No se pudo escribir en la carpeta de subidas."
+msgstr ""
+
+msgid "El servidor no tiene zlib para descomprimir .gz"
+msgstr ""
+
+msgid "No se puede leer ese archivo (permisos o ruta incorrecta)."
+msgstr ""
+
+msgid "Por seguridad solo se aceptan archivos de log de acceso (access.log, *.log, *.log.1, *.gz)."
+msgstr ""
+
+msgid "El archivo es demasiado grande."
+msgstr ""
+
+msgid "No se pudo copiar el archivo."
+msgstr ""
+
+msgid "Archivo vacío o ilegible."
+msgstr ""
+
+msgid "Formato no reconocido. Se admiten logs de Apache/Nginx/LiteSpeed en formato \"combined\" o \"common\"."
+msgstr ""
+
+msgid "No se puede abrir el archivo."
+msgstr ""
+
+msgid "User-Agent vacío"
+msgstr ""
+
+msgid "Navegador sin Accept-Language"
+msgstr ""
+
+msgid "Navegador sin cabecera Accept"
+msgstr ""
+
+msgid "Navegador sin Accept-Encoding"
+msgstr ""
+
+msgid "Navegador headless / automatizado"
+msgstr ""
+
+msgid "Versión de navegador obsoleta"
+msgstr ""
+
+msgid "Ruta de explotación conocida"
+msgstr ""
+
+msgid "Carga de ataque (SQLi/XSS/RCE)"
+msgstr ""
+
+msgid "HTTP/1.0 con UA de navegador"
+msgstr ""
+
+msgid "Método HTTP inusual"
+msgstr ""
+
+msgid "Se hace pasar por buscador (DNS falso)"
+msgstr ""
+
+msgid "Navegador desde IP de datacenter"
+msgstr ""
+
+msgid "navigator.webdriver activo"
+msgstr ""
+
+msgid "Ejecuta JavaScript (señal humana)"
+msgstr ""
+
+msgid "Muchos errores 404"
+msgstr ""
+
+msgid "Intentos repetidos de login"
+msgstr ""
+
+msgid "Ritmo de peticiones muy alto"
+msgstr ""
+
+msgid "No carga CSS/JS/imágenes"
+msgstr ""
+
+msgid "Navegador que lee robots.txt"
+msgstr ""
+
+msgid "Ha caído en la trampa (honeypot)"
+msgstr ""
+
+msgid "Navega sin referer"
+msgstr ""
+
+msgid "Carga recursos como un navegador"
+msgstr ""
+
+msgid "IP de proxy / VPN"
+msgstr ""
+
+msgid "Humano"
+msgstr ""
+
+msgid "Buscador"
+msgstr ""
+
+msgid "Publicidad"
+msgstr ""
+
+msgid "Redes sociales"
+msgstr ""
+
+msgid "Monitorización"
+msgstr ""
+
+msgid "Lectores RSS"
+msgstr ""
+
+msgid "IA / LLM"
+msgstr ""
+
+msgid "Herramientas SEO"
+msgstr ""
+
+msgid "Archivadores"
+msgstr ""
+
+msgid "Scripts / librerías"
+msgstr ""
+
+msgid "Bot desconocido"
+msgstr ""
+
+msgid "Escáner / ataque"
+msgstr ""
+
+msgid "Activar el escudo básico contra ataques"
+msgstr ""
+
+msgid "Escáneres, inyecciones SQL/XSS, rutas sensibles (.env, .git, backups), buscadores falsos, trampa honeypot e inundaciones de 404."
+msgstr ""
+
+msgid "%1$d de %2$d reglas activas · %3$s peticiones de ataque en 7 días"
+msgstr ""
+
+msgid "Blindar el acceso (login, XML-RPC y usuarios)"
+msgstr ""
+
+msgid "Ban automático a la fuerza bruta y oculta los nombres de usuario a los bots."
+msgstr ""
+
+#, python-format
+msgid "%s intentos de login en 7 días"
+msgstr ""
+
+msgid "Bloquear ya a los visitantes peligrosos detectados"
+msgstr ""
+
+msgid "Añade a la lista negra todas las IPs con riesgo alto o que se hacen pasar por Google. Nunca incluye buscadores verificados ni tu IP."
+msgstr ""
+
+#, python-format
+msgid "%d IPs peligrosas sin bloquear"
+msgstr ""
+
+msgid "Crear una regla fija para estas amenazas"
+msgstr ""
+
+msgid "Guarda las IPs peligrosas actuales en una regla propia (\"Amenazas del día\"), que puedes revisar, desactivar o borrar cuando quieras."
+msgstr ""
+
+#, python-format
+msgid "%d IPs"
+msgstr ""
+
+msgid "Cortar redes enteras de atacantes"
+msgstr ""
+
+msgid "Bloquea los rangos /24 desde los que atacan 3 o más IPs distintas (típico de granjas de bots)."
+msgstr ""
+
+#, python-format
+msgid "%d rangos detectados"
+msgstr ""
+
+msgid "Frenar scrapers y bots disfrazados"
+msgstr ""
+
+msgid "Desafío JavaScript a navegadores sospechosos, freno a los agresivos y bloqueo de scripts (curl, python…) y bots sin identificar. Revisa antes si usas webhooks o integraciones."
+msgstr ""
+
+msgid "%1$d de %2$d reglas activas"
+msgstr ""
+
+msgid "Bloquear crawlers de IA (opcional)"
+msgstr ""
+
+msgid "GPTBot, ClaudeBot, CCBot, Bytespider… No afecta a Google, pero dejarás de aparecer en respuestas de esas IA."
+msgstr ""
+
+#, python-format
+msgid "%s peticiones de IA en 7 días"
+msgstr ""
+
+msgid "Activar el bloqueo automático de nuevas amenazas"
+msgstr ""
+
+msgid "A partir de ahora, cada visitante peligroso que aparezca se bloquea solo, al momento, y te llega un email con el resumen. Puedes deshacer cualquier bloqueo con un clic."
+msgstr ""
+
+msgid "Desactivado"
+msgstr ""
+
+msgid "Pasar a modo Protección"
+msgstr ""
+
+msgid "Hasta ahora todo se simula. Al activarlo, las reglas bloquean de verdad. Buscadores verificados, tu IP y administradores siguen siempre permitidos."
+msgstr ""
+
+msgid "Ahora: modo monitor (simulación)"
+msgstr ""
+
+msgid "Ahora: apagado"
+msgstr ""
+
+msgid "Activo"
+msgstr ""
+
+msgid "Rastreador de IA"
+msgstr ""
+
+msgid "Desconocida"
+msgstr ""
+
+msgid "es igual a"
+msgstr ""
+
+msgid "no es igual a"
+msgstr ""
+
+msgid "contiene"
+msgstr ""
+
+msgid "no contiene"
+msgstr ""
+
+msgid "empieza por"
+msgstr ""
+
+msgid "termina en"
+msgstr ""
+
+msgid "coincide con regex"
+msgstr ""
+
+msgid "no coincide con regex"
+msgstr ""
+
+msgid "es uno de"
+msgstr ""
+
+msgid "no es ninguno de"
+msgstr ""
+
+msgid "está en rango (CIDR)"
+msgstr ""
+
+msgid "no está en rango (CIDR)"
+msgstr ""
+
+msgid "está vacío"
+msgstr ""
+
+msgid "no está vacío"
+msgstr ""
+
+msgid "es"
+msgstr ""
+
+msgid "tiene la señal"
+msgstr ""
+
+msgid "no tiene la señal"
+msgstr ""
+
+msgid "IP"
+msgstr ""
+
+msgid "País (ISO)"
+msgstr ""
+
+msgid "ASN / proveedor"
+msgstr ""
+
+msgid "Hostname (rDNS)"
+msgstr ""
+
+msgid "IP de datacenter"
+msgstr ""
+
+msgid "User-Agent"
+msgstr ""
+
+msgid "Nombre del bot"
+msgstr ""
+
+msgid "Tipo / categoría"
+msgstr ""
+
+msgid "Es un bot"
+msgstr ""
+
+msgid "Verificación DNS"
+msgstr ""
+
+msgid "Verificado"
+msgstr ""
+
+msgid "Falso"
+msgstr ""
+
+msgid "Pendiente"
+msgstr ""
+
+msgid "Sin confirmar (DNS no respondió)"
+msgstr ""
+
+msgid "No verificable"
+msgstr ""
+
+msgid "No aplica"
+msgstr ""
+
+msgid "Puntuación de riesgo"
+msgstr ""
+
+msgid "Señales detectadas"
+msgstr ""
+
+msgid "Ejecuta JavaScript"
+msgstr ""
+
+msgid "Accept-Language"
+msgstr ""
+
+msgid "Usuario conectado"
+msgstr ""
+
+msgid "Ruta (path)"
+msgstr ""
+
+msgid "Query string"
+msgstr ""
+
+msgid "URI completa"
+msgstr ""
+
+msgid "Método HTTP"
+msgstr ""
+
+msgid "Referer"
+msgstr ""
+
+msgid "Hora local (0-23)"
+msgstr ""
+
+msgid "Peticiones de la IP en 1 min"
+msgstr ""
+
+msgid "Errores 404 de la IP en 10 min"
+msgstr ""
+
+msgid "Intentos de login de la IP en 10 min"
+msgstr ""
+
+msgid "Peticiones totales del visitante"
+msgstr ""
+
+msgid "Sesiones del visitante"
+msgstr ""
+
+msgid "Permitir (y no evaluar más reglas)"
+msgstr ""
+
+msgid "Permitir"
+msgstr ""
+
+msgid "Bloquear (403)"
+msgstr ""
+
+msgid "Bloquear"
+msgstr ""
+
+msgid "Desafío JavaScript (humanos pasan)"
+msgstr ""
+
+msgid "Desafío"
+msgstr ""
+
+msgid "Frenar (429 + Retry-After)"
+msgstr ""
+
+msgid "Frenar"
+msgstr ""
+
+msgid "segundos"
+msgstr ""
+
+msgid "Bloquear y banear la IP temporalmente"
+msgstr ""
+
+msgid "Banear"
+msgstr ""
+
+msgid "minutos"
+msgstr ""
+
+msgid "Solo registrar (seguir evaluando)"
+msgstr ""
+
+msgid "Registrar"
+msgstr ""
+
+msgid "Permitir buscadores verificados"
+msgstr ""
+
+msgid "Googlebot, Bingbot, Applebot, Yandex… verificados por DNS siempre pasan. Protege tu posicionamiento."
+msgstr ""
+
+msgid "Bloquear buscadores falsos"
+msgstr ""
+
+msgid "Bots que dicen ser Googlebot/Bingbot pero su DNS no pertenece a Google/Microsoft. Son scrapers o atacantes."
+msgstr ""
+
+msgid "Bloquear escáneres de vulnerabilidades"
+msgstr ""
+
+msgid "sqlmap, Nikto, WPScan, Nuclei, Masscan, ZGrab, Acunetix y similares."
+msgstr ""
+
+msgid "Banear sondeo de rutas sensibles"
+msgstr ""
+
+msgid "Accesos a /.env, /.git, copias de wp-config, phpMyAdmin, shells PHP, backups .sql… Ban de 60 minutos."
+msgstr ""
+
+msgid "Bloquear inyecciones (SQLi, XSS, RCE, Log4Shell)"
+msgstr ""
+
+msgid "Peticiones con cargas de ataque en la URL."
+msgstr ""
+
+msgid "Banear a quien cae en la trampa (honeypot)"
+msgstr ""
+
+msgid "Un enlace invisible para personas y prohibido en robots.txt: solo lo siguen scrapers maleducados. Ban de 24 h."
+msgstr ""
+
+msgid "Bloquear métodos HTTP peligrosos"
+msgstr ""
+
+msgid "TRACE, TRACK, CONNECT, PROPFIND, DEBUG…"
+msgstr ""
+
+msgid "Frenar fuerza bruta en el login"
+msgstr ""
+
+msgid "Más de 6 intentos de login (wp-login.php o XML-RPC) en 10 minutos desde la misma IP → ban 30 min."
+msgstr ""
+
+msgid "Bloquear enumeración de autores a bots"
+msgstr ""
+
+msgid "Bots que piden ?author=N para descubrir nombres de usuario."
+msgstr ""
+
+msgid "Ocultar la lista de usuarios de la REST API"
+msgstr ""
+
+msgid "Bloquea /wp-json/wp/v2/users a visitantes no conectados (el editor sigue funcionando)."
+msgstr ""
+
+msgid "Bloquear peticiones sin User-Agent"
+msgstr ""
+
+msgid "Ningún navegador real ni buscador legítimo navega sin User-Agent."
+msgstr ""
+
+msgid "Frenar crawlers agresivos"
+msgstr ""
+
+msgid "Más de 120 peticiones/minuto desde una IP → 429 durante 60 s. El 429 es el código que los bots legítimos entienden como \"ve más despacio\" (no afecta al SEO)."
+msgstr ""
+
+msgid "Banear inundación de errores 404"
+msgstr ""
+
+msgid "Más de 30 páginas no encontradas en 10 minutos: típico de escáneres que prueban rutas."
+msgstr ""
+
+msgid "Bloquear bots de riesgo alto"
+msgstr ""
+
+msgid "Bots con puntuación de riesgo ≥ 75."
+msgstr ""
+
+msgid "Desafío a navegadores sospechosos"
+msgstr ""
+
+msgid "Parecen navegadores pero acumulan señales raras (riesgo ≥ 60). Las personas pasan el desafío en ~1 s sin hacer nada."
+msgstr ""
+
+msgid "Bloquear scripts y librerías (curl, python, Go…)"
+msgstr ""
+
+msgid "Muy eficaz contra scrapers. Revisa antes que ninguna integración tuya (webhooks, apps) use estas librerías."
+msgstr ""
+
+msgid "Bloquear bots no identificados"
+msgstr ""
+
+msgid "Bots que se declaran como tales pero no están en la base de datos de bots conocidos."
+msgstr ""
+
+msgid "Bloquear crawlers de IA"
+msgstr ""
+
+msgid "GPTBot, ClaudeBot, CCBot, Bytespider, PerplexityBot, Meta AI… No afecta a Google Search. Ten en cuenta que dejarás de aparecer en respuestas de esas IA."
+msgstr ""
+
+msgid "Frenar herramientas SEO"
+msgstr ""
+
+msgid "Ahrefs, Semrush, Majestic, Moz… a más de 20 peticiones/minuto reciben 429."
+msgstr ""
+
+msgid "Bloquear herramientas SEO de terceros"
+msgstr ""
+
+msgid "Evita que la competencia analice tus enlaces y contenido. No afecta a Google; sí a tus propias auditorías con esas herramientas."
+msgstr ""
+
+msgid "Desafío a \"navegadores\" desde datacenters"
+msgstr ""
+
+msgid "Las personas navegan desde casa o el móvil, no desde AWS/OVH/Hetzner. Requiere enriquecimiento rDNS o geolocalización."
+msgstr ""
+
+msgid "Desafío a la red Tor"
+msgstr ""
+
+msgid "Requiere Cloudflare (país T1)."
+msgstr ""
+
+msgid "La regla necesita al menos una condición."
+msgstr ""
+
+msgid "Máximo 12 condiciones por regla."
+msgstr ""
+
+msgid "Campo no válido."
+msgstr ""
+
+#, python-format
+msgid "Operador no válido para \"%s\"."
+msgstr ""
+
+#, python-format
+msgid "\"%s\" necesita un número."
+msgstr ""
+
+#, python-format
+msgid "\"%s\" necesita al menos un valor."
+msgstr ""
+
+#, python-format
+msgid "IP o rango no válido: %s"
+msgstr ""
+
+msgid "Indica al menos una IP."
+msgstr ""
+
+msgid "Expresión regular no válida."
+msgstr ""
+
+msgid "Señal no válida."
+msgstr ""
+
+#, python-format
+msgid "\"%s\" necesita un valor."
+msgstr ""
+
+#, python-format
+msgid "%1$s al %2$.1f%%"
+msgstr ""
+
+msgid "CPU"
+msgstr ""
+
+#, python-format
+msgid "CPU al %s%%"
+msgstr ""
+
+msgid "Carga por núcleo"
+msgstr ""
+
+msgid "Carga media (1 min) de %1$.2f (%2$.2f por núcleo, %3$d núcleos)"
+msgstr ""
+
+#, python-format
+msgid "Disco al %s%%"
+msgstr ""
+
+msgid "Conexiones MySQL"
+msgstr ""
+
+msgid "Conexiones MySQL: %1$d de %2$d"
+msgstr ""
+
+msgid "Swap"
+msgstr ""
+
+#, python-format
+msgid "Swap al %s%%"
+msgstr ""
+
+msgid "Sin datos todavía"
+msgstr ""
+
+msgid "Saludable"
+msgstr ""
+
+msgid "Atención"
+msgstr ""
+
+msgid "Crítico"
+msgstr ""
+
+msgid "PHP desactualizado"
+msgstr ""
+
+#, python-format
+msgid "Usas PHP %s. PHP 8.2+ es bastante más rápido y sigue recibiendo parches de seguridad."
+msgstr ""
+
+msgid "OPcache desactivado"
+msgstr ""
+
+msgid "Activar OPcache suele reducir el uso de CPU de PHP a la mitad. Pídeselo a tu hosting."
+msgstr ""
+
+msgid "OPcache casi lleno"
+msgstr ""
+
+msgid "Sube opcache.memory_consumption para evitar reinicios de caché."
+msgstr ""
+
+msgid "Redis o Memcached reducen mucho las consultas a MySQL en webs con tráfico o WooCommerce."
+msgstr ""
+
+msgid "Opciones autocargadas pesadas"
+msgstr ""
+
+#, python-format
+msgid "Se cargan %s de opciones en cada petición. Lo recomendable es menos de 800 KB."
+msgstr ""
+
+msgid "Transients caducados"
+msgstr ""
+
+#, python-format
+msgid "Hay %d transients caducados ocupando la tabla de opciones."
+msgstr ""
+
+msgid "Muchas revisiones"
+msgstr ""
+
+#, python-format
+msgid "%d revisiones. Limítalas con WP_POST_REVISIONS."
+msgstr ""
+
+msgid "Tareas cron atrasadas"
+msgstr ""
+
+#, python-format
+msgid "%d eventos llevan más de 10 minutos de retraso. Considera un cron real del sistema."
+msgstr ""
+
+msgid "Errores visibles en producción"
+msgstr ""
+
+msgid "WP_DEBUG y display_errors están activos: pueden revelar rutas e información sensible."
+msgstr ""
+
+msgid "Espacio fragmentado en la base de datos"
+msgstr ""
+
+#, python-format
+msgid "%s recuperables optimizando tablas."
+msgstr ""
+
+msgid "Metadatos huérfanos"
+msgstr ""
+
+#, python-format
+msgid "%d filas de postmeta sin entrada asociada."
+msgstr ""
+
+msgid "Sin HTTPS en el admin"
+msgstr ""
+
+msgid "La sesión no está cifrada."
+msgstr ""
+
+msgid "Bots y seguridad"
+msgstr ""
+
+msgid "Servidor"
+msgstr ""
+
+msgid "Conseguir Pro"
+msgstr ""
+
+msgid "Panel"
+msgstr ""
+
+msgid "Sin permisos."
+msgstr ""
+
+msgid "La sesión ha caducado. Recarga la página."
+msgstr ""
+
+msgid "Disponible en Bots Lab Pro."
+msgstr ""
+
+msgid "Detalle disponible en Bots Lab Pro."
+msgstr ""
+
+msgid "Ruta no válida."
+msgstr ""
+
+msgid "Tipo no válido"
+msgstr ""
+
+msgid "Fragmento no recibido. Revisa post_max_size."
+msgstr ""
+
+msgid "Análisis no encontrado."
+msgstr ""
+
+msgid "Chart error"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Menos"
+msgstr ""
+
+msgid "Más"
+msgstr ""
+
+msgid "Peticiones"
+msgstr ""
+
+msgid "El servidor rechazó el envío (archivo demasiado grande)."
+msgstr ""
+
+msgid "Respuesta no válida del servidor"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Error de red"
+msgstr ""
+
+msgid "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic"
+msgstr ""
+
+msgid "ahora"
+msgstr ""
+
+#, python-format
+msgid "hace %s"
+msgstr ""
+
+msgid "Desconocido"
+msgstr ""
+
+msgid "Red Tor"
+msgstr ""
+
+msgid "Peligroso"
+msgstr ""
+
+msgid "Sospechoso"
+msgstr ""
+
+msgid "Bajo"
+msgstr ""
+
+msgid "Seguro"
+msgstr ""
+
+msgid "DNS inverso confirmado"
+msgstr ""
+
+msgid "Dice ser un buscador pero su DNS no coincide"
+msgstr ""
+
+msgid "Verificando"
+msgstr ""
+
+msgid "El DNS no respondió. No se considera falso: se vuelve a comprobar cada 15 minutos."
+msgstr ""
+
+msgid "Sin confirmar"
+msgstr ""
+
+msgid "Este bot no publica método de verificación DNS"
+msgstr ""
+
+msgid "Permitido"
+msgstr ""
+
+msgid "Bloqueado"
+msgstr ""
+
+msgid "Baneado"
+msgstr ""
+
+msgid "Frenado"
+msgstr ""
+
+msgid "Registrado"
+msgstr ""
+
+msgid "Desafío superado"
+msgstr ""
+
+msgid "Bloquearía"
+msgstr ""
+
+msgid "Banearía"
+msgstr ""
+
+msgid "Desafiaría"
+msgstr ""
+
+msgid "Frenaría"
+msgstr ""
+
+msgid "Superado"
+msgstr ""
+
+msgid "Simulado (modo monitor)"
+msgstr ""
+
+msgid "Visitante"
+msgstr ""
+
+msgid "Ver detalles y tomar acciones"
+msgstr ""
+
+msgid "Cerrar"
+msgstr ""
+
+msgid "¿Seguro?"
+msgstr ""
+
+msgid "Cancelar"
+msgstr ""
+
+msgid "Confirmar"
+msgstr ""
+
+msgid "Error al cargar esta sección"
+msgstr ""
+
+msgid "\"] .is-active"
+msgstr ""
+
+msgid "\"] button"
+msgstr ""
+
+msgid "Copiado"
+msgstr ""
+
+msgid "Bloquea este bot con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro bloqueas, permites o vigilas a cualquier visitante con un clic. El bloqueo se aplica antes de que cargue WordPress: el bot deja de consumir tu servidor en ese mismo instante y no vuelve a entrar."
+msgstr ""
+
+msgid "Listas de bloqueo y permitidos"
+msgstr ""
+
+msgid "Con la Pro bloqueas o permites IPs, redes enteras y países, con caducidad opcional. Las listas se aplican antes de que cargue WordPress y puedes deshacer cualquier entrada con un clic."
+msgstr ""
+
+msgid "Reglas del cortafuegos"
+msgstr ""
+
+msgid "Con la Pro activas más de 20 reglas recomendadas (escáneres, fuerza bruta, scrapers, bots de IA, inundaciones de 404…) y creas las tuyas por ruta, país, red, agente o riesgo. Cada regla bloquea, frena, desafía o banea en tiempo real."
+msgstr ""
+
+msgid "Prueba tus reglas con tráfico real"
+msgstr ""
+
+msgid "Con la Pro pruebas cualquier regla contra las visitas reales de tu web antes de activarla, para ver exactamente a quién afectaría."
+msgstr ""
+
+msgid "Activa el modo Protección"
+msgstr ""
+
+msgid "Ahora Bots Lab Pro solo observa. En modo Protección, la Pro aplica tus reglas y bloquea, frena o desafía a los bots peligrosos en tiempo real, sin tocar a los buscadores verificados ni a tus visitas."
+msgstr ""
+
+msgid "Piloto automático"
+msgstr ""
+
+msgid "Con la Pro activas el piloto automático con un clic: cada amenaza nueva se bloquea en menos de 5 minutos, también las redes atacantes, y recibes un resumen semanal. Tu web sigue protegida aunque no entres en meses."
+msgstr ""
+
+msgid "Aplica cada recomendación con un clic"
+msgstr ""
+
+msgid "Con la Pro cada amenaza detectada se resuelve con un botón: bloquear las IPs peligrosas, cerrar las redes atacantes, proteger el login o frenar a los scrapers, y la puntuación sube al momento."
+msgstr ""
+
+msgid "Protección configurada en 1 minuto"
+msgstr ""
+
+msgid "Con la Pro, el asistente te deja la web protegida paso a paso, sin conocimientos técnicos: tipo de web, nivel de protección, bots de IA y avisos por email."
+msgstr ""
+
+msgid "Modo emergencia"
+msgstr ""
+
+msgid "Con la Pro, si tu web sufre un ataque masivo activas el modo emergencia: solo pasan las visitas legítimas y los buscadores verificados hasta que el ataque termina. También puede activarse solo."
+msgstr ""
+
+msgid "Configuración de la protección"
+msgstr ""
+
+msgid "Con la Pro ajustas el modo SEO seguro, la retención de datos, el bloqueo de bots de IA, los avisos por email y la protección del login."
+msgstr ""
+
+msgid "Gestión de datos y geolocalización"
+msgstr ""
+
+msgid "Con la Pro limpias los datos cuando quieras y cargas tu base de datos de geolocalización para bloquear por país y ciudad con total precisión."
+msgstr ""
+
+msgid "Alertas del servidor"
+msgstr ""
+
+msgid "Con la Pro recibes un email cuando la CPU, la memoria, el disco o la base de datos superan tus umbrales, y configuras cada alerta a tu medida."
+msgstr ""
+
+msgid "Exporta tus datos"
+msgstr ""
+
+msgid "Con la Pro exportas los visitantes, los logs analizados y tus reglas, y generas un informe listo para analizar con cualquier IA."
+msgstr ""
+
+msgid "Expulsa a este visitante con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro cierras su sesión al instante: su pase deja de valer y no puede volver a entrar durante 30 minutos. Ideal para cortar un scraper o un ataque en curso sin bloquearlo para siempre."
+msgstr ""
+
+msgid "Bloquea este visitante con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro lo añades a la lista negra con un clic: a partir de ese momento recibe un 403 antes de que cargue WordPress y deja de consumir tu servidor. Lo puedes deshacer cuando quieras."
+msgstr ""
+
+msgid "Bloqueo temporal con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro lo bloqueas durante 1 hora, 24 horas, 7 días o 30 días. Al terminar el plazo vuelve a entrar solo, sin que tengas que hacer nada."
+msgstr ""
+
+msgid "Bloquea toda su red con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro cortas el rango completo de IPs desde el que ataca (/24). Es lo más eficaz contra las granjas de bots que cambian de IP en cada visita."
+msgstr ""
+
+msgid "Investiga a este visitante con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro lo pones en seguimiento con tus notas: ves toda su actividad nueva en Control de amenazas y decides si bloquearlo cuando quieras."
+msgstr ""
+
+msgid "Lista blanca con Bots Lab Pro"
+msgstr ""
+
+msgid "Con la Pro marcas a los visitantes de confianza (tus servicios, integraciones o socios) para que ninguna regla les afecte nunca."
+msgstr ""
+
+msgid "Ve el detalle de todos los bots"
+msgstr ""
+
+msgid "La versión gratuita analiza todos los bots de tu web, pero solo muestra el detalle de los 20 más peligrosos. Con la Pro ves la IP, el agente, la red, las rutas y las sesiones de cada uno, y los bloqueas con un clic."
+msgstr ""
+
+msgid "La versión gratuita analiza tu web por completo. Para actuar sobre lo que encuentra necesitas Bots Lab Pro."
+msgstr ""
+
+msgid "Bloqueo antes de que cargue WordPress"
+msgstr ""
+
+msgid "Piloto automático: protección sin entrar"
+msgstr ""
+
+msgid "Buscadores verificados: tu SEO siempre a salvo"
+msgstr ""
+
+msgid "Reglas, listas y bloqueo por país, red o bot de IA"
+msgstr ""
+
+msgid "Detalle completo de todos los bots"
+msgstr ""
+
+msgid "Tus datos se conservan al pasar a la Pro: empieza a proteger desde el primer minuto."
+msgstr ""
+
+msgid "Seguir analizando"
+msgstr ""
+
+msgid "Bots Lab Pro - Bot Traffic Analyzer muestra el detalle de los 20 bots más peligrosos."
+msgstr ""
+
+msgid "El resto está oculto."
+msgstr ""
+
+msgid "Ver todos con Pro"
+msgstr ""
+
+msgid "Bots Lab Pro - Bot Traffic Analyzer: análisis completo, sin bloqueo."
+msgstr ""
+
+msgid "Se analizan todas las visitas de tu web, pero ningún bot está siendo bloqueado."
+msgstr ""
+
+msgid "Detalle oculto de"
+msgstr ""
+
+msgid "visitantes."
+msgstr ""
+
+msgid "Protege tu web con Pro"
+msgstr ""
+
+msgid "Identidad confirmada por DNS."
+msgstr ""
+
+msgid "Falso: su DNS inverso pertenece a otro dominio."
+msgstr ""
+
+msgid "Falso: el nombre oficial no apunta a esta IP."
+msgstr ""
+
+msgid "Falso: sin DNS inverso en varias comprobaciones."
+msgstr ""
+
+msgid "El DNS no respondió. No se marca como falso; se reintentará."
+msgstr ""
+
+msgid "No se pudo completar la comprobación. No se marca como falso; se reintentará."
+msgstr ""
+
+msgid "Sin DNS inverso por ahora. Hacen falta varias comprobaciones antes de marcarlo como falso."
+msgstr ""
+
+msgid "Verificación hecha"
+msgstr ""
+
+msgid "Riesgo bajo"
+msgstr ""
+
+msgid "Inofensivo"
+msgstr ""
+
+msgid "Riesgo"
+msgstr ""
+
+msgid "Rastreador de buscador: afecta a tu posicionamiento"
+msgstr ""
+
+msgid "Falso buscador"
+msgstr ""
+
+msgid "Posicionamiento (SEO)"
+msgstr ""
+
+msgid "Herramienta SEO de terceros (Ahrefs, Semrush…). No afecta a Google."
+msgstr ""
+
+msgid "Herramienta SEO"
+msgstr ""
+
+msgid "Descarga un archivo con todos los datos útiles y un prompt listo para pegar en ChatGPT, Claude o cualquier IA"
+msgstr ""
+
+msgid "Exportar para análisis IA"
+msgstr ""
+
+msgid "Red"
+msgstr ""
+
+msgid "riesgo"
+msgstr ""
+
+msgid "Acciones bloqueadas en la versión gratuita"
+msgstr ""
+
+msgid "Bots Lab Pro - Bot Traffic Analyzer solo analiza. Bloquear, expulsar, permitir o vigilar a este visitante es de Bots Lab Pro: pulsa cualquier acción para ver lo que haría."
+msgstr ""
+
+msgid "Buscador verificado"
+msgstr ""
+
+msgid "Es"
+msgstr ""
+
+msgid "real (DNS confirmado). Bloquearlo dañaría tu posicionamiento, por eso las acciones de bloqueo están desactivadas."
+msgstr ""
+
+msgid "Investigar"
+msgstr ""
+
+msgid "Entiende qué hace antes de decidir"
+msgstr ""
+
+msgid "Ver detalles completos"
+msgstr ""
+
+msgid "Qué ha hecho desde que entró, tiempo en la web, consumo, sesiones y riesgo."
+msgstr ""
+
+msgid "Verificar DNS ahora"
+msgstr ""
+
+msgid "Comprueba si es quien dice ser (Google, Bing…) y su proveedor."
+msgstr ""
+
+msgid "Dejar de investigar"
+msgstr ""
+
+msgid "Investigar y monitorear"
+msgstr ""
+
+msgid "Quitar del seguimiento."
+msgstr ""
+
+msgid "Lo pone en seguimiento en Control de amenazas, con tus notas y toda su actividad nueva."
+msgstr ""
+
+msgid "Cortar el acceso"
+msgstr ""
+
+msgid "Se aplica antes de que cargue WordPress"
+msgstr ""
+
+msgid "Cerrar su sesión"
+msgstr ""
+
+msgid "Lo expulsa ya: invalida su pase y le corta el acceso 30 minutos."
+msgstr ""
+
+msgid "Bloqueo temporal…"
+msgstr ""
+
+msgid "Elige la duración: 1 h, 24 h, 7 días o 30 días."
+msgstr ""
+
+msgid "Bloquear indefinidamente"
+msgstr ""
+
+msgid "Lista negra permanente para esta IP (hasta que lo quites)."
+msgstr ""
+
+msgid "Bloquear toda su red"
+msgstr ""
+
+msgid "Corta el rango"
+msgstr ""
+
+msgid "(útil contra granjas de bots)."
+msgstr ""
+
+msgid "Confianza"
+msgstr ""
+
+msgid "Para servicios e integraciones tuyas"
+msgstr ""
+
+msgid "Permitir siempre"
+msgstr ""
+
+msgid "Lista blanca: nunca se le aplicará ninguna regla."
+msgstr ""
+
+msgid "Quitar de las listas"
+msgstr ""
+
+msgid "Elimina el bloqueo o permiso manual."
+msgstr ""
+
+msgid "Acciones sobre"
+msgstr ""
+
+msgid "Sesión cerrada"
+msgstr ""
+
+msgid "Bloqueo temporal aplicado"
+msgstr ""
+
+msgid "Red bloqueada"
+msgstr ""
+
+msgid "En seguimiento"
+msgstr ""
+
+msgid "Seguimiento quitado"
+msgstr ""
+
+msgid "Quitado de listas"
+msgstr ""
+
+msgid "Hecho"
+msgstr ""
+
+msgid "Duración:"
+msgstr ""
+
+msgid "1 hora"
+msgstr ""
+
+msgid "24 horas"
+msgstr ""
+
+msgid "7 días"
+msgstr ""
+
+msgid "30 días"
+msgstr ""
+
+msgid "Nota (por qué lo investigas)"
+msgstr ""
+
+msgid "Ej.: muchas visitas a /tienda sin comprar, posible scraper de precios"
+msgstr ""
+
+msgid "Poner en seguimiento"
+msgstr ""
+
+msgid "Se bloqueará toda la red"
+msgstr ""
+
+msgid "Podría incluir a otros usuarios del mismo proveedor."
+msgstr ""
+
+msgid "Tu IP:"
+msgstr ""
+
+msgid "Monitor: registra y simula sin bloquear. Protección: aplica las reglas."
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Monitor"
+msgstr ""
+
+msgid "Protección"
+msgstr ""
+
+msgid "Modo:"
+msgstr ""
+
+msgid "Las reglas activas empezarán a bloquear de verdad. Los buscadores verificados, tu IP y los administradores nunca se bloquean."
+msgstr ""
+
+msgid "Activar protección"
+msgstr ""
+
+msgid "Tráfico y bots"
+msgstr ""
+
+msgid "Quién visita tu web, qué bots son legítimos y cuáles no."
+msgstr ""
+
+msgid "1 h"
+msgstr ""
+
+msgid "24 h"
+msgstr ""
+
+msgid "Actualizar"
+msgstr ""
+
+msgid "Protege tu web sin tener que entrar"
+msgstr ""
+
+msgid "Activa el piloto automático: bloquea solo las amenazas nuevas y mantiene la protección al máximo."
+msgstr ""
+
+msgid "Activar piloto automático"
+msgstr ""
+
+msgid "Piloto automático activado: tu web se protege sola."
+msgstr ""
+
+msgid "El diagnóstico ha encontrado problemas"
+msgstr ""
+
+msgid "El diagnóstico tiene puntos a revisar"
+msgstr ""
+
+msgid "Ver diagnóstico"
+msgstr ""
+
+msgid "vs. periodo anterior"
+msgstr ""
+
+msgid "Configura Bots Lab Pro en 1 minuto"
+msgstr ""
+
+msgid "Ahora estás en modo Monitor: se registra todo y no se bloquea nada. El asistente te deja la protección configurada paso a paso, sin conocimientos técnicos."
+msgstr ""
+
+msgid "Abrir asistente"
+msgstr ""
+
+msgid "Cortafuegos desactivado"
+msgstr ""
+
+msgid "La constante WPBL_SHIELD_DISABLE está definida en wp-config.php."
+msgstr ""
+
+msgid "Modo monitor"
+msgstr ""
+
+msgid "Se registra todo y se simulan las reglas (verás \"Bloquearía\"), pero no se bloquea nada. Revisa unos días y luego activa"
+msgstr ""
+
+msgid "arriba a la derecha."
+msgstr ""
+
+msgid "No se registra ni se filtra tráfico."
+msgstr ""
+
+msgid "Caché de página detectada"
+msgstr ""
+
+msgid "Las páginas servidas desde caché no pasan por PHP y no se registran. Bots y ataques (que suelen pedir URLs no cacheadas) sí se ven."
+msgstr ""
+
+msgid "Entendido"
+msgstr ""
+
+msgid "Visitantes únicos"
+msgstr ""
+
+msgid "IPs ·"
+msgstr ""
+
+msgid "países"
+msgstr ""
+
+msgid "Humanos"
+msgstr ""
+
+msgid "del tráfico"
+msgstr ""
+
+msgid "Bots"
+msgstr ""
+
+msgid "buenos ·"
+msgstr ""
+
+msgid "otros"
+msgstr ""
+
+msgid "Bloqueadas"
+msgstr ""
+
+msgid "Se bloquearían"
+msgstr ""
+
+msgid "desafíos superados"
+msgstr ""
+
+msgid "Peligrosos"
+msgstr ""
+
+msgid "buscadores falsos ·"
+msgstr ""
+
+msgid "verificados"
+msgstr ""
+
+msgid "Tráfico por tipo"
+msgstr ""
+
+msgid "Bots buenos"
+msgstr ""
+
+msgid "Otros bots"
+msgstr ""
+
+msgid "Bloq./simul."
+msgstr ""
+
+msgid "Por categoría"
+msgstr ""
+
+msgid "Bots más activos"
+msgstr ""
+
+msgid "Amenazas"
+msgstr ""
+
+msgid "riesgo ≥ 50"
+msgstr ""
+
+msgid "Países"
+msgstr ""
+
+msgid "Horas de acceso"
+msgstr ""
+
+msgid "bots (hora local, últimos 7 días mín.)"
+msgstr ""
+
+msgid "Reglas que más actúan"
+msgstr ""
+
+msgid "URLs más pedidas"
+msgstr ""
+
+msgid "Humanos: navegadores y dispositivos"
+msgstr ""
+
+msgid "Respuestas y rendimiento"
+msgstr ""
+
+msgid "bloq./simul."
+msgstr ""
+
+msgid "Otros"
+msgstr ""
+
+msgid "peticiones"
+msgstr ""
+
+msgid "IPs"
+msgstr ""
+
+msgid "Sin bots todavía"
+msgstr ""
+
+msgid "Sin amenazas"
+msgstr ""
+
+msgid "Nada con riesgo alto en este periodo."
+msgstr ""
+
+msgid "bots"
+msgstr ""
+
+msgid "Sin datos de país"
+msgstr ""
+
+msgid "Sube una base GeoLite2 en Ajustes o usa Cloudflare."
+msgstr ""
+
+msgid "Lun"
+msgstr ""
+
+msgid "Mar"
+msgstr ""
+
+msgid "Mié"
+msgstr ""
+
+msgid "Jue"
+msgstr ""
+
+msgid "Vie"
+msgstr ""
+
+msgid "Sáb"
+msgstr ""
+
+msgid "Dom"
+msgstr ""
+
+msgid "(sim.)"
+msgstr ""
+
+msgid "Ninguna regla ha actuado"
+msgstr ""
+
+msgid "Navegadores"
+msgstr ""
+
+msgid "Sistemas"
+msgstr ""
+
+msgid "Dispositivos"
+msgstr ""
+
+msgid "Escritorio"
+msgstr ""
+
+msgid "Móvil"
+msgstr ""
+
+msgid "Tablet"
+msgstr ""
+
+msgid "2xx correctas"
+msgstr ""
+
+msgid "3xx redirecciones"
+msgstr ""
+
+msgid "4xx errores cliente"
+msgstr ""
+
+msgid "5xx errores servidor"
+msgstr ""
+
+msgid "Tiempo medio PHP"
+msgstr ""
+
+msgid "CPU-tiempo gastado en bots"
+msgstr ""
+
+msgid "Tráfico IA"
+msgstr ""
+
+msgid "Verificaciones pendientes"
+msgstr ""
+
+msgid "Reglas activas"
+msgstr ""
+
+msgid "IPs bloqueadas / permitidas"
+msgstr ""
+
+msgid "No se pudo cargar"
+msgstr ""
+
+msgid "Visitantes"
+msgstr ""
+
+msgid "Cada combinación de IP + navegador/bot, con su historial, sesiones, país y riesgo. Haz clic en una fila para ver todo y actuar."
+msgstr ""
+
+msgid "Exportar bots para IA"
+msgstr ""
+
+msgid "Todos"
+msgstr ""
+
+msgid "Bots malos"
+msgstr ""
+
+msgid "Sospechosos"
+msgstr ""
+
+msgid "Verificados"
+msgstr ""
+
+msgid "Falsos"
+msgstr ""
+
+msgid "Bloqueados"
+msgstr ""
+
+msgid "Datacenter"
+msgstr ""
+
+msgid "IP, user-agent, bot, hostname, ASN…"
+msgstr ""
+
+msgid "Todas las categorías"
+msgstr ""
+
+msgid "País (ES)"
+msgstr ""
+
+msgid "Todo"
+msgstr ""
+
+msgid "visitantes"
+msgstr ""
+
+msgid "Sin visitantes con estos filtros"
+msgstr ""
+
+msgid "Los datos aparecen en cuanto llegan visitas a la web (en modo Monitor o Protección)."
+msgstr ""
+
+msgid "Tipo y origen"
+msgstr ""
+
+msgid "Actividad"
+msgstr ""
+
+msgid "Conexión"
+msgstr ""
+
+msgid "Opciones"
+msgstr ""
+
+msgid "(sin user-agent)"
+msgstr ""
+
+msgid "ses. ·"
+msgstr ""
+
+msgid "En la web"
+msgstr ""
+
+msgid "Desde"
+msgstr ""
+
+msgid "Acciones"
+msgstr ""
+
+msgid "Página"
+msgstr ""
+
+msgid "de"
+msgstr ""
+
+msgid "← Anterior"
+msgstr ""
+
+msgid "Siguiente →"
+msgstr ""
+
+msgid "Cargando…"
+msgstr ""
+
+msgid "Visitante peligroso"
+msgstr ""
+
+msgid "Se hace pasar por un buscador pero su DNS no es de Google/Bing."
+msgstr ""
+
+msgid "Recomendado: bloquearlo. Señales:"
+msgstr ""
+
+msgid "Visitante sospechoso"
+msgstr ""
+
+msgid "Tiene señales raras. Puedes ponerlo en seguimiento o aplicarle un desafío."
+msgstr ""
+
+msgid "Rastreador de posicionamiento"
+msgstr ""
+
+msgid "Es un buscador"
+msgstr ""
+
+msgid "verificado por DNS"
+msgstr ""
+
+msgid "Déjalo pasar: rastrea tu web para que aparezcas en los resultados."
+msgstr ""
+
+msgid "Sin peligro aparente"
+msgstr ""
+
+msgid "Bot conocido sin comportamiento malicioso."
+msgstr ""
+
+msgid "Se comporta como una persona normal."
+msgstr ""
+
+msgid "En seguimiento desde"
+msgstr ""
+
+msgid "Sin nota"
+msgstr ""
+
+msgid "Conexión actual"
+msgstr ""
+
+msgid "Entró a las"
+msgstr ""
+
+msgid "· lleva"
+msgstr ""
+
+msgid "en esta sesión ·"
+msgstr ""
+
+msgid "sesiones"
+msgstr ""
+
+msgid "Consumo de servidor"
+msgstr ""
+
+msgid "de CPU PHP ·"
+msgstr ""
+
+msgid "del total en 24 h"
+msgstr ""
+
+msgid "Peso en el tráfico"
+msgstr ""
+
+msgid "peticiones en 24 h ·"
+msgstr ""
+
+msgid "ms de media"
+msgstr ""
+
+msgid "Lo que ha hecho desde que entró"
+msgstr ""
+
+msgid "sesión actual ·"
+msgstr ""
+
+msgid "peticiones ·"
+msgstr ""
+
+msgid "País"
+msgstr ""
+
+msgid "Sí"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Sí (señal humana)"
+msgstr ""
+
+msgid "No / desconocido"
+msgstr ""
+
+msgid "Navegador / SO"
+msgstr ""
+
+msgid "Red /24"
+msgstr ""
+
+msgid "IPs vistas)"
+msgstr ""
+
+msgid "Primera visita"
+msgstr ""
+
+msgid "Última visita"
+msgstr ""
+
+msgid "Sesión actual desde"
+msgstr ""
+
+msgid "Sesiones"
+msgstr ""
+
+msgid "Errores 404"
+msgstr ""
+
+msgid "Intentos de login"
+msgstr ""
+
+msgid "Bloqueos aplicados"
+msgstr ""
+
+msgid "CPU PHP total"
+msgstr ""
+
+msgid "ms (máx."
+msgstr ""
+
+msgid "ms)"
+msgstr ""
+
+msgid "Errores generados"
+msgstr ""
+
+msgid "Última URL"
+msgstr ""
+
+msgid "Señales de riesgo"
+msgstr ""
+
+msgid "Ninguna señal sospechosa."
+msgstr ""
+
+msgid "hora local"
+msgstr ""
+
+msgid "Actividad diaria (30 días)"
+msgstr ""
+
+msgid "pet. ·"
+msgstr ""
+
+msgid "URLs visitadas"
+msgstr ""
+
+msgid "Códigos de respuesta"
+msgstr ""
+
+msgid "Otros user-agents desde esta IP"
+msgstr ""
+
+msgid "Últimas peticiones"
+msgstr ""
+
+msgid "Método"
+msgstr ""
+
+msgid "Código"
+msgstr ""
+
+msgid "Acción"
+msgstr ""
+
+msgid "Acciones…"
+msgstr ""
+
+msgid "Cerrar sesión"
+msgstr ""
+
+msgid "Dejar de vigilar"
+msgstr ""
+
+msgid "Vigilar"
+msgstr ""
+
+msgid "Verificar DNS"
+msgstr ""
+
+msgid "Reiniciar riesgo"
+msgstr ""
+
+msgid "Se borrará este visitante y su historial."
+msgstr ""
+
+msgid "Se bloqueará el rango completo"
+msgstr ""
+
+msgid "Tráfico en vivo"
+msgstr ""
+
+msgid "Cada petición que llega a WordPress, actualizada cada 5 segundos. Pulsa una fila para ver qué está haciendo ese visitante o usa"
+msgstr ""
+
+msgid "Pausar"
+msgstr ""
+
+msgid "Con acción"
+msgstr ""
+
+msgid "Simuladas"
+msgstr ""
+
+msgid "Errores"
+msgstr ""
+
+msgid "IP, URL, bot…"
+msgstr ""
+
+msgid "Qué está haciendo"
+msgstr ""
+
+msgid "Reanudar"
+msgstr ""
+
+msgid "Vigilado"
+msgstr ""
+
+msgid "Regla:"
+msgstr ""
+
+msgid "Visto"
+msgstr ""
+
+msgid "Lleva"
+msgstr ""
+
+msgid "pet. en esta sesión"
+msgstr ""
+
+msgid "Detalles"
+msgstr ""
+
+msgid "Sin peticiones todavía"
+msgstr ""
+
+msgid "Aparecerán aquí en cuanto alguien visite la web."
+msgstr ""
+
+msgid "Control de amenazas"
+msgstr ""
+
+msgid "Solo lo peligroso. Sigue los pasos de arriba abajo: cada caja corta de raíz un tipo de amenaza con un clic. Nada de esto bloquea a Google ni a tus visitantes reales."
+msgstr ""
+
+msgid "Exportar amenazas para IA"
+msgstr ""
+
+msgid "Aplicar"
+msgstr ""
+
+msgid "Piloto automático desactivado."
+msgstr ""
+
+msgid "Si lo desactivas, las amenazas nuevas volverán a quedar pendientes hasta que entres a revisarlas. Las reglas y bloqueos actuales se mantienen."
+msgstr ""
+
+msgid "Desactivar"
+msgstr ""
+
+msgid "Nivel de protección"
+msgstr ""
+
+msgid "Muy bien protegida."
+msgstr ""
+
+msgid "Protección parcial: completa los pasos pendientes."
+msgstr ""
+
+msgid "Tu web está expuesta: empieza por el paso 1."
+msgstr ""
+
+msgid "Peligrosos (30 días)"
+msgstr ""
+
+msgid "Sin bloquear"
+msgstr ""
+
+msgid "Redes atacantes"
+msgstr ""
+
+msgid "Protección paso a paso"
+msgstr ""
+
+msgid "de arriba abajo, un clic por paso"
+msgstr ""
+
+msgid "Opcional"
+msgstr ""
+
+msgid "Activar con Pro"
+msgstr ""
+
+msgid "Automático"
+msgstr ""
+
+msgid "Crear regla"
+msgstr ""
+
+msgid "Visitantes peligrosos y sospechosos"
+msgstr ""
+
+msgid "Listado"
+msgstr ""
+
+msgid "en los últimos 30 días · sin buscadores verificados"
+msgstr ""
+
+msgid "Ampliar / reducir la lista"
+msgstr ""
+
+msgid "Qué ha hecho"
+msgstr ""
+
+msgid "Última vez"
+msgstr ""
+
+msgid "Ninguna amenaza activa"
+msgstr ""
+
+msgid "No hay visitantes peligrosos en los últimos 30 días."
+msgstr ""
+
+msgid "Investigación y seguimiento"
+msgstr ""
+
+msgid "Visitantes vigilados"
+msgstr ""
+
+msgid "visitantes que has marcado para vigilar · usa \"Acciones → Investigar y monitorear\""
+msgstr ""
+
+msgid "Vigilado desde"
+msgstr ""
+
+msgid "Ver todo"
+msgstr ""
+
+msgid "Peticiones desde que lo vigilas"
+msgstr ""
+
+msgid "Acciones del cortafuegos"
+msgstr ""
+
+msgid "Última actividad"
+msgstr ""
+
+msgid "Todavía no vigilas a nadie."
+msgstr ""
+
+msgid "Reducir la lista"
+msgstr ""
+
+msgid "Ampliar la lista"
+msgstr ""
+
+msgid "Actívalo y olvídate: bloquea solo cada amenaza nueva y las redes atacantes, mantiene activas las reglas recomendadas y te envía un resumen semanal. Tu web sigue protegida aunque no entres en meses."
+msgstr ""
+
+msgid "En espera: el modo Protección está desactivado"
+msgstr ""
+
+msgid "Última revisión"
+msgstr ""
+
+msgid "Las tareas en segundo plano no se ejecutan: revisa el diagnóstico"
+msgstr ""
+
+msgid "Revisar"
+msgstr ""
+
+msgid "Tu web se protege sola: cada amenaza nueva se bloquea en menos de 5 minutos, también si no entras."
+msgstr ""
+
+msgid "Bloqueadas hoy"
+msgstr ""
+
+msgid "En 7 días"
+msgstr ""
+
+msgid "En total"
+msgstr ""
+
+msgid "Redes bloqueadas"
+msgstr ""
+
+msgid "Protección automática"
+msgstr ""
+
+msgid "bloquea solas las amenazas nuevas y te avisa por email"
+msgstr ""
+
+msgid "Gestionado por el piloto automático"
+msgstr ""
+
+msgid "Mientras el piloto automático esté activo se bloquea desde riesgo 75 y también las redes atacantes. Puedes cambiar los avisos por email."
+msgstr ""
+
+msgid "La automatización está esperando"
+msgstr ""
+
+msgid "Solo bloquea en modo Protección. Ahora mismo estás en modo"
+msgstr ""
+
+msgid "Bloquear automáticamente"
+msgstr ""
+
+msgid "Cada visitante que supere el umbral de riesgo se bloquea en el momento en que se detecta."
+msgstr ""
+
+msgid "Bloquear a partir de"
+msgstr ""
+
+msgid "Riesgo 75 · peligrosos"
+msgstr ""
+
+msgid "Riesgo 85 · muy peligrosos (recomendado)"
+msgstr ""
+
+msgid "Riesgo 95 · solo ataques evidentes"
+msgstr ""
+
+msgid "Duración del bloqueo"
+msgstr ""
+
+msgid "Indefinido"
+msgstr ""
+
+msgid "Bots que dicen ser Googlebot o Bingbot pero cuyo DNS no es de Google ni de Microsoft."
+msgstr ""
+
+msgid "Avisarme por email"
+msgstr ""
+
+msgid "Los avisos se agrupan: nunca recibirás un email por cada bot."
+msgstr ""
+
+msgid "Frecuencia"
+msgstr ""
+
+msgid "Al momento (agrupado cada 15 min)"
+msgstr ""
+
+msgid "Resumen diario (8:00)"
+msgstr ""
+
+msgid "Enviar a"
+msgstr ""
+
+msgid "Separados por comas. Vacío = email del administrador."
+msgstr ""
+
+msgid "Guardar"
+msgstr ""
+
+msgid "Enviar email de prueba"
+msgstr ""
+
+msgid "Bloqueos automáticos"
+msgstr ""
+
+msgid "hoy ·"
+msgstr ""
+
+msgid "en 7 días ·"
+msgstr ""
+
+msgid "en total"
+msgstr ""
+
+msgid "pendientes de avisar"
+msgstr ""
+
+msgid "Motivo"
+msgstr ""
+
+msgid "Cuándo"
+msgstr ""
+
+msgid "Estado"
+msgstr ""
+
+msgid "Deshecho"
+msgstr ""
+
+msgid "Deshacer"
+msgstr ""
+
+msgid "Caducado"
+msgstr ""
+
+msgid "Aún no hay bloqueos automáticos"
+msgstr ""
+
+msgid "Cuando aparezca una amenaza nueva la verás aquí."
+msgstr ""
+
+msgid "Activa la protección automática para empezar."
+msgstr ""
+
+msgid "Automatización guardada"
+msgstr ""
+
+msgid "Email de prueba enviado a"
+msgstr ""
+
+msgid "Bloqueo deshecho"
+msgstr ""
+
+msgid "No se pudo calcular el ahorro"
+msgstr ""
+
+msgid "Ahorro de recursos"
+msgstr ""
+
+msgid "Estimación: aún estás en modo monitor"
+msgstr ""
+
+msgid "Ahorro real"
+msgstr ""
+
+msgid "Cada petición bloqueada es una página que WordPress no tiene que generar. Calculado con el coste medio real medido en tu servidor."
+msgstr ""
+
+msgid "Esto es lo que ahorrarías"
+msgstr ""
+
+msgid "En modo monitor no se bloquea nada. Si activas Protección, dejarías de servir"
+msgstr ""
+
+msgid "peticiones de bots y atacantes en este periodo."
+msgstr ""
+
+msgid "Peticiones evitadas"
+msgstr ""
+
+msgid "de todo el tráfico ·"
+msgstr ""
+
+msgid "Tiempo de CPU ahorrado"
+msgstr ""
+
+msgid "potencial"
+msgstr ""
+
+msgid "s/día"
+msgstr ""
+
+msgid "del total"
+msgstr ""
+
+msgid "Consultas MySQL evitadas"
+msgstr ""
+
+msgid "/día"
+msgstr ""
+
+msgid "Memoria PHP no usada"
+msgstr ""
+
+msgid "acumulada ·"
+msgstr ""
+
+msgid "menos por petición"
+msgstr ""
+
+msgid "Peticiones/día evitadas"
+msgstr ""
+
+msgid "media diaria"
+msgstr ""
+
+msgid "Coste medio de una página"
+msgstr ""
+
+msgid "RAM ·"
+msgstr ""
+
+msgid "consultas"
+msgstr ""
+
+msgid "Peticiones bloqueadas en el tiempo"
+msgstr ""
+
+msgid "CPU ahorrada por periodo"
+msgstr ""
+
+msgid "Bloqueo"
+msgstr ""
+
+msgid "Ban"
+msgstr ""
+
+msgid "Freno (429)"
+msgstr ""
+
+msgid "Qué reglas ahorran más"
+msgstr ""
+
+msgid "Lista negra / ban manual"
+msgstr ""
+
+msgid "Regla #"
+msgstr ""
+
+msgid "Todavía nada bloqueado."
+msgstr ""
+
+msgid "Por tipo de visitante y acción"
+msgstr ""
+
+msgid "Mayores ahorros por visitante"
+msgstr ""
+
+msgid "Sin datos."
+msgstr ""
+
+msgid "Lo que aún te cuestan los bots que dejas pasar"
+msgstr ""
+
+msgid "del total) · aquí está tu margen de ahorro"
+msgstr ""
+
+msgid "Tipo"
+msgstr ""
+
+msgid "Consultas MySQL"
+msgstr ""
+
+msgid "RAM media"
+msgstr ""
+
+msgid "Consejo"
+msgstr ""
+
+msgid "Necesarios para el SEO: no tocar."
+msgstr ""
+
+msgid "Necesarios si usas anuncios."
+msgstr ""
+
+msgid "Bloquéalos en el paso \"Crawlers de IA\" si no te aportan."
+msgstr ""
+
+msgid "Frénalos con la regla \"Frenar herramientas SEO\"."
+msgstr ""
+
+msgid "Bloquea scripts en el paso \"Frenar scrapers\" (revisa webhooks)."
+msgstr ""
+
+msgid "Activa \"Bloquear bots no identificados\"."
+msgstr ""
+
+msgid "Deberían estar bloqueados: activa el escudo básico."
+msgstr ""
+
+msgid "Útiles para compartir enlaces."
+msgstr ""
+
+msgid "Tus servicios de monitorización."
+msgstr ""
+
+msgid "Lectores RSS de tus suscriptores."
+msgstr ""
+
+msgid "Opcional: archivo de la web."
+msgstr ""
+
+msgid "Cálculo: peticiones bloqueadas × coste medio de una página servida"
+msgstr ""
+
+msgid "ms,"
+msgstr ""
+
+msgid "consultas; medido sobre"
+msgstr ""
+
+msgid "de bots"
+msgstr ""
+
+msgid ") menos lo que costó responder con el bloqueo. Las métricas de memoria y consultas se miden desde la versión 2.2."
+msgstr ""
+
+msgid "CPU ahorrada"
+msgstr ""
+
+msgid "Reglas"
+msgstr ""
+
+msgid "Se evalúan en orden de prioridad; la primera acción final (permitir, bloquear, desafío, frenar, banear) gana. Los buscadores verificados, robots.txt y sitemaps siempre pasan en modo SEO seguro."
+msgstr ""
+
+msgid "Restaurar reglas recomendadas"
+msgstr ""
+
+msgid "Exportar"
+msgstr ""
+
+msgid "Importar"
+msgstr ""
+
+msgid "Nueva regla"
+msgstr ""
+
+msgid "copia"
+msgstr ""
+
+msgid "Regla reactivada"
+msgstr ""
+
+msgid "Se borrará la regla."
+msgstr ""
+
+msgid "Regla activada"
+msgstr ""
+
+msgid "Regla desactivada"
+msgstr ""
+
+msgid "Reglas recomendadas restauradas"
+msgstr ""
+
+msgid "reglas importadas"
+msgstr ""
+
+msgid "sí"
+msgstr ""
+
+msgid "no"
+msgstr ""
+
+msgid "Seguridad"
+msgstr ""
+
+msgid "Calidad de tráfico"
+msgstr ""
+
+msgid "Rendimiento"
+msgstr ""
+
+msgid "Contenido / IA"
+msgstr ""
+
+msgid "Tus reglas"
+msgstr ""
+
+msgid "Las reglas están en simulación"
+msgstr ""
+
+msgid "Estás en modo"
+msgstr ""
+
+msgid ": las coincidencias se registran como \"Bloquearía\" sin bloquear a nadie."
+msgstr ""
+
+msgid "Reglas desactivadas automáticamente por seguridad"
+msgstr ""
+
+msgid "Empezaron a bloquear tráfico legítimo (personas reales o buscadores verificados), así que se han apagado solas. Revísalas antes de reactivarlas."
+msgstr ""
+
+msgid "peticiones legítimas"
+msgstr ""
+
+msgid "Reactivar igualmente"
+msgstr ""
+
+msgid "Protegida"
+msgstr ""
+
+msgid "O"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "sin coincidencias"
+msgstr ""
+
+msgid "Duplicar"
+msgstr ""
+
+msgid "Editar"
+msgstr ""
+
+msgid "Borrar"
+msgstr ""
+
+msgid "Empezar desde cero"
+msgstr ""
+
+msgid "Regla vacía con el constructor de condiciones."
+msgstr ""
+
+msgid "Tus plantillas"
+msgstr ""
+
+msgid "Usar"
+msgstr ""
+
+msgid "Editar regla"
+msgstr ""
+
+msgid "Nombre"
+msgstr ""
+
+msgid "Prioridad (menor = antes)"
+msgstr ""
+
+msgid "Descripción"
+msgstr ""
+
+msgid "Condiciones"
+msgstr ""
+
+msgid "Todas (Y)"
+msgstr ""
+
+msgid "Cualquiera (O)"
+msgstr ""
+
+msgid "Añadir condición"
+msgstr ""
+
+msgid "Parámetro"
+msgstr ""
+
+msgid "Regla activa"
+msgstr ""
+
+msgid "Probar con tráfico real"
+msgstr ""
+
+msgid "Guardar como plantilla"
+msgstr ""
+
+msgid "Duración"
+msgstr ""
+
+msgid "No coincide con nada"
+msgstr ""
+
+msgid "En los últimos 7 días ninguna petición cumple estas condiciones."
+msgstr ""
+
+msgid "Segura para activar"
+msgstr ""
+
+#, python-format
+msgid "Menos del 1% de lo que bloquearía parece tráfico legítimo."
+msgstr ""
+
+msgid "Revisa antes de activar"
+msgstr ""
+
+#, python-format
+msgid "Entre el 1% y el 10% de lo que bloquearía parece tráfico legítimo."
+msgstr ""
+
+msgid "Riesgo alto de falsos positivos"
+msgstr ""
+
+#, python-format
+msgid "Más del 10% de lo que bloquearía parece tráfico legítimo. Ajusta las condiciones."
+msgstr ""
+
+msgid "Personas reales (ejecutan JavaScript)"
+msgstr ""
+
+msgid "Buscadores verificados"
+msgstr ""
+
+msgid "Bots buenos conocidos"
+msgstr ""
+
+msgid "IPs en tu lista blanca"
+msgstr ""
+
+msgid "Coincidencias (7 días)"
+msgstr ""
+
+msgid "Posibles falsos positivos"
+msgstr ""
+
+msgid "Tasa de falsos positivos"
+msgstr ""
+
+msgid "de lo que bloquearía"
+msgstr ""
+
+msgid "Las condiciones de ritmo no se pueden simular con datos pasados."
+msgstr ""
+
+msgid "Plantilla guardada"
+msgstr ""
+
+msgid "Regla guardada"
+msgstr ""
+
+msgid "Listas de IP"
+msgstr ""
+
+msgid "Lista blanca (siempre permitidas) y lista negra (siempre bloqueadas, también bans temporales). Admite IPs sueltas y rangos CIDR (IPv4 e IPv6)."
+msgstr ""
+
+msgid "IPs o rangos (uno por línea)"
+msgstr ""
+
+msgid "Lista"
+msgstr ""
+
+msgid "Caducidad"
+msgstr ""
+
+msgid "Permanente"
+msgstr ""
+
+msgid "Añadir"
+msgstr ""
+
+msgid ") nunca se puede bloquear."
+msgstr ""
+
+msgid "Todas"
+msgstr ""
+
+msgid "Permitidas"
+msgstr ""
+
+msgid "Buscar…"
+msgstr ""
+
+msgid "Lista vacía"
+msgstr ""
+
+msgid "IP / rango"
+msgstr ""
+
+msgid "Caduca"
+msgstr ""
+
+msgid "Impactos"
+msgstr ""
+
+msgid "Bloqueada"
+msgstr ""
+
+msgid "Permitida"
+msgstr ""
+
+msgid "Nunca"
+msgstr ""
+
+msgid "Quitar"
+msgstr ""
+
+msgid "añadidas"
+msgstr ""
+
+msgid "con error"
+msgstr ""
+
+msgid "Analizar logs del servidor"
+msgstr ""
+
+msgid "Sube el access.log de Apache/Nginx/LiteSpeed (también .gz). Se separan humanos y bots por comportamiento: si cargan CSS/JS, ritmo, 404, intentos de login, rutas de ataque y verificación DNS de buscadores."
+msgstr ""
+
+msgid "Arrastra tu log aquí o haz clic"
+msgstr ""
+
+msgid "access.log, *.log, *.gz · hasta 1 GB (se sube por partes)"
+msgstr ""
+
+msgid "O analiza un log que ya está en el servidor"
+msgstr ""
+
+msgid "Analizar ruta"
+msgstr ""
+
+msgid "Análisis anteriores"
+msgstr ""
+
+msgid "líneas"
+msgstr ""
+
+msgid "Listo"
+msgstr ""
+
+msgid "Todavía no has analizado ningún log."
+msgstr ""
+
+msgid "Subida completa, preparando…"
+msgstr ""
+
+msgid "Descomprimiendo y subiendo…"
+msgstr ""
+
+msgid "Subiendo"
+msgstr ""
+
+msgid "Error:"
+msgstr ""
+
+msgid "Clasificando visitantes y verificando buscadores…"
+msgstr ""
+
+msgid "Analizando…"
+msgstr ""
+
+msgid "Análisis en curso"
+msgstr ""
+
+msgid "Vuelve en unos segundos."
+msgstr ""
+
+msgid "Maliciosos"
+msgstr ""
+
+msgid "peticiones de"
+msgstr ""
+
+msgid "servidos"
+msgstr ""
+
+msgid "IPs maliciosas"
+msgstr ""
+
+msgid "bots se hacen pasar por buscadores (DNS falso)"
+msgstr ""
+
+msgid "IPs con fuerza bruta en el login"
+msgstr ""
+
+msgid "peticiones de crawlers de IA. Puedes bloquearlos en Reglas."
+msgstr ""
+
+msgid "Bloquear todas"
+msgstr ""
+
+msgid "Horas de actividad"
+msgstr ""
+
+msgid "Bots principales"
+msgstr ""
+
+msgid "IP, UA, bot…"
+msgstr ""
+
+msgid "Bloquear selección"
+msgstr ""
+
+msgid "Banear 24 h"
+msgstr ""
+
+msgid "Selecciona filas primero"
+msgstr ""
+
+msgid "IPs procesadas"
+msgstr ""
+
+msgid "buscadores reales omitidos"
+msgstr ""
+
+msgid "Se bloquearán todas las IPs clasificadas como maliciosas."
+msgstr ""
+
+msgid "IPs bloqueadas"
+msgstr ""
+
+msgid "Bot"
+msgstr ""
+
+msgid "Malicioso"
+msgstr ""
+
+msgid "Clase"
+msgstr ""
+
+msgid "Pet."
+msgstr ""
+
+msgid "Páginas / recursos"
+msgstr ""
+
+msgid "Máx/min"
+msgstr ""
+
+msgid "Motivos"
+msgstr ""
+
+msgid "No instalada"
+msgstr ""
+
+msgid "Subir .mmdb"
+msgstr ""
+
+msgid "Ajustes de Bots Lab Pro"
+msgstr ""
+
+msgid "¿Primera vez? Usa el asistente: te hace 8 preguntas sencillas y lo deja todo configurado."
+msgstr ""
+
+msgid "Asistente de configuración"
+msgstr ""
+
+msgid "Guardar ajustes"
+msgstr ""
+
+msgid "Te recomendamos empezar por el asistente"
+msgstr ""
+
+msgid "Explica cada opción con palabras sencillas y elige por ti la configuración más segura para tu tipo de web."
+msgstr ""
+
+msgid "Empezar"
+msgstr ""
+
+msgid "Modo"
+msgstr ""
+
+msgid "Monitor (registra y simula)"
+msgstr ""
+
+msgid "Protección (aplica reglas)"
+msgstr ""
+
+msgid "Modo SEO seguro"
+msgstr ""
+
+msgid "Googlebot, Bingbot y demás buscadores (verificados o en verificación), robots.txt y sitemaps nunca se bloquean."
+msgstr ""
+
+msgid "No bloquear usuarios conectados"
+msgstr ""
+
+msgid "Editores, clientes, etc. se registran pero no se bloquean. Los administradores ni se registran."
+msgstr ""
+
+msgid "Permitir IPs de administradores"
+msgstr ""
+
+msgid "La IP desde la que inicias sesión como admin queda permitida 30 días."
+msgstr ""
+
+msgid "Señal JavaScript pasiva"
+msgstr ""
+
+msgid "Un script mínimo en el front detecta navegadores reales y navegadores automatizados (webdriver)."
+msgstr ""
+
+msgid "Detectar IPs de datacenter (rDNS)"
+msgstr ""
+
+msgid "En segundo plano, para detectar \"navegadores\" que vienen de AWS, OVH, Hetzner…"
+msgstr ""
+
+msgid "Desactivar reglas que bloqueen tráfico legítimo"
+msgstr ""
+
+msgid "Si una regla creada o cambiada en los últimos 7 días empieza a bloquear personas reales o buscadores verificados, se apaga sola y te avisa por email."
+msgstr ""
+
+msgid "Trampa para bots (honeypot)"
+msgstr ""
+
+msgid "Enlace invisible para personas y prohibido en robots.txt. Solo lo siguen scrapers que ignoran las normas."
+msgstr ""
+
+msgid "Dificultad del desafío"
+msgstr ""
+
+msgid "Baja"
+msgstr ""
+
+msgid "Media"
+msgstr ""
+
+msgid "Alta"
+msgstr ""
+
+msgid "Mensaje de la página de bloqueo"
+msgstr ""
+
+msgid "Rutas excluidas (nunca filtradas, una por línea)"
+msgstr ""
+
+msgid "Rutas que no se registran (una por línea)"
+msgstr ""
+
+msgid "Se siguen filtrando, pero no se guardan. Ideal para tus propios endpoints de analítica o latidos, que llenan la base de datos sin aportar nada."
+msgstr ""
+
+msgid "Origen de la IP del visitante"
+msgstr ""
+
+msgid "Automático (seguro: Cloudflare / proxy local)"
+msgstr ""
+
+msgid "Cloudflare (CF-Connecting-IP)"
+msgstr ""
+
+msgid "X-Forwarded-For"
+msgstr ""
+
+msgid "X-Real-IP"
+msgstr ""
+
+msgid "Tu IP detectada:"
+msgstr ""
+
+msgid "Proxies de confianza (IP/CIDR)"
+msgstr ""
+
+msgid "Geolocalización"
+msgstr ""
+
+msgid "Cabeceras de Cloudflare/servidor se usan siempre. Para más precisión sube GeoLite2-Country/ASN (MaxMind) o DB-IP Lite (.mmdb, gratuitas)."
+msgstr ""
+
+msgid "Base de países"
+msgstr ""
+
+msgid "Base de ASN / proveedor"
+msgstr ""
+
+msgid "Proveedor"
+msgstr ""
+
+msgid "Local (privado)"
+msgstr ""
+
+msgid "Local + ip-api.com en segundo plano (envía IPs a un tercero)"
+msgstr ""
+
+msgid "Datos y consumo de base de datos"
+msgstr ""
+
+msgid "Las amenazas, reglas aplicadas, errores y accesos al login se guardan siempre completos. Estos ajustes solo reducen lo que se guarda del tráfico normal."
+msgstr ""
+
+msgid "Guardar amenazas y bloqueos (días)"
+msgstr ""
+
+msgid "Guardar tráfico normal (días)"
+msgstr ""
+
+msgid "Guardar visitantes (días)"
+msgstr ""
+
+msgid "Límite de peticiones guardadas"
+msgstr ""
+
+msgid "millón"
+msgstr ""
+
+msgid "millones"
+msgstr ""
+
+msgid "Sin límite"
+msgstr ""
+
+msgid "Muestreo del tráfico normal"
+msgstr ""
+
+msgid "Guardar todo (100%)"
+msgstr ""
+
+msgid "1 de cada 2 (50%)"
+msgstr ""
+
+msgid "1 de cada 4 (25%)"
+msgstr ""
+
+msgid "1 de cada 10 (10%)"
+msgstr ""
+
+msgid "1 de cada 20 (5%)"
+msgstr ""
+
+msgid "1 de cada 100 (1%)"
+msgstr ""
+
+msgid "Las cifras siguen siendo correctas: cada petición guardada cuenta por las que representa."
+msgstr ""
+
+msgid "Todas las peticiones"
+msgstr ""
+
+msgid "Solo bots, errores y sospechosas (menos carga)"
+msgstr ""
+
+msgid "Modo de emergencia"
+msgstr ""
+
+msgid "Ante un ataque masivo reduce al mínimo lo que se escribe en la base de datos. El cortafuegos sigue bloqueando igual."
+msgstr ""
+
+msgid "Activación"
+msgstr ""
+
+msgid "Automática al detectar una avalancha"
+msgstr ""
+
+msgid "Activado siempre"
+msgstr ""
+
+msgid "Avalancha: peticiones guardadas por minuto"
+msgstr ""
+
+msgid "Borrar datos al desinstalar"
+msgstr ""
+
+msgid "Elimina tablas y ajustes al borrar el plugin."
+msgstr ""
+
+msgid "Vaciar peticiones"
+msgstr ""
+
+msgid "Vaciar todo"
+msgstr ""
+
+msgid "Interruptor de emergencia"
+msgstr ""
+
+msgid "Si alguna vez algo va mal, añade"
+msgstr ""
+
+msgid "en wp-config.php y el cortafuegos se apaga al instante."
+msgstr ""
+
+msgid "Automático (idioma de WordPress)"
+msgstr ""
+
+msgid "Idioma del plugin"
+msgstr ""
+
+msgid "Elige en qué idioma se muestra Bots Lab Pro, aunque WordPress esté en otro."
+msgstr ""
+
+msgid "Idioma guardado"
+msgstr ""
+
+msgid "Ajustes guardados"
+msgstr ""
+
+msgid "Base instalada"
+msgstr ""
+
+msgid "Quitada"
+msgstr ""
+
+msgid "Se borrarán los datos registrados. No se puede deshacer."
+msgstr ""
+
+msgid "Datos vaciados"
+msgstr ""
+
+msgid "Se desactiva solo a las"
+msgstr ""
+
+msgid "Solo se guarda una muestra mínima del tráfico normal y 1 de cada 10 golpes de IPs ya bloqueadas."
+msgstr ""
+
+msgid "Desactivar ahora"
+msgstr ""
+
+msgid "Impacto de Bots Lab Pro en tu base de datos"
+msgstr ""
+
+msgid "Espacio ocupado"
+msgstr ""
+
+msgid "Peticiones guardadas"
+msgstr ""
+
+msgid "No disponible"
+msgstr ""
+
+msgid "Escrituras en la última hora"
+msgstr ""
+
+msgid "por minuto"
+msgstr ""
+
+msgid "Escrituras en 24 h"
+msgstr ""
+
+msgid "Escrituras evitadas por el muestreo (24 h)"
+msgstr ""
+
+msgid "Pico de filas por minuto (24 h)"
+msgstr ""
+
+msgid "Diagnóstico"
+msgstr ""
+
+msgid "Comprueba en un vistazo si Bots Lab Pro puede proteger bien tu web en este hosting y qué conviene ajustar."
+msgstr ""
+
+msgid "Volver a comprobar"
+msgstr ""
+
+msgid "Modo Protección activado"
+msgstr ""
+
+msgid "IP y Cloudflare"
+msgstr ""
+
+msgid "Buscadores y SEO"
+msgstr ""
+
+msgid "Registro y tareas"
+msgstr ""
+
+msgid "Tu hosting"
+msgstr ""
+
+msgid "Todo listo: Bots Lab Pro funciona correctamente"
+msgstr ""
+
+msgid "Funciona, con algunos puntos a revisar"
+msgstr ""
+
+msgid "Hay problemas que conviene resolver"
+msgstr ""
+
+msgid "correctos"
+msgstr ""
+
+msgid "a revisar"
+msgstr ""
+
+msgid "críticos"
+msgstr ""
+
+msgid "Cómo resolverlo:"
+msgstr ""
+
+msgid "Activar Protección"
+msgstr ""
+
+msgid "Ir a Ajustes"
+msgstr ""
+
+msgid "todas las URL que empiezan por"
+msgstr ""
+
+msgid "esta URL"
+msgstr ""
+
+msgid "Creada desde el panel de investigación."
+msgstr ""
+
+msgid "Es de un plugin mío: dejar de registrarla"
+msgstr ""
+
+msgid "Sigue filtrándose, pero no se guarda cada petición. Reduce mucho las escrituras en la base de datos."
+msgstr ""
+
+msgid "Bloquear scripts y bots sin identificar aquí"
+msgstr ""
+
+msgid "curl, python, escáneres y bots desconocidos. Buscadores, redes sociales y personas siguen entrando."
+msgstr ""
+
+msgid "Sin scripts en"
+msgstr ""
+
+msgid "Bloquear todos los bots aquí"
+msgstr ""
+
+msgid "Los buscadores verificados siguen pasando siempre. Corta IA, herramientas SEO, previsualizaciones y monitores."
+msgstr ""
+
+msgid "Sin bots en"
+msgstr ""
+
+msgid "Revisa la lista de bots de abajo: si alguno es tuyo (monitor, app, integración), permítelo antes."
+msgstr ""
+
+msgid "Frenar a quien abuse"
+msgstr ""
+
+msgid "Más de 30 peticiones por minuto a"
+msgstr ""
+
+msgid "429 durante 60 s."
+msgstr ""
+
+msgid "Freno en"
+msgstr ""
+
+msgid "Desafío a visitantes sospechosos"
+msgstr ""
+
+msgid "Riesgo ≥ 40: las personas pasan en un segundo, los bots no."
+msgstr ""
+
+msgid "Desafío en"
+msgstr ""
+
+msgid "Solo para usuarios conectados"
+msgstr ""
+
+msgid "Cierra esta parte de la API REST a visitantes anónimos. Algunas apps, Jetpack o integraciones la usan: pruébalo antes."
+msgstr ""
+
+msgid "API privada"
+msgstr ""
+
+msgid "Puede romper integraciones que leen tu contenido por la API."
+msgstr ""
+
+msgid "Volver a filtrar esta URL"
+msgstr ""
+
+msgid "Ahora mismo está excluida de todos los filtros"
+msgstr ""
+
+msgid "Es mía: no filtrarla nunca"
+msgstr ""
+
+msgid "Para webhooks, pasarelas de pago o tus propias apps. Nunca se le aplicará ninguna regla."
+msgstr ""
+
+msgid "Volver a registrarla"
+msgstr ""
+
+msgid "Ahora mismo no se guarda en el registro"
+msgstr ""
+
+msgid "Dejar de registrarla"
+msgstr ""
+
+msgid "Sigue filtrándose, pero no ocupa espacio en la base de datos."
+msgstr ""
+
+msgid "Bloquear los bots de este país"
+msgstr ""
+
+msgid "Las personas de ese país siguen entrando. Los buscadores verificados también."
+msgstr ""
+
+msgid "Sin bots de"
+msgstr ""
+
+msgid "Desafío a todo el tráfico de este país"
+msgstr ""
+
+msgid "Cada visitante nuevo tiene que pasar un desafío invisible de un segundo."
+msgstr ""
+
+msgid "Desafío a"
+msgstr ""
+
+msgid "Frenar a quien abuse desde este país"
+msgstr ""
+
+msgid "Más de 30 peticiones por minuto → 429."
+msgstr ""
+
+msgid "Freno a"
+msgstr ""
+
+msgid "Bloquear el país entero"
+msgstr ""
+
+msgid "Nadie de ese país podrá entrar (excepto buscadores verificados)."
+msgstr ""
+
+msgid "País bloqueado"
+msgstr ""
+
+msgid "Solo si no tienes ningún visitante real de ese país."
+msgstr ""
+
+msgid "Son personas"
+msgstr ""
+
+msgid "Necesarios para tu posicionamiento"
+msgstr ""
+
+msgid "No hay nada que bloquear aquí."
+msgstr ""
+
+msgid "El modo SEO seguro los deja pasar siempre. Bloquearlos te haría perder posiciones."
+msgstr ""
+
+msgid "Bloquear este tipo de visitante"
+msgstr ""
+
+msgid "Todos los"
+msgstr ""
+
+msgid "reciben un 403."
+msgstr ""
+
+msgid "Frenarlos"
+msgstr ""
+
+msgid "Pueden entrar, pero a más de 20 peticiones por minuto reciben 429."
+msgstr ""
+
+msgid "Desafío JavaScript"
+msgstr ""
+
+msgid "Los bots no pueden pasarlo: en la práctica es un bloqueo que no afecta a personas."
+msgstr ""
+
+msgid "Bloquear este bot"
+msgstr ""
+
+msgid "Todas las peticiones de"
+msgstr ""
+
+msgid "reciben un 403, venga de la IP que venga."
+msgstr ""
+
+msgid "Frenar este bot"
+msgstr ""
+
+msgid "A más de 20 peticiones por minuto recibe 429 (los bots legítimos bajan el ritmo)."
+msgstr ""
+
+msgid "Permitir siempre este bot"
+msgstr ""
+
+msgid "Ninguna regla le afectará. Úsalo para tus monitores, apps o integraciones."
+msgstr ""
+
+msgid "Cualquiera puede copiar el nombre de un bot: úsalo solo si es tuyo."
+msgstr ""
+
+msgid "Investigar y actuar"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "Tipo de visitante"
+msgstr ""
+
+msgid "Solo esta URL"
+msgstr ""
+
+msgid "Sin peticiones en este periodo"
+msgstr ""
+
+msgid "Prueba con un periodo más largo."
+msgstr ""
+
+msgid "de toda la web"
+msgstr ""
+
+msgid "de personas"
+msgstr ""
+
+msgid "de la CPU PHP"
+msgstr ""
+
+msgid "de media"
+msgstr ""
+
+msgid "Ya frenadas"
+msgstr ""
+
+msgid "bloqueadas"
+msgstr ""
+
+msgid "simuladas"
+msgstr ""
+
+msgid "Endpoint de un plugin de tu web"
+msgstr ""
+
+msgid "Lo registra el plugin"
+msgstr ""
+
+msgid "Si es tuyo (analítica, latidos, tracking) y lo usan sobre todo personas, lo mejor es dejar de registrarlo."
+msgstr ""
+
+msgid "API pública de WordPress"
+msgstr ""
+
+msgid "Los scrapers la usan para copiar tu contenido de golpe. Las apps y algunas integraciones también: mira abajo quién la pide."
+msgstr ""
+
+msgid "admin-ajax.php es compartido"
+msgstr ""
+
+msgid "Lo usan muchos plugins para el carrito, formularios o búsquedas. No lo bloquees entero: actúa solo sobre los bots que abusan."
+msgstr ""
+
+msgid "Ya tienes reglas que le afectan"
+msgstr ""
+
+msgid "desactivada"
+msgstr ""
+
+msgid "Tomar acciones"
+msgstr ""
+
+msgid "cada acción crea una regla que puedes editar o desactivar en Reglas"
+msgstr ""
+
+msgid "Recomendado"
+msgstr ""
+
+msgid "Quién lo pide"
+msgstr ""
+
+msgid "Ver"
+msgstr ""
+
+msgid "Por tipo de visitante"
+msgstr ""
+
+msgid "Bots que la piden"
+msgstr ""
+
+msgid "Ningún bot identificado."
+msgstr ""
+
+msgid "A qué horas"
+msgstr ""
+
+msgid "Personas"
+msgstr ""
+
+msgid "Comprobando el efecto con tu tráfico real…"
+msgstr ""
+
+msgid "En los últimos 7 días habría afectado a"
+msgstr ""
+
+msgid "las condiciones de ritmo solo se aplican en vivo"
+msgstr ""
+
+msgid "de esas peticiones parecen legítimas (personas o buscadores verificados)."
+msgstr ""
+
+msgid "Antes de aplicarla"
+msgstr ""
+
+msgid "Crear la regla"
+msgstr ""
+
+msgid "Se aplicará al momento."
+msgstr ""
+
+msgid "Estás en modo Monitor: se simulará hasta que actives Protección."
+msgstr ""
+
+msgid "Regla creada"
+msgstr ""
+
+msgid "¿Qué tipo de web tienes?"
+msgstr ""
+
+msgid "Así sabemos qué integraciones no debemos tocar nunca (pagos, formularios, apps)."
+msgstr ""
+
+msgid "Blog o revista"
+msgstr ""
+
+msgid "Contenido, noticias, artículos."
+msgstr ""
+
+msgid "Web de empresa"
+msgstr ""
+
+msgid "Servicios, contacto, portfolio."
+msgstr ""
+
+msgid "Tienda online"
+msgstr ""
+
+msgid "WooCommerce: protegemos pasarelas de pago y webhooks."
+msgstr ""
+
+msgid "Comunidad / socios"
+msgstr ""
+
+msgid "Usuarios que inician sesión a menudo."
+msgstr ""
+
+msgid "¿Tu web pasa por Cloudflare u otro proxy/CDN?"
+msgstr ""
+
+msgid "Es importante para ver la IP real de cada visitante. Si no lo sabes, deja \"No lo sé\": lo detectamos de forma segura."
+msgstr ""
+
+msgid "No lo sé"
+msgstr ""
+
+msgid "Detección automática y segura."
+msgstr ""
+
+msgid "Sí, Cloudflare"
+msgstr ""
+
+msgid "Usaremos la IP que envía Cloudflare."
+msgstr ""
+
+msgid "No, conexión directa"
+msgstr ""
+
+msgid "Servidor sin proxy delante."
+msgstr ""
+
+msgid "Otro proxy / balanceador"
+msgstr ""
+
+msgid "Usaremos X-Forwarded-For (configura los proxies de confianza después)."
+msgstr ""
+
+msgid "¿Cuánta protección quieres?"
+msgstr ""
+
+msgid "Puedes cambiarlo cuando quieras. Ningún nivel bloquea a Google, Bing ni a tus visitantes normales."
+msgstr ""
+
+msgid "Suave"
+msgstr ""
+
+msgid "Solo ataques claros: escáneres, inyecciones, fuerza bruta, buscadores falsos."
+msgstr ""
+
+msgid "Equilibrada"
+msgstr ""
+
+msgid "Lo anterior + desafío invisible a navegadores sospechosos."
+msgstr ""
+
+msgid "Estricta"
+msgstr ""
+
+msgid "Además bloquea scripts, bots sin identificar y \"navegadores\" desde datacenters."
+msgstr ""
+
+msgid "¿Qué hacemos con los robots de inteligencia artificial?"
+msgstr ""
+
+msgid "GPTBot (ChatGPT), ClaudeBot, Perplexity, CCBot… leen tu web para entrenar o responder. No afectan a Google."
+msgstr ""
+
+msgid "Dejarles pasar"
+msgstr ""
+
+msgid "Puedes aparecer como fuente en respuestas de IA."
+msgstr ""
+
+msgid "Bloquearlos"
+msgstr ""
+
+msgid "Protege tu contenido de ser copiado por IA."
+msgstr ""
+
+msgid "¿Y las herramientas SEO de terceros?"
+msgstr ""
+
+msgid "Ahrefs, Semrush, Majestic… las usa la competencia para analizarte. No son Google."
+msgstr ""
+
+msgid "Permitirlas"
+msgstr ""
+
+msgid "Si tú mismo usas estas herramientas."
+msgstr ""
+
+msgid "Frenarlas"
+msgstr ""
+
+msgid "Pueden entrar, pero despacio para no cargar el servidor."
+msgstr ""
+
+msgid "Bloquearlas"
+msgstr ""
+
+msgid "Nadie podrá auditar tu web con ellas."
+msgstr ""
+
+msgid "¿Usas apps o servicios que se conectan a tu web?"
+msgstr ""
+
+msgid "Por ejemplo: apps móviles, Zapier, CRMs, sincronizadores, pasarelas de pago. Si sí, nunca filtraremos la API REST."
+msgstr ""
+
+msgid "No / no lo sé"
+msgstr ""
+
+msgid "Filtramos la API con las reglas normales."
+msgstr ""
+
+msgid "Excluimos /wp-json/ de los filtros."
+msgstr ""
+
+msgid "¿Cómo quieres empezar?"
+msgstr ""
+
+msgid "Lo más seguro es observar unos días y luego activar la protección desde \"Control de amenazas\"."
+msgstr ""
+
+msgid "Observar primero"
+msgstr ""
+
+msgid "Registra y simula (\"bloquearía\") sin bloquear nada."
+msgstr ""
+
+msgid "Proteger ya"
+msgstr ""
+
+msgid "Las reglas empiezan a bloquear desde este momento."
+msgstr ""
+
+msgid "← Atrás"
+msgstr ""
+
+msgid "Paso"
+msgstr ""
+
+msgid "Aplicar configuración"
+msgstr ""
+
+msgid "¡Listo! Tu web está configurada"
+msgstr ""
+
+msgid "reglas activadas"
+msgstr ""
+
+msgid "La protección ya está funcionando."
+msgstr ""
+
+msgid "Estás en modo observación. En unos días revisa \"Control de amenazas\" y pulsa \"Pasar a modo Protección\"."
+msgstr ""
+
+msgid "Googlebot, Bingbot y demás buscadores verificados, tu IP y los administradores nunca se bloquean."
+msgstr ""
+
+msgid "DOMContentLoaded"
+msgstr ""
+
+msgid "Inyecta código malicioso"
+msgstr ""
+
+msgid "Envía SQL, scripts o rutas trucadas para tomar el control de la web o robar datos."
+msgstr ""
+
+msgid "Busca archivos vulnerables"
+msgstr ""
+
+msgid "Prueba rutas como .env, wp-config, copias de seguridad o puertas traseras para encontrar un punto débil."
+msgstr ""
+
+msgid "Ataca tu login"
+msgstr ""
+
+msgid "Envía usuarios y contraseñas al formulario de acceso para entrar en tu web."
+msgstr ""
+
+msgid "Ronda la página de acceso"
+msgstr ""
+
+msgid "Abre la página de acceso, normalmente justo antes de un ataque de contraseñas."
+msgstr ""
+
+msgid "Ataca por XML-RPC"
+msgstr ""
+
+msgid "Usa xmlrpc.php para probar cientos de contraseñas en una sola petición o lanzar ataques."
+msgstr ""
+
+msgid "Busca tus usuarios"
+msgstr ""
+
+msgid "Saca la lista de usuarios de tu web para luego atacar sus contraseñas."
+msgstr ""
+
+msgid "Intenta entrar al administrador"
+msgstr ""
+
+msgid "Pide páginas de /wp-admin sin haber iniciado sesión."
+msgstr ""
+
+msgid "Envía formularios"
+msgstr ""
+
+msgid "Manda datos a tus formularios: spam en comentarios y contacto o pruebas automáticas."
+msgstr ""
+
+msgid "Toca el carrito y el pago"
+msgstr ""
+
+msgid "Añade productos o abre el pago de forma automática: fraude, pruebas de tarjetas o bloqueo de stock."
+msgstr ""
+
+msgid "Hace búsquedas en tu web"
+msgstr ""
+
+msgid "Lanza búsquedas internas en masa: cargan la base de datos o meten spam."
+msgstr ""
+
+msgid "Copia tu contenido"
+msgstr ""
+
+msgid "Recorre tus páginas y descarga su contenido: textos, precios o productos."
+msgstr ""
+
+msgid "Lee tu API"
+msgstr ""
+
+msgid "Descarga datos directamente de la API de WordPress."
+msgstr ""
+
+msgid "Lee el sitemap y los feeds"
+msgstr ""
+
+msgid "Usa el sitemap o el RSS para descubrir todas tus páginas de golpe."
+msgstr ""
+
+msgid "Descarga archivos e imágenes"
+msgstr ""
+
+msgid "Descarga imágenes, estilos y otros archivos, gastando ancho de banda."
+msgstr ""
+
+msgid "Pide páginas que no existen"
+msgstr ""
+
+msgid "Prueba direcciones inventadas: errores 404 que gastan recursos del servidor."
+msgstr ""
+
+msgid "Ataques"
+msgstr ""
+
+msgid "Spam y fraude"
+msgstr ""
+
+msgid "Copia de contenido"
+msgstr ""
+
+msgid "Páginas inexistentes"
+msgstr ""
+
+msgid "las últimas 24 horas"
+msgstr ""
+
+msgid "los últimos 7 días"
+msgstr ""
+
+msgid "los últimos 30 días"
+msgstr ""
+
+msgid "menos de 1 s"
+msgstr ""
+
+msgid " y "
+msgstr ""
+
+msgid "visita tu web"
+msgstr ""
+
+msgid "Se hace pasar por"
+msgstr ""
+
+msgid "Frenado en parte"
+msgstr ""
+
+msgid "Entra libremente"
+msgstr ""
+
+msgid "Expedientes de amenazas"
+msgstr ""
+
+msgid "Todo lo que hacen en tu web los bots peligrosos: cuántas veces entran, cuánto tiempo se quedan, qué páginas visitan y qué intentan, explicado paso a paso."
+msgstr ""
+
+msgid "Ningún bot peligroso en este periodo"
+msgstr ""
+
+msgid "Cuando un bot con riesgo alto o un buscador falso visite tu web, aquí verás todo lo que hace."
+msgstr ""
+
+msgid "Exposición"
+msgstr ""
+
+msgid "de su tráfico entra sin bloquear"
+msgstr ""
+
+msgid "Informe de amenazas"
+msgstr ""
+
+msgid "En"
+msgstr ""
+
+msgid "bot peligroso"
+msgstr ""
+
+msgid "bots peligrosos"
+msgstr ""
+
+msgid "entraron"
+msgstr ""
+
+msgid "veces"
+msgstr ""
+
+msgid "en tu web, pasaron"
+msgstr ""
+
+msgid "dentro y visitaron"
+msgstr ""
+
+msgid "páginas"
+msgstr ""
+
+msgid "intentos de ataque"
+msgstr ""
+
+msgid "siguen entrando libremente"
+msgstr ""
+
+msgid "Todos están bloqueados o frenados"
+msgstr ""
+
+msgid "peticiones se habrían bloqueado en modo Protección"
+msgstr ""
+
+msgid "Accesos"
+msgstr ""
+
+msgid "peticiones de bots peligrosos"
+msgstr ""
+
+msgid "Tiempo dentro"
+msgstr ""
+
+msgid "visitas"
+msgstr ""
+
+msgid "Servidor consumido"
+msgstr ""
+
+msgid "tiempo de CPU para atenderlos"
+msgstr ""
+
+msgid "Qué están haciendo"
+msgstr ""
+
+msgid "cada petición, clasificada"
+msgstr ""
+
+msgid "Cuándo actúan"
+msgstr ""
+
+msgid "por día"
+msgstr ""
+
+msgid "por hora"
+msgstr ""
+
+msgid "Mapa de calor"
+msgstr ""
+
+msgid "día de la semana y hora (hora local)"
+msgstr ""
+
+msgid "Páginas que más atacan"
+msgstr ""
+
+msgid "dónde se concentran y qué intentan en cada una"
+msgstr ""
+
+msgid "bot"
+msgstr ""
+
+msgid "Desde dónde atacan"
+msgstr ""
+
+msgid "países y redes de origen"
+msgstr ""
+
+msgid "Expedientes"
+msgstr ""
+
+msgid "Ordenados de más a menos peligroso. Pulsa un expediente para ver todo lo que ha hecho, visita a visita y petición a petición."
+msgstr ""
+
+msgid "Entran libremente"
+msgstr ""
+
+msgid "Atacan"
+msgstr ""
+
+msgid "Copian contenido"
+msgstr ""
+
+msgid "Buscadores falsos"
+msgstr ""
+
+msgid "Redes con varios atacantes"
+msgstr ""
+
+msgid "IPs peligrosas"
+msgstr ""
+
+msgid "Cada bot viene de una red distinta."
+msgstr ""
+
+msgid "Ningún bot en este filtro"
+msgstr ""
+
+msgid "accesos"
+msgstr ""
+
+msgid "dentro de la web"
+msgstr ""
+
+msgid "Primera vez"
+msgstr ""
+
+msgid "última"
+msgstr ""
+
+msgid "Ver expediente"
+msgstr ""
+
+msgid "Cargando expediente…"
+msgstr ""
+
+msgid "Llegó por primera vez el"
+msgstr ""
+
+msgid "desde"
+msgstr ""
+
+msgid "Su última petición fue"
+msgstr ""
+
+msgid "Dice ser"
+msgstr ""
+
+msgid "pero la comprobación DNS demuestra que es falso: se hace pasar por un buscador para que no lo bloquees."
+msgstr ""
+
+msgid "Ha entrado"
+msgstr ""
+
+msgid "en"
+msgstr ""
+
+msgid "visita"
+msgstr ""
+
+msgid "visitas distintas"
+msgstr ""
+
+msgid "y ha pasado"
+msgstr ""
+
+msgid "dentro de tu web"
+msgstr ""
+
+msgid "la visita más larga duró"
+msgstr ""
+
+msgid "Ha recorrido"
+msgstr ""
+
+msgid "páginas distintas"
+msgstr ""
+
+msgid "Lo que más hace:"
+msgstr ""
+
+msgid "El servidor le respondió con error"
+msgstr ""
+
+msgid "(páginas inexistentes, accesos denegados…)."
+msgstr ""
+
+msgid "Bots Lab Pro ha bloqueado o frenado"
+msgstr ""
+
+msgid "de sus peticiones."
+msgstr ""
+
+msgid "Está en tu lista de bloqueo: sus próximas visitas se cortarán antes de cargar WordPress."
+msgstr ""
+
+msgid "Ninguna de sus peticiones ha sido bloqueada: sigue entrando libremente."
+msgstr ""
+
+msgid "En modo Protección se habrían bloqueado"
+msgstr ""
+
+msgid "Su red"
+msgstr ""
+
+msgid "tiene"
+msgstr ""
+
+msgid "IPs peligrosas más"
+msgstr ""
+
+msgid "probablemente es una granja de bots."
+msgstr ""
+
+msgid "Consumo de tu servidor:"
+msgstr ""
+
+msgid "de tiempo de procesamiento para atenderlo."
+msgstr ""
+
+msgid "Expediente"
+msgstr ""
+
+msgid "Qué hace"
+msgstr ""
+
+msgid "Visitas"
+msgstr ""
+
+msgid "Páginas"
+msgstr ""
+
+msgid "Petición a petición"
+msgstr ""
+
+msgid "Horario"
+msgstr ""
+
+msgid "Visita más larga"
+msgstr ""
+
+msgid "Lo que ha pasado"
+msgstr ""
+
+msgid "A qué hora entra (hora local)"
+msgstr ""
+
+msgid "Es un buscador real: bloquearlo dañaría tu posicionamiento."
+msgstr ""
+
+msgid "Bloquear su red"
+msgstr ""
+
+msgid "Bloquear 24 h"
+msgstr ""
+
+msgid "Expulsar ahora"
+msgstr ""
+
+msgid "Acciones de Bots Lab Pro"
+msgstr ""
+
+msgid "Actúa sobre este bot"
+msgstr ""
+
+msgid "La versión gratuita solo analiza. Pulsa una acción para ver lo que haría."
+msgstr ""
+
+msgid "Ya está en tu lista de bloqueo."
+msgstr ""
+
+msgid "Todo se puede deshacer en Listas IP."
+msgstr ""
+
+msgid "Más acciones…"
+msgstr ""
+
+msgid "Se bloqueará esta IP de forma permanente, antes de que cargue WordPress."
+msgstr ""
+
+msgid "Se bloqueará toda su red"
+msgstr ""
+
+msgid "Se bloqueará esta IP durante 24 horas."
+msgstr ""
+
+msgid "Se cerrará su sesión y no podrá entrar durante 30 minutos."
+msgstr ""
+
+msgid "Quedará en seguimiento en Control de amenazas."
+msgstr ""
+
+msgid "Lo que intentó exactamente"
+msgstr ""
+
+msgid "peticiones de ataque con sus datos"
+msgstr ""
+
+msgid "Reglas que ha activado"
+msgstr ""
+
+msgid "Sin visitas registradas"
+msgstr ""
+
+msgid "Visita"
+msgstr ""
+
+msgid "Veces"
+msgstr ""
+
+msgid "Respuesta"
+msgstr ""
+
+msgid "Filtrar por ruta, código o acción…"
+msgstr ""
+
+msgid "últimas peticiones"
+msgstr ""
+
+msgid "Petición"
+msgstr ""
+
+msgid "Qué es"
+msgstr ""
+
+msgid "Resultado"
+msgstr ""
+
+msgid "Tiempo"
+msgstr ""
+
+msgid "Regla"
+msgstr ""
+
+msgid "Ataque distribuido contra tu login"
+msgstr ""
+
+msgid "Ataque distribuido por XML-RPC"
+msgstr ""
+
+msgid "Escaneo coordinado de archivos vulnerables"
+msgstr ""
+
+msgid "Inyección de código desde muchas IPs"
+msgstr ""
+
+msgid "Búsqueda coordinada de tus usuarios"
+msgstr ""
+
+msgid "Asalto coordinado al administrador"
+msgstr ""
+
+msgid "Spam coordinado en formularios"
+msgstr ""
+
+msgid "Fraude coordinado en el carrito"
+msgstr ""
+
+msgid "Búsquedas masivas coordinadas"
+msgstr ""
+
+msgid "Copia coordinada de tu contenido"
+msgstr ""
+
+msgid "Extracción coordinada por la API"
+msgstr ""
+
+msgid "Rastreo coordinado de tu web"
+msgstr ""
+
+msgid "Ataque coordinado"
+msgstr ""
+
+msgid "Mismas URLs"
+msgstr ""
+
+msgid "Mismo user-agent"
+msgstr ""
+
+msgid "Misma red"
+msgstr ""
+
+msgid "Mismo proveedor"
+msgstr ""
+
+msgid "Todas bloqueadas"
+msgstr ""
+
+msgid "sin bloquear"
+msgstr ""
+
+msgid "Ninguna bloqueada"
+msgstr ""
+
+msgid "Ataques coordinados"
+msgstr ""
+
+msgid "Buscando IPs que actúan juntas…"
+msgstr ""
+
+msgid "IPs distintas que atacan las mismas URLs, usan el mismo navegador o vienen de la misma red. Cada grupo es una sola amenaza y se puede cortar de una vez."
+msgstr ""
+
+msgid "Ningún ataque coordinado en este periodo"
+msgstr ""
+
+msgid "Las IPs peligrosas que hay actúan cada una por su cuenta."
+msgstr ""
+
+msgid "Redes"
+msgstr ""
+
+msgid "Ver campaña"
+msgstr ""
+
+msgid "Se bloquearán sus redes completas (/24) con 2 o más IPs atacantes:"
+msgstr ""
+
+msgid "Tu propia red nunca se incluye."
+msgstr ""
+
+msgid "Se añadirán a tu lista de bloqueo las IPs de esta campaña que aún entran:"
+msgstr ""
+
+msgid "Nunca se incluyen tu IP ni buscadores verificados."
+msgstr ""
+
+msgid "Bloquear las redes de la campaña"
+msgstr ""
+
+msgid "Bloquear toda la campaña"
+msgstr ""
+
+msgid "redes bloqueadas"
+msgstr ""
+
+msgid "Campaña"
+msgstr ""
+
+msgid "Atacan las mismas URLs poco habituales:"
+msgstr ""
+
+msgid "Visitantes normales no piden estas direcciones a la vez."
+msgstr ""
+
+msgid "Usan exactamente el mismo user-agent desde IPs distintas: es la firma de una misma herramienta repartida en varios servidores."
+msgstr ""
+
+msgid "Varias IPs vienen de la misma red:"
+msgstr ""
+
+msgid "Típico de granjas de bots en un mismo proveedor."
+msgstr ""
+
+msgid "La mayoría salen del mismo proveedor:"
+msgstr ""
+
+msgid "de ellas se hacen pasar por buscadores (Google, Bing…) y la comprobación DNS lo desmiente."
+msgstr ""
+
+msgid "IPs siguen entrando libremente."
+msgstr ""
+
+msgid "Todas las IPs de la campaña están bloqueadas."
+msgstr ""
+
+msgid "del"
+msgstr ""
+
+msgid "al"
+msgstr ""
+
+msgid "URLs"
+msgstr ""
+
+msgid "User-agents"
+msgstr ""
+
+msgid "Cortar la campaña es de Bots Lab Pro"
+msgstr ""
+
+msgid "Corta la campaña entera"
+msgstr ""
+
+msgid "Pulsa una acción para ver lo que haría."
+msgstr ""
+
+msgid "Bloquear las"
+msgstr ""
+
+msgid "Bloquear sus redes"
+msgstr ""
+
+msgid "Por qué sabemos que actúan juntas"
+msgstr ""
+
+msgid "Qué hacen"
+msgstr ""
+
+msgid "URLs atacadas"
+msgstr ""
+
+msgid "Proveedores (ASN)"
+msgstr ""
+
+msgid "sin user-agent"
+msgstr ""
+
+msgid "IPs de la campaña"
+msgstr ""
+
+msgid "pulsa una para ver su expediente"
+msgstr ""
+
+msgid "Entrenar modelos de IA"
+msgstr ""
+
+msgid "Entrenamiento"
+msgstr ""
+
+msgid "Copian tu contenido para entrenar sus modelos. No te envían visitas a cambio."
+msgstr ""
+
+msgid "Buscadores con IA"
+msgstr ""
+
+msgid "Búsqueda IA"
+msgstr ""
+
+msgid "Indexan tu web para responder en buscadores con IA. Pueden citarte y enviarte visitas."
+msgstr ""
+
+msgid "Asistentes que leen por un usuario"
+msgstr ""
+
+msgid "Asistente"
+msgstr ""
+
+msgid "Leen una página en el momento en que alguien se lo pide a ChatGPT, Claude, Alexa…"
+msgstr ""
+
+msgid "Recopilación de datos"
+msgstr ""
+
+msgid "Datos"
+msgstr ""
+
+msgid "Crean bases de datos de la web que luego venden o ceden a empresas de IA."
+msgstr ""
+
+msgid "Artículos y páginas"
+msgstr ""
+
+msgid "Productos"
+msgstr ""
+
+msgid "Categorías y listados"
+msgstr ""
+
+msgid "Imágenes y archivos"
+msgstr ""
+
+msgid "Sitemaps y feeds"
+msgstr ""
+
+msgid "API de WordPress"
+msgstr ""
+
+msgid "Portada"
+msgstr ""
+
+msgid "robots.txt y llms.txt"
+msgstr ""
+
+msgid "Limitar"
+msgstr ""
+
+msgid "Control de bots de IA"
+msgstr ""
+
+msgid "Qué empresas de inteligencia artificial leen tu web, para qué usan tu contenido y qué páginas se llevan. Decide quién entra, quién va despacio y quién no."
+msgstr ""
+
+msgid "Política de IA guardada"
+msgstr ""
+
+msgid "De tu tráfico"
+msgstr ""
+
+msgid "son rastreadores de IA"
+msgstr ""
+
+msgid "Bots de IA"
+msgstr ""
+
+msgid "rastreador de IA"
+msgstr ""
+
+msgid "rastreadores de IA"
+msgstr ""
+
+msgid "empresa"
+msgstr ""
+
+msgid "empresas"
+msgstr ""
+
+msgid "leyeron"
+msgstr ""
+
+msgid "de tu web en"
+msgstr ""
+
+msgid "Ningún rastreador de IA ha visitado tu web en este periodo. Puedes dejar preparada tu política para cuando lleguen."
+msgstr ""
+
+msgid "de todo el tráfico"
+msgstr ""
+
+msgid "Páginas leídas"
+msgstr ""
+
+msgid "IPs distintas"
+msgstr ""
+
+msgid "Empresas"
+msgstr ""
+
+msgid "rastreadores"
+msgstr ""
+
+msgid "Bloqueadas o frenadas"
+msgstr ""
+
+msgid "de sus peticiones"
+msgstr ""
+
+msgid "Para qué usan tu contenido"
+msgstr ""
+
+msgid "cada rastreador, según lo que declara su empresa"
+msgstr ""
+
+msgid "Cuándo leen tu web"
+msgstr ""
+
+msgid "Qué contenido se llevan"
+msgstr ""
+
+msgid "peticiones por tipo de contenido"
+msgstr ""
+
+msgid "Rastreadores de IA"
+msgstr ""
+
+msgid "Elige qué hace cada uno: permitir, limitar su velocidad o bloquearlo. Un rastreador permitido sigue pasando por todas tus reglas de seguridad."
+msgstr ""
+
+msgid "Aún no han visitado tu web"
+msgstr ""
+
+msgid "puedes decidir ya qué harán cuando lleguen"
+msgstr ""
+
+msgid "solo robots.txt"
+msgstr ""
+
+msgid "Contenido protegido"
+msgstr ""
+
+msgid "zonas de tu web que ningún rastreador de IA puede leer"
+msgstr ""
+
+msgid "Lo que más leen:"
+msgstr ""
+
+msgid "Velocidad para los rastreadores en «Limitar»"
+msgstr ""
+
+msgid "peticiones por minuto; el resto recibe «vuelve más tarde» (429)"
+msgstr ""
+
+msgid "Rastreadores de IA que no están en la lista"
+msgstr ""
+
+msgid "robots.txt para IA"
+msgstr ""
+
+msgid "las mismas reglas, escritas para los rastreadores que respetan robots.txt"
+msgstr ""
+
+msgid "Añadir estas directivas a mi robots.txt"
+msgstr ""
+
+msgid "# Ningún rastreador bloqueado todavía: no hace falta añadir nada."
+msgstr ""
+
+msgid "Copiar"
+msgstr ""
+
+msgid "Se actualiza al guardar la política."
+msgstr ""
+
+msgid "Política de bots de IA"
+msgstr ""
+
+msgid "Guardada. Se aplica antes de que cargue WordPress."
+msgstr ""
+
+msgid "Todavía sin configurar: todos los rastreadores de IA pasan por tus reglas normales."
+msgstr ""
+
+msgid "En modo monitor solo se simula."
+msgstr ""
+
+msgid "Guardar política"
+msgstr ""
+
+msgid "Ningún rastreador de IA de este tipo"
+msgstr ""
+
+msgid "Cuando visiten tu web aparecerán aquí con todo lo que leen."
+msgstr ""
+
+msgid "Rastreador sin catalogar: sigue la opción «no están en la lista»."
+msgstr ""
+
+msgid "frenadas"
+msgstr ""
+
+msgid "Consultas masivas de precios"
+msgstr ""
+
+msgid "Precios"
+msgstr ""
+
+msgid "Piden precios y variaciones de productos sin parar, normalmente para vigilarte desde la competencia."
+msgstr ""
+
+msgid "Copia del catálogo"
+msgstr ""
+
+msgid "Catálogo"
+msgstr ""
+
+msgid "Recorren todas tus fichas de producto para llevarse fotos, textos y precios."
+msgstr ""
+
+msgid "Abuso de búsquedas y filtros"
+msgstr ""
+
+msgid "Búsquedas"
+msgstr ""
+
+msgid "Combinan búsquedas, filtros y órdenes sin fin: cargan mucho la base de datos."
+msgstr ""
+
+msgid "Pagos automatizados"
+msgstr ""
+
+msgid "Pagos"
+msgstr ""
+
+msgid "Intentan pagar una y otra vez: pruebas de tarjetas robadas o pedidos falsos."
+msgstr ""
+
+msgid "Pruebas de cupones"
+msgstr ""
+
+msgid "Cupones"
+msgstr ""
+
+msgid "Prueban códigos de descuento uno detrás de otro hasta acertar."
+msgstr ""
+
+msgid "Abuso de AJAX"
+msgstr ""
+
+msgid "AJAX"
+msgstr ""
+
+msgid "Llaman en bucle a los puntos AJAX de la tienda y de WordPress, gastando servidor."
+msgstr ""
+
+msgid "Carritos automatizados"
+msgstr ""
+
+msgid "Carrito"
+msgstr ""
+
+msgid "Añaden y quitan productos de forma automática: bloquean stock o preparan fraudes."
+msgstr ""
+
+msgid "Protección WooCommerce"
+msgstr ""
+
+msgid "Bots que vigilan tus precios, copian tu catálogo, prueban cupones o tarjetas y abusan del carrito. Con límites pensados para no frenar nunca a tus clientes ni a tus pasarelas de pago."
+msgstr ""
+
+msgid "Protección de la tienda guardada"
+msgstr ""
+
+msgid "WooCommerce no está activo en esta web"
+msgstr ""
+
+msgid "El módulo analiza igualmente las rutas típicas de una tienda. La protección empieza a funcionar sola en cuanto actives WooCommerce."
+msgstr ""
+
+msgid "Tráfico automático"
+msgstr ""
+
+msgid "de las peticiones a tu tienda"
+msgstr ""
+
+msgid "Tienda"
+msgstr ""
+
+msgid "tu tienda recibió"
+msgstr ""
+
+msgid "IP superó"
+msgstr ""
+
+msgid "IPs superaron"
+msgstr ""
+
+msgid "los límites de uso normal de una tienda."
+msgstr ""
+
+msgid "Todavía no hay actividad de tienda registrada en este periodo."
+msgstr ""
+
+msgid "IPs sospechosas"
+msgstr ""
+
+msgid "Ninguna IP por encima de los límites"
+msgstr ""
+
+msgid "protecciones activas"
+msgstr ""
+
+msgid "Protección sin activar"
+msgstr ""
+
+msgid "Peticiones a la tienda"
+msgstr ""
+
+msgid "Automáticas"
+msgstr ""
+
+msgid "IPs de bots"
+msgstr ""
+
+msgid "por encima de los límites"
+msgstr ""
+
+msgid "Frenadas"
+msgstr ""
+
+msgid "peticiones paradas"
+msgstr ""
+
+msgid "Qué están haciendo en tu tienda"
+msgstr ""
+
+msgid "pulsa un tipo para ver quién lo hace"
+msgstr ""
+
+msgid "sospechosa"
+msgstr ""
+
+msgid "sospechosas"
+msgstr ""
+
+msgid "Protegido"
+msgstr ""
+
+msgid "Cuándo ocurre"
+msgstr ""
+
+msgid "Han superado al menos una vez el límite de uso normal. Ordenadas de más a menos peligrosas."
+msgstr ""
+
+msgid "Límites de protección"
+msgstr ""
+
+msgid "por IP. Al superarlo, esa IP queda bloqueada el tiempo indicado."
+msgstr ""
+
+msgid "Máximo"
+msgstr ""
+
+msgid "min"
+msgstr ""
+
+msgid "Nunca filtrar (pasarelas de pago, webhooks, integraciones)"
+msgstr ""
+
+msgid "Triple de margen a los clientes reales"
+msgstr ""
+
+msgid "Clientes con sesión iniciada: nunca se cuentan."
+msgstr ""
+
+msgid "Pasarelas de pago y webhooks de la lista: nunca se cuentan."
+msgstr ""
+
+msgid "Buscadores y servicios verificados: nunca se cuentan."
+msgstr ""
+
+msgid "Navegadores reales (con JavaScript) tienen el triple de margen en precios, catálogo, búsquedas y AJAX."
+msgstr ""
+
+msgid "Protección de la tienda"
+msgstr ""
+
+msgid "Todavía sin activar: solo se analiza."
+msgstr ""
+
+msgid "Guardar protección"
+msgstr ""
+
+msgid "Nadie por encima de los límites"
+msgstr ""
+
+msgid "Ninguna IP ha usado tu tienda de forma anormal en este periodo."
+msgstr ""
+
+msgid "Pico"
+msgstr ""
+
+msgid "Navegador real"
+msgstr ""
+
+msgid "límite"
+msgstr ""
+
+msgid "Tomar muestra"
+msgstr ""
+
+msgid "Muestra guardada"
+msgstr ""
+
+msgid "Pulsa \"Tomar muestra\" arriba."
+msgstr ""
+
+msgid "Este hosting no expone este dato"
+msgstr ""
+
+msgid "Todo funciona con holgura"
+msgstr ""
+
+msgid "Algunos recursos están altos"
+msgstr ""
+
+msgid "Recursos al límite"
+msgstr ""
+
+msgid "Última muestra"
+msgstr ""
+
+msgid "· cada"
+msgstr ""
+
+msgid "min ·"
+msgstr ""
+
+msgid "· PHP"
+msgstr ""
+
+msgid "(usada vs disponible)"
+msgstr ""
+
+msgid "En uso"
+msgstr ""
+
+msgid "Caché (liberable)"
+msgstr ""
+
+msgid "Caché liberable"
+msgstr ""
+
+msgid "Disponible"
+msgstr ""
+
+msgid "Swap usada"
+msgstr ""
+
+msgid "Sin swap"
+msgstr ""
+
+msgid "PHP (petición)"
+msgstr ""
+
+msgid "carga no disponible"
+msgstr ""
+
+msgid "carga"
+msgstr ""
+
+msgid "núcleos"
+msgstr ""
+
+msgid "Carga 1/5/15"
+msgstr ""
+
+msgid "Por núcleo"
+msgstr ""
+
+msgid "Procesos"
+msgstr ""
+
+msgid "encendido"
+msgstr ""
+
+msgid "· media del intervalo"
+msgstr ""
+
+msgid "Libre"
+msgstr ""
+
+msgid "Base de datos"
+msgstr ""
+
+msgid "Libre %"
+msgstr ""
+
+msgid "abiertas"
+msgstr ""
+
+msgid "máx."
+msgstr ""
+
+msgid "Pico histórico"
+msgstr ""
+
+msgid "Ejecutando"
+msgstr ""
+
+msgid "Consultas/s"
+msgstr ""
+
+msgid "lentas"
+msgstr ""
+
+msgid "Buffer pool InnoDB"
+msgstr ""
+
+msgid "Acierto caché"
+msgstr ""
+
+msgid "Tablas tmp en disco"
+msgstr ""
+
+msgid "Conex. fallidas"
+msgstr ""
+
+msgid "OPcache"
+msgstr ""
+
+msgid "Desperdiciada"
+msgstr ""
+
+msgid "Aciertos"
+msgstr ""
+
+msgid "Scripts"
+msgstr ""
+
+msgid "Reinicios"
+msgstr ""
+
+msgid "Pídele a tu hosting que lo active: reduce mucho la CPU de PHP."
+msgstr ""
+
+msgid "Memoria en detalle"
+msgstr ""
+
+msgid "Fuente principal"
+msgstr ""
+
+msgid "RAM total del sistema"
+msgstr ""
+
+msgid "En uso (sin caché)"
+msgstr ""
+
+msgid "Caché + buffers"
+msgstr ""
+
+msgid "Libre real"
+msgstr ""
+
+msgid "Contenedor: uso / límite"
+msgstr ""
+
+msgid "PHP memory_limit"
+msgstr ""
+
+msgid "Ilimitado"
+msgstr ""
+
+msgid "WP_MEMORY_LIMIT / MAX"
+msgstr ""
+
+msgid "Pico de esta petición PHP"
+msgstr ""
+
+msgid "Red y umbrales"
+msgstr ""
+
+msgid "Red entrante"
+msgstr ""
+
+msgid "Red saliente"
+msgstr ""
+
+msgid "Memoria: aviso / crítico"
+msgstr ""
+
+msgid "Carga por núcleo: aviso / crítico"
+msgstr ""
+
+msgid "Disco: aviso / crítico"
+msgstr ""
+
+msgid "PHP max_execution_time"
+msgstr ""
+
+msgid "MySQL encendido"
+msgstr ""
+
+msgid "Límite del contenedor"
+msgstr ""
+
+msgid "Qué puede medir este servidor"
+msgstr ""
+
+msgid "disponibles"
+msgstr ""
+
+msgid "En hostings compartidos algunos datos están ocultos. Se muestran como \"No disponible\", nunca como cero."
+msgstr ""
+
+msgid "Qué está consumiendo ahora"
+msgstr ""
+
+msgid "Analizar procesos"
+msgstr ""
+
+msgid "Mide durante medio segundo qué programas (PHP, MySQL, servidor web…) usan más CPU y memoria, y qué consultas MySQL están en marcha."
+msgstr ""
+
+msgid "Crece"
+msgstr ""
+
+msgid "día"
+msgstr ""
+
+msgid "lleno en"
+msgstr ""
+
+msgid "días"
+msgstr ""
+
+msgid "Sin crecimiento apreciable"
+msgstr ""
+
+msgid "Procesos no disponibles"
+msgstr ""
+
+msgid "Tu hosting no deja ver los procesos del servidor (es normal en hosting compartido)."
+msgstr ""
+
+msgid "Programa"
+msgstr ""
+
+msgid "procesos visibles. La CPU es el porcentaje de toda la máquina medido durante 0,4 s. Si tu hosting solo te deja ver tus procesos, la lista se limita a ellos."
+msgstr ""
+
+msgid "Consultas MySQL en curso: tu usuario no tiene permiso para verlas."
+msgstr ""
+
+msgid "Consultas MySQL en curso"
+msgstr ""
+
+msgid "No hay consultas MySQL lentas en marcha ahora mismo."
+msgstr ""
+
+msgid "Histórico y consumo"
+msgstr ""
+
+msgid "Cada gráfico tiene un solo eje; las líneas discontinuas marcan capacidad o umbrales."
+msgstr ""
+
+msgid "6 h"
+msgstr ""
+
+msgid "90 días"
+msgstr ""
+
+msgid "La comparativa con el periodo anterior aparecerá cuando haya datos suficientes."
+msgstr ""
+
+msgid "Consultas MySQL/s"
+msgstr ""
+
+msgid "igual"
+msgstr ""
+
+msgid "Comparado con el periodo anterior"
+msgstr ""
+
+msgid "mismo número de horas justo antes"
+msgstr ""
+
+msgid "Recurso"
+msgstr ""
+
+msgid "Media ahora"
+msgstr ""
+
+msgid "Media antes"
+msgstr ""
+
+msgid "Cambio"
+msgstr ""
+
+msgid "Pico ahora"
+msgstr ""
+
+msgid "Pico antes"
+msgstr ""
+
+msgid "Sin muestras en este periodo"
+msgstr ""
+
+msgid "media"
+msgstr ""
+
+msgid "· p95"
+msgstr ""
+
+msgid "· máx"
+msgstr ""
+
+msgid "Memoria media"
+msgstr ""
+
+msgid "CPU media"
+msgstr ""
+
+msgid "Carga/núcleo media"
+msgstr ""
+
+msgid "pico"
+msgstr ""
+
+msgid "estable"
+msgstr ""
+
+msgid "Memoria usada vs total"
+msgstr ""
+
+msgid "Conexiones MySQL vs máximo"
+msgstr ""
+
+msgid "Consultas MySQL por segundo"
+msgstr ""
+
+msgid "Perfil por hora del día"
+msgstr ""
+
+#, python-format
+msgid "media de memoria % según la hora: ¿cuándo se consume más?"
+msgstr ""
+
+msgid "Usada"
+msgstr ""
+
+msgid "Disponible a partir de la siguiente muestra"
+msgstr ""
+
+msgid "Carga/núcleo"
+msgstr ""
+
+msgid "Aviso"
+msgstr ""
+
+msgid "Conexiones"
+msgstr ""
+
+msgid "Entrada"
+msgstr ""
+
+msgid "Salida"
+msgstr ""
+
+msgid "Base de datos y WordPress"
+msgstr ""
+
+msgid "Qué ocupa espacio y qué ralentiza la web."
+msgstr ""
+
+msgid "Recalcular"
+msgstr ""
+
+msgid "Sin recomendaciones"
+msgstr ""
+
+msgid "Configuración en buen estado."
+msgstr ""
+
+msgid "WordPress"
+msgstr ""
+
+msgid "Versión"
+msgstr ""
+
+msgid "Tema"
+msgstr ""
+
+msgid "Plugins activos"
+msgstr ""
+
+msgid "Usuarios"
+msgstr ""
+
+msgid "Caché de objetos"
+msgstr ""
+
+msgid "Caché de página"
+msgstr ""
+
+msgid "Opciones autocargadas"
+msgstr ""
+
+msgid "Transients (caducados)"
+msgstr ""
+
+msgid "Revisiones"
+msgstr ""
+
+msgid "Borradores auto / papelera"
+msgstr ""
+
+msgid "Comentarios spam"
+msgstr ""
+
+msgid "Postmeta huérfanos"
+msgstr ""
+
+msgid "Eventos cron (atrasados)"
+msgstr ""
+
+msgid "Uploads"
+msgstr ""
+
+msgid "archivos"
+msgstr ""
+
+msgid "(parcial)"
+msgstr ""
+
+msgid "Zona horaria"
+msgstr ""
+
+msgid "Sistema"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Funciones deshabilitadas"
+msgstr ""
+
+msgid "Opciones autocargadas más pesadas"
+msgstr ""
+
+msgid "Tablas"
+msgstr ""
+
+msgid "tablas ·"
+msgstr ""
+
+msgid "fragmentado"
+msgstr ""
+
+msgid "Tabla"
+msgstr ""
+
+msgid "Motor"
+msgstr ""
+
+msgid "Filas"
+msgstr ""
+
+msgid "Índices"
+msgstr ""
+
+msgid "Fragmentado"
+msgstr ""
+
+msgid "Peso"
+msgstr ""
+
+msgid "Alertas"
+msgstr ""
+
+msgid "Se generan cuando un recurso supera los umbrales de Ajustes."
+msgstr ""
+
+msgid "Fecha"
+msgstr ""
+
+msgid "Nivel"
+msgstr ""
+
+msgid "Mensaje"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Enviado"
+msgstr ""
+
+msgid "Sin alertas"
+msgstr ""
+
+msgid "Todo dentro de los umbrales."
+msgstr ""
+
+msgid "Memoria %"
+msgstr ""
+
+msgid "CPU %"
+msgstr ""
+
+msgid "Disco %"
+msgstr ""
+
+msgid "Conexiones MySQL %"
+msgstr ""
+
+msgid "Swap %"
+msgstr ""
+
+msgid "Ajustes del monitor"
+msgstr ""
+
+msgid "Umbrales de alerta por recurso"
+msgstr ""
+
+msgid "Activa o desactiva cada recurso y elige a partir de qué valor avisa. Los recursos que tu hosting no expone se ignoran."
+msgstr ""
+
+msgid "Alertar"
+msgstr ""
+
+msgid "Recogida de datos"
+msgstr ""
+
+msgid "Intervalo"
+msgstr ""
+
+msgid "Cada"
+msgstr ""
+
+msgid "Refresco en vivo"
+msgstr ""
+
+msgid "Retención (días)"
+msgstr ""
+
+msgid "Detalle completo (días)"
+msgstr ""
+
+msgid "Widget en el Escritorio"
+msgstr ""
+
+msgid "Avisos por email"
+msgstr ""
+
+msgid "Activar emails"
+msgstr ""
+
+msgid "Destinatarios (separados por coma)"
+msgstr ""
+
+msgid "Nombre del remitente"
+msgstr ""
+
+msgid "Críticos"
+msgstr ""
+
+msgid "Avisos"
+msgstr ""
+
+msgid "Resumen diario"
+msgstr ""
+
+msgid "Resumen semanal"
+msgstr ""
+
+msgid "Espera entre emails (min)"
+msgstr ""
+
+msgid "Asunto crítico"
+msgstr ""
+
+msgid "Asunto aviso"
+msgstr ""
+
+msgid "Asunto diario"
+msgstr ""
+
+msgid "Asunto semanal"
+msgstr ""
+
+msgid "Resumen"
+msgstr ""
+
+msgid "WooCommerce"
+msgstr ""
+
+msgid "Listas IP"
+msgstr ""
+
+msgid "Analizar logs"
+msgstr ""
+
+msgid "Ajustes"
+msgstr ""
+
+msgid "Sección"
+msgstr ""
+
+msgid "Bloquéalos con Pro"
+msgstr ""
+
+msgid "Amenazas sin bloquear en las últimas 24 horas"
+msgstr ""
+
+msgid "Este panel necesita JavaScript."
+msgstr ""
+
+msgid "Protegiendo"
+msgstr ""
+
+msgid "Carga"
+msgstr ""
+
+msgid "Peticiones 24 h"
+msgstr ""
+
+msgid "De bots"
+msgstr ""
+
+#, python-format
+msgid "Último %d día"
+msgid_plural "Últimos %d días"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%1$d de %2$d reglas activas compiladas y listas."
+msgstr ""
+
+msgid "3 pagos fallidos seguidos"
+msgstr ""
+
+msgid "3 · Elevado"
+msgstr ""
+
+msgid "4 · Alto"
+msgstr ""
+
+msgid "412 peticiones hostiles en 15 minutos (lo normal: 9)."
+msgstr ""
+
+msgid "5 · Ataque en curso"
+msgstr ""
+
+msgid "5, 50 o 100 webs protegidas desde una sola pantalla."
+msgstr ""
+
+msgid "A cambio, los asistentes de IA te enviaron"
+msgstr ""
+
+msgid "Abrir panel"
+msgstr ""
+
+msgid "Acaparamiento de stock"
+msgstr ""
+
+msgid "Acción remota"
+msgstr ""
+
+msgid "Activa"
+msgstr ""
+
+msgid "Activa el modo Protección en esa web"
+msgstr ""
+
+msgid "Activa el piloto automático en esa web"
+msgstr ""
+
+msgid "Activa la protección automática de las reglas: lo que hoy solo se simula pasa a aplicarse."
+msgstr ""
+
+msgid "Activa la protección automática: cada amenaza nueva y cada red atacante se bloquea sola en menos de 5 minutos."
+msgstr ""
+
+msgid "Activa la protección, el piloto automático o envía el informe de otra web sin entrar en ella."
+msgstr ""
+
+msgid "Activa límites por IP para precios, catálogo, cupones, carrito, stock, cuentas y reseñas, y el escudo antifraude del checkout."
+msgstr ""
+
+msgid "Activa más de 20 reglas recomendadas y crea las tuyas por ruta, país, red, agente o riesgo."
+msgstr ""
+
+msgid "Activa «Detectar IPs de datacenter» o sube una base ASN en Ajustes."
+msgstr ""
+
+msgid "Activar"
+msgstr ""
+
+msgid "Activar alertas de Telegram"
+msgstr ""
+
+msgid "Activar el modo Protección"
+msgstr ""
+
+msgid "Activar protección temprana"
+msgstr ""
+
+msgid "Actualizada"
+msgstr ""
+
+msgid "Actualizar listas"
+msgstr ""
+
+msgid "Agencia"
+msgstr ""
+
+msgid "Agrupados cada 10 minutos, nunca uno por bot."
+msgstr ""
+
+msgid "Ahora"
+msgstr ""
+
+msgid "Ajusta el modo SEO seguro, la retención, los avisos y la protección del login."
+msgstr ""
+
+msgid "Al momento"
+msgstr ""
+
+msgid "Alertas de Telegram"
+msgstr ""
+
+msgid "Alertas de Telegram guardadas"
+msgstr ""
+
+msgid "Alto"
+msgstr ""
+
+msgid "Amenazas nuevas"
+msgstr ""
+
+msgid "Amenazas y bloqueos"
+msgstr ""
+
+msgid "Anonimiza IPs y decide cuánto se guarda cada tipo de dato."
+msgstr ""
+
+msgid "Anonimizar las IPs"
+msgstr ""
+
+msgid "Anonimizar pasados (días)"
+msgstr ""
+
+msgid "Ante un ataque masivo solo pasan visitas legítimas y buscadores verificados."
+msgstr ""
+
+msgid "Apagado"
+msgstr ""
+
+msgid "Aplicar recomendación"
+msgstr ""
+
+msgid "Aquí verás cada prueba de tarjetas o pedido falso que se frene."
+msgstr ""
+
+msgid "Archivos"
+msgstr ""
+
+msgid "Así los bots se frenan también en las páginas servidas desde caché, antes de llegar a PHP. Nunca incluye IPs permitidas ni buscadores verificados."
+msgstr ""
+
+msgid "Ataque en curso"
+msgstr ""
+
+msgid "Ataque en curso en tu web"
+msgstr ""
+
+msgid "Ataques en curso"
+msgstr ""
+
+msgid "Available in Bots Lab Pro"
+msgstr ""
+
+msgid "Avalancha de peticiones hostiles ahora mismo."
+msgstr ""
+
+msgid "Avisa al instante en Telegram de ataques, bloqueos y fraude en la tienda."
+msgstr ""
+
+msgid "Avisar desde el nivel"
+msgstr ""
+
+msgid "Añade a la lista blanca a todos los marcados."
+msgstr ""
+
+msgid "Añade sus IPs a la lista negra: reciben un 403 antes de cargar WordPress."
+msgstr ""
+
+msgid "Añaden cantidades enormes al carrito para dejar sin existencias los productos más buscados."
+msgstr ""
+
+msgid "Balance"
+msgstr ""
+
+msgid "Bloquea 24 horas a todos los seleccionados."
+msgstr ""
+
+msgid "Bloquea a quien usa el nombre de GPTBot, ChatGPT-User, OAI-SearchBot o PerplexityBot desde una IP que no es oficial."
+msgstr ""
+
+msgid "Bloquea al visitante 1 hora, 24 horas, 7 días o 30 días."
+msgstr ""
+
+msgid "Bloquea al visitante: su IP entra en la lista negra y recibe un 403 antes de que cargue WordPress."
+msgstr ""
+
+msgid "Bloquea de una vez a todos los visitantes que marques."
+msgstr ""
+
+msgid "Bloquea o permite IPs, redes y países, con caducidad opcional."
+msgstr ""
+
+msgid "Bloquea su red: corta el rango /24 completo desde el que ataca."
+msgstr ""
+
+msgid "Bloquea tu lista negra antes de que WordPress cargue plugins y tema."
+msgstr ""
+
+msgid "Bloqueada (403)"
+msgstr ""
+
+msgid "Bloqueada y baneada"
+msgstr ""
+
+msgid "Bloquear escáneres y herramientas de ataque"
+msgstr ""
+
+msgid "Bloquear la prueba de tarjetas"
+msgstr ""
+
+msgid "Bloquear red"
+msgstr ""
+
+msgid "Bloquear seleccionados"
+msgstr ""
+
+msgid "Bloquear suplantadores"
+msgstr ""
+
+msgid "Bloquear visitante"
+msgstr ""
+
+msgid "Bloqueo 24 h"
+msgstr ""
+
+msgid "Bloqueo de 24 h en bloque"
+msgstr ""
+
+msgid "Bloqueo por país y ciudad con total precisión."
+msgstr ""
+
+msgid "Bloqueo real, piloto automático, informes, alertas y panel de agencia"
+msgstr ""
+
+msgid "Bloqueo temporal"
+msgstr ""
+
+msgid "Bloqueos"
+msgstr ""
+
+msgid "Borra las peticiones y perfiles de los seleccionados."
+msgstr ""
+
+msgid "Borra sus peticiones y perfiles registrados."
+msgstr ""
+
+msgid "Borra todo lo guardado de una IP."
+msgstr ""
+
+msgid "Borrar datos de una persona"
+msgstr ""
+
+msgid "Borrar registros"
+msgstr ""
+
+msgid "Borrar sus datos"
+msgstr ""
+
+msgid "Bots Lab Pro a la medida de tu web."
+msgstr ""
+
+msgid "Bots Lab Pro puede publicar las directivas para bots de IA."
+msgstr ""
+
+msgid "Bots Lab Pro temprano"
+msgstr ""
+
+msgid "Bot en el checkout"
+msgstr ""
+
+msgid "Bots en la web"
+msgstr ""
+
+msgid "Bots que vigilan tus precios, copian tu catálogo, prueban cupones o tarjetas robadas, acaparan stock, crean cuentas falsas y abusan del carrito. Con límites pensados para no frenar nunca a tus clientes ni a tus pasarelas de pago."
+msgstr ""
+
+msgid "Buscador (no falso) con el modo SEO seguro: se permite."
+msgstr ""
+
+msgid "Buscador falso"
+msgstr ""
+
+msgid "Buscar"
+msgstr ""
+
+msgid "Buscar web o etiqueta…"
+msgstr ""
+
+msgid "Cada día 1"
+msgstr ""
+
+msgid "Cada lunes"
+msgstr ""
+
+msgid "Cada lunes, con la comparación con la semana anterior."
+msgstr ""
+
+msgid "Cada regla bloquea, frena, desafía o banea en tiempo real."
+msgstr ""
+
+msgid "Cada vez que guardes la política quedará anotado aquí."
+msgstr ""
+
+msgid "Cada web conserva su propia protección: si el panel se cae, ninguna deja de estar protegida."
+msgstr ""
+
+msgid "Calma"
+msgstr ""
+
+msgid "Carga de ataque"
+msgstr ""
+
+msgid "Casi sin tráfico hostil. Todo tranquilo."
+msgstr ""
+
+msgid "Checkout demasiado rápido"
+msgstr ""
+
+msgid "Cifras agregadas de la web (sin IPs ni datos de visitantes)."
+msgstr ""
+
+msgid "Cliente"
+msgstr ""
+
+#, python-format
+msgid "Coincide con la regla «%s»."
+msgstr ""
+
+msgid "Color de acento"
+msgstr ""
+
+msgid "Comparación con el periodo anterior"
+msgstr ""
+
+msgid "Compatibilidad"
+msgstr ""
+
+msgid "Compatible."
+msgstr ""
+
+msgid "Compruebas en segundos que todo llega."
+msgstr ""
+
+msgid "Conecta tus webs con su código para verlas aquí."
+msgstr ""
+
+msgid "Conecta tus webs con un código y contrólalas desde aquí."
+msgstr ""
+
+msgid "Conectada, pero no responde todavía:"
+msgstr ""
+
+msgid "Conectado"
+msgstr ""
+
+msgid "Conectar"
+msgstr ""
+
+msgid "Conectar esta web a un panel de agencia"
+msgstr ""
+
+msgid "Conectar una web"
+msgstr ""
+
+msgid "Consigue el ID del chat"
+msgstr ""
+
+msgid "Contacto"
+msgstr ""
+
+msgid "Control total sobre cada decisión automática."
+msgstr ""
+
+msgid "Control total sobre quién gestiona esta web."
+msgstr ""
+
+msgid "Controla 5, 50 o 100 webs desde aquí: protección, ataques, modo y piloto automático de cada una, con acciones remotas e informes con tu marca."
+msgstr ""
+
+msgid "Copia el código para conectar esta web a un panel de agencia."
+msgstr ""
+
+msgid "Copia su código de conexión"
+msgstr ""
+
+msgid "Copiar texto"
+msgstr ""
+
+msgid "Corriges una decisión en un segundo."
+msgstr ""
+
+msgid "Corta el rango /24 de cada IP seleccionada."
+msgstr ""
+
+msgid "Corta el rango /24 de cada IP: lo más eficaz contra granjas de bots."
+msgstr ""
+
+msgid "Cortafuegos"
+msgstr ""
+
+msgid "Cortas un abuso puntual sin listas eternas: al acabar el plazo vuelve a entrar solo."
+msgstr ""
+
+msgid "Coste"
+msgstr ""
+
+msgid "Coste de servidor"
+msgstr ""
+
+msgid "Crea tu bot"
+msgstr ""
+
+msgid "Crean cuentas en masa o prueban contraseñas en «Mi cuenta» y en recuperar contraseña."
+msgstr ""
+
+msgid "Cuando el nivel de ataque llega al umbral. Máximo un aviso por hora."
+msgstr ""
+
+msgid "Cuando el piloto automático o el bloqueo automático actúen, verás aquí cada decisión con sus pruebas."
+msgstr ""
+
+msgid "Cuando los rastreadores de IA visiten tu web verás lo que se llevan y lo que te devuelven."
+msgstr ""
+
+msgid "Cuentas"
+msgstr ""
+
+msgid "Cuentas falsas y abuso del acceso"
+msgstr ""
+
+msgid "Cumples el RGPD sin perder seguridad."
+msgstr ""
+
+msgid "Cumples el derecho de supresión."
+msgstr ""
+
+msgid "Cuándo atacan"
+msgstr ""
+
+msgid "Cuánto tiempo se guarda cada dato"
+msgstr ""
+
+msgid "Código %1$d en %2$d ms."
+msgstr ""
+
+msgid "Código de conexión"
+msgstr ""
+
+msgid "Código nuevo generado"
+msgstr ""
+
+msgid "Cómo conectarlo en 2 minutos"
+msgstr ""
+
+msgid "Cómo funciona"
+msgstr ""
+
+msgid "Datos borrados"
+msgstr ""
+
+msgid "Datos de una persona"
+msgstr ""
+
+msgid "Datos personales"
+msgstr ""
+
+msgid "De 23:00 a 8:00 solo se envían los avisos de ataque."
+msgstr ""
+
+msgid "De dónde vienen los bots"
+msgstr ""
+
+msgid "Decides quién se lleva tu contenido y quién te envía visitas."
+msgstr ""
+
+msgid "Decisiones automáticas"
+msgstr ""
+
+#, python-format
+msgid "Decisión de las reglas: %s."
+msgstr ""
+
+msgid "Deja de entrar y de consumir tu servidor al instante. Se deshace con un clic."
+msgstr ""
+
+msgid "Deja la web protegida paso a paso en un minuto."
+msgstr ""
+
+msgid "Dejas constancia legal de tus derechos y presentas tu web a los asistentes de IA."
+msgstr ""
+
+msgid "Demasiados pedidos"
+msgstr ""
+
+msgid "Demuestras tu trabajo sin mover un dedo."
+msgstr ""
+
+msgid "Derechos sobre tu contenido"
+msgstr ""
+
+msgid "Desactiva el piloto automático en esa web"
+msgstr ""
+
+msgid "Desactivada"
+msgstr ""
+
+msgid "Descarga los visitantes de la lista, con todos sus datos, en un CSV para Excel"
+msgstr ""
+
+msgid "Descargar PDF"
+msgstr ""
+
+msgid "Descripción de la web"
+msgstr ""
+
+msgid "Deshace uno o varios bloqueos del piloto automático."
+msgstr ""
+
+msgid "Deshacer decisiones"
+msgstr ""
+
+msgid "Deshacer seleccionadas"
+msgstr ""
+
+msgid "Deshaces decisiones en bloque."
+msgstr ""
+
+msgid "Destinatarios"
+msgstr ""
+
+msgid "Detección de bots coordinados"
+msgstr ""
+
+msgid "Déjalo vacío para usar el generado automáticamente."
+msgstr ""
+
+msgid "Editar web"
+msgstr ""
+
+msgid "El PDF incluye además: ataques por tipo, países de origen, visitantes más peligrosos, bots de IA, tienda y recomendaciones."
+msgstr ""
+
+msgid "El cortafuegos está en modo Protección."
+msgstr ""
+
+msgid "El código actual dejará de funcionar: tendrás que volver a conectar esta web en el panel de la agencia."
+msgstr ""
+
+msgid "El código contiene una clave secreta: las peticiones van firmadas y la clave nunca viaja. Si lo compartiste por error, genera uno nuevo."
+msgstr ""
+
+msgid "El informe sale solo con tu marca."
+msgstr ""
+
+msgid "El ruido de fondo habitual de cualquier web."
+msgstr ""
+
+msgid "Elegir"
+msgstr ""
+
+msgid "Elevado"
+msgstr ""
+
+msgid "Elimina cualquier bloqueo o permiso manual de esa IP."
+msgstr ""
+
+msgid "Elimina cualquier bloqueo o permiso manual."
+msgstr ""
+
+msgid "Elimina el bloqueo o permiso manual de los seleccionados."
+msgstr ""
+
+msgid "Email desechable"
+msgstr ""
+
+msgid "Email desechable (mailinator.com)"
+msgstr ""
+
+msgid "Emails distintos"
+msgstr ""
+
+msgid "Empresa"
+msgstr ""
+
+msgid "En Telegram, abre @BotFather, escribe /newbot y copia el token que te da."
+msgstr ""
+
+msgid "En cuanto ChatGPT, Perplexity o Gemini te citen y alguien haga clic, lo verás aquí."
+msgstr ""
+
+msgid "En directo"
+msgstr ""
+
+msgid "En espera: modo Protección desactivado"
+msgstr ""
+
+msgid "En la pestaña Agencia de esa web."
+msgstr ""
+
+msgid "En la web ahora"
+msgstr ""
+
+msgid "En la web que quieres conectar ve a Bots Lab Pro → Agencia, copia su código de conexión y pégalo aquí."
+msgstr ""
+
+msgid "En listas"
+msgstr ""
+
+msgid "En modo monitor"
+msgstr ""
+
+msgid "Encuentra, exporta o borra todo lo guardado de una IP."
+msgstr ""
+
+msgid "Enviar ahora"
+msgstr ""
+
+msgid "Enviar informe"
+msgstr ""
+
+msgid "Enviar prueba"
+msgstr ""
+
+msgid "Envía ahora el informe PDF a los destinatarios."
+msgstr ""
+
+msgid "Envía ahora su informe PDF a sus destinatarios"
+msgstr ""
+
+msgid "Envía el informe solo cada semana o cada mes, con tu logo, tus colores y el nombre de tu cliente."
+msgstr ""
+
+msgid "Envía un mensaje de prueba a tu chat."
+msgstr ""
+
+msgid "Envíale cualquier mensaje (o añádelo a un grupo de tu equipo)."
+msgstr ""
+
+msgid "Envían reseñas y comentarios automáticos con enlaces o para hundir tus productos."
+msgstr ""
+
+msgid "Envío automático"
+msgstr ""
+
+msgid "Escribe a @userinfobot (o @RawDataBot en grupos) y copia el número de «Id»."
+msgstr ""
+
+msgid "Escribir mi propio llms.txt"
+msgstr ""
+
+msgid "Escritura en base de datos"
+msgstr ""
+
+#, python-format
+msgid "Escritura y borrado de prueba en %s ms."
+msgstr ""
+
+msgid "Escudo antifraude del checkout"
+msgstr ""
+
+msgid "Escáner buscando secretos"
+msgstr ""
+
+msgid "Esta web"
+msgstr ""
+
+msgid "Etiquetas"
+msgstr ""
+
+msgid "Etiquetas «noai» y «noimageai»"
+msgstr ""
+
+msgid "Exporta tus bloqueos para Nginx, Apache, Cloudflare o iptables."
+msgstr ""
+
+msgid "Exporta visitantes en CSV, logs, reglas y un informe listo para cualquier IA."
+msgstr ""
+
+msgid "Exportar (JSON)"
+msgstr ""
+
+msgid "Exportar CSV"
+msgstr ""
+
+msgid "Exportar datos"
+msgstr ""
+
+msgid "Expulsa al visitante ya: invalida su pase y le corta el acceso 30 minutos."
+msgstr ""
+
+msgid "Fallidos"
+msgstr ""
+
+msgid "Filtras por cliente o tipo de web."
+msgstr ""
+
+msgid "Formulario enviado en 1 s"
+msgstr ""
+
+msgid "Fraude en la tienda"
+msgstr ""
+
+msgid "Frenada (429)"
+msgstr ""
+
+msgid "Frenas de golpe las granjas de bots que cambian de IP en cada visita."
+msgstr ""
+
+msgid "Frenas la prueba de tarjetas y los pedidos falsos sin molestar a tus clientes."
+msgstr ""
+
+msgid "Frenas un pico de abuso sin decisiones permanentes."
+msgstr ""
+
+msgid "Fuerza bruta con un script"
+msgstr ""
+
+msgid "Fuerza bruta en el login"
+msgstr ""
+
+msgid "Funciona, con detalles que mejorar"
+msgstr ""
+
+msgid "Genera el informe de seguridad en PDF con tu marca."
+msgstr ""
+
+msgid "Genera un código nuevo e invalida el anterior."
+msgstr ""
+
+msgid "Generar código nuevo"
+msgstr ""
+
+msgid "Generar nuevo"
+msgstr ""
+
+msgid "Gestionas toda tu cartera en minutos."
+msgstr ""
+
+msgid "Gestión de datos"
+msgstr ""
+
+msgid "Googlebot falso"
+msgstr ""
+
+msgid "Googlebot real"
+msgstr ""
+
+msgid "Guardar informes"
+msgstr ""
+
+msgid "Guardar privacidad"
+msgstr ""
+
+msgid "Guía de privacidad de WordPress"
+msgstr ""
+
+msgid "Habla con tu bot"
+msgstr ""
+
+msgid "Han superado al menos una vez el límite de uso normal. Ordenadas de más a menos peligrosas. Selecciona varias para actuar en bloque."
+msgstr ""
+
+msgid "Hay problemas que resolver"
+msgstr ""
+
+msgid "Historial de decisiones del piloto automático"
+msgstr ""
+
+msgid "Historial de la política"
+msgstr ""
+
+msgid "Horas de más actividad"
+msgstr ""
+
+msgid "Horas de silencio"
+msgstr ""
+
+msgid "Horas del día en que más rastrean"
+msgstr ""
+
+msgid "Hostil"
+msgstr ""
+
+msgid "Hostiles"
+msgstr ""
+
+msgid "ID del chat o canal"
+msgstr ""
+
+msgid "IP de los bots que dicen ser buscadores (para confirmar que son quienes dicen ser)."
+msgstr ""
+
+msgid "IP de los visitantes, para conocer su país y proveedor."
+msgstr ""
+
+msgid "IP y nombre de las amenazas bloqueadas, en las alertas."
+msgstr ""
+
+msgid "IP, nombre, país, ruta…"
+msgstr ""
+
+msgid "IPs hostiles"
+msgstr ""
+
+msgid "IPs oficiales"
+msgstr ""
+
+msgid "IPs probando tarjetas"
+msgstr ""
+
+msgid "IPs que actúan juntas"
+msgstr ""
+
+msgid "IPs y rangos"
+msgstr ""
+
+msgid "Identificado como %1$s · riesgo %2$d/100"
+msgstr ""
+
+msgid "Importe"
+msgstr ""
+
+msgid "Incluir bloqueos temporales"
+msgstr ""
+
+msgid "Incluir reglas simples"
+msgstr ""
+
+msgid "Informe PDF"
+msgstr ""
+
+msgid "Informe de seguridad"
+msgstr ""
+
+msgid "Informe enviado a"
+msgstr ""
+
+msgid "Informes PDF con tu marca y alertas en Telegram"
+msgstr ""
+
+msgid "Informes automáticos"
+msgstr ""
+
+msgid "Informes en PDF con tu marca, enviados solos cada semana o cada mes, comparación entre periodos y alertas instantáneas en Telegram cuando algo pasa."
+msgstr ""
+
+msgid "Informes guardados"
+msgstr ""
+
+msgid "Informes y alertas"
+msgstr ""
+
+msgid "Instala Bots Lab Pro en cada web"
+msgstr ""
+
+msgid "Instalada"
+msgstr ""
+
+msgid "Inteligencia de amenazas"
+msgstr ""
+
+msgid "Intentos de fraude frenados"
+msgstr ""
+
+msgid "Investigar y vigilar"
+msgstr ""
+
+msgid "Investigas un grupo sospechoso sin perder ninguno de vista."
+msgstr ""
+
+msgid "La IP con varios pagos fallidos seguidos queda bloqueada."
+msgstr ""
+
+msgid "La IP no está en ninguna lista."
+msgstr ""
+
+msgid "La versión gratuita analiza todos los bots pero solo muestra el detalle de los 20 más peligrosos."
+msgstr ""
+
+msgid "La web aguanta el ataque sin caerse."
+msgstr ""
+
+msgid "La web dejará de aparecer en el panel. Puedes volver a conectarla con su código."
+msgstr ""
+
+msgid "La web rechazó la conexión: el código se ha regenerado o Bots Lab Pro no está activo."
+msgstr ""
+
+msgid "Las 6 tablas de Bots Lab Pro existen."
+msgstr ""
+
+msgid "Las páginas servidas desde caché no pasan por PHP: Bots Lab Pro no las ve ni las filtra. Login, XML-RPC, API, carrito y formularios sí pasan siempre."
+msgstr ""
+
+msgid "Limpia los datos y carga tu base de geolocalización."
+msgstr ""
+
+msgid "Limpias un ataque de decenas de IPs en un solo clic."
+msgstr ""
+
+msgid "Lista actualizada"
+msgstr ""
+
+msgid "Lista blanca: nunca se les aplicará ninguna regla."
+msgstr ""
+
+msgid "Lista de IPs"
+msgstr ""
+
+msgid "Llegan con las cabeceras de Cloudflare o con una base de geolocalización (Ajustes)."
+msgstr ""
+
+msgid "Lo más eficaz contra redes de bots: dejan de volver con otra IP."
+msgstr ""
+
+msgid "Lo más pedido ahora"
+msgstr ""
+
+msgid "Lo que se llevan frente a lo que te devuelven"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "Logo del informe"
+msgstr ""
+
+msgid "Logs analizados"
+msgstr ""
+
+msgid "Los bloquea 24 horas; después vuelven a entrar solos."
+msgstr ""
+
+msgid "Los bots peligrosos se bloquean, frenan o desafían en tiempo real; buscadores y visitas reales siguen entrando."
+msgstr ""
+
+msgid "Los bots se frenan también en las páginas cacheadas, antes de llegar a PHP."
+msgstr ""
+
+msgid "Los clientes con pedidos anteriores y los gestores de la tienda nunca se ven afectados. En modo monitor solo se registra."
+msgstr ""
+
+msgid "Los pone en seguimiento en Control de amenazas."
+msgstr ""
+
+msgid "Límite de pedidos por IP"
+msgstr ""
+
+msgid "Líneas de logs analizados"
+msgstr ""
+
+msgid "Mailinator, 10minutemail, Yopmail y otros buzones de usar y tirar."
+msgstr ""
+
+msgid "Mantienes la base de datos limpia y cumples solicitudes de borrado."
+msgstr ""
+
+msgid "Marca blanca para agencias"
+msgstr ""
+
+msgid "Mensaje de prueba enviado. Revisa Telegram."
+msgstr ""
+
+msgid "Mi Agencia Web"
+msgstr ""
+
+msgid "Mi Agencia Web · soporte@miagencia.com · 600 000 000"
+msgstr ""
+
+msgid "Mi tienda"
+msgstr ""
+
+msgid "Modo monitor: no se bloquea"
+msgstr ""
+
+msgid "Motor de protección"
+msgstr ""
+
+msgid "Motor de reglas"
+msgstr ""
+
+msgid "Mucho más tráfico hostil de lo normal: probablemente un ataque."
+msgstr ""
+
+msgid "Más ataques"
+msgstr ""
+
+msgid "Más tráfico hostil de lo habitual. Conviene vigilar."
+msgstr ""
+
+msgid "Máx. en 1 hora"
+msgstr ""
+
+msgid "Nadie en este momento."
+msgstr ""
+
+msgid "Nadie hace decenas de pedidos en una hora desde la misma conexión."
+msgstr ""
+
+msgid "Navegador real (Chrome)"
+msgstr ""
+
+msgid "Necesita atención"
+msgstr ""
+
+msgid "Necesitan atención"
+msgstr ""
+
+msgid "Ninguna regla actúa: se permite."
+msgstr ""
+
+msgid "Ninguna web con este filtro"
+msgstr ""
+
+msgid "Ninguno: solo se descargan sus listas públicas de IPs."
+msgstr ""
+
+msgid "Ningún intento todavía"
+msgstr ""
+
+msgid "Ningún pago fallido en este periodo."
+msgstr ""
+
+msgid "Nivel de ataque ahora"
+msgstr ""
+
+msgid "No hay grupos de IPs actuando de forma coordinada en este periodo."
+msgstr ""
+
+msgid "No se puede crear el archivo en wp-content/mu-plugins. Dale permisos de escritura o créalo a mano."
+msgstr ""
+
+msgid "Nombre (opcional)"
+msgstr ""
+
+msgid "Nombre de tu marca"
+msgstr ""
+
+msgid "Nombre del cliente"
+msgstr ""
+
+msgid "Nombre y etiquetas"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Nunca bloquea a usuarios conectados ni a las IPs de administradores."
+msgstr ""
+
+msgid "Ocultar Bots Lab Pro en los informes"
+msgstr ""
+
+msgid "Opcional. Desactivada por defecto."
+msgstr ""
+
+msgid "OpenAI y Perplexity publican desde qué IPs rastrean. Un «GPTBot» desde otra IP es un suplantador."
+msgstr ""
+
+msgid "Otro"
+msgstr ""
+
+msgid "PROTECCIÓN"
+msgstr ""
+
+msgid "Pagos fallidos y pruebas de tarjetas"
+msgstr ""
+
+msgid "Panel de agencia"
+msgstr ""
+
+msgid "Panel de agencia para todas tus webs"
+msgstr ""
+
+msgid "Para frenar también las páginas cacheadas, exporta las reglas para tu servidor o Cloudflare (Ajustes → Reglas para el servidor) o activa la protección temprana."
+msgstr ""
+
+msgid "Para proteger esta web frente a bots, ataques y abusos usamos Bots Lab Pro, que registra de cada visita la dirección IP, el navegador (user-agent), la página pedida, la fecha y el resultado. Lo hacemos por interés legítimo en la seguridad de la web (art. 6.1.f del RGPD). El tráfico normal se conserva %1$d días, las amenazas %2$d días y los perfiles de visitante %3$d días."
+msgstr ""
+
+msgid "Paras un scraper o un ataque en curso sin bloquearlo para siempre."
+msgstr ""
+
+msgid "Pega los datos aquí y pulsa «Enviar prueba»."
+msgstr ""
+
+msgid "Perfiles de visitante"
+msgstr ""
+
+msgid "Periodo del informe"
+msgstr ""
+
+msgid "Permite, limita o bloquea cada rastreador de IA o cada uso (entrenamiento, búsqueda, asistentes, datos)."
+msgstr ""
+
+msgid "Permitir seleccionados"
+msgstr ""
+
+msgid "Personas en la web"
+msgstr ""
+
+msgid "Peticiones de ataque"
+msgstr ""
+
+msgid "Peticiones de bots"
+msgstr ""
+
+msgid "Peticiones desde IPs que no son oficiales"
+msgstr ""
+
+msgid "Peticiones frenadas"
+msgstr ""
+
+msgid "Peticiones hostiles"
+msgstr ""
+
+msgid "Peticiones por minuto"
+msgstr ""
+
+msgid "Peticiones registradas"
+msgstr ""
+
+msgid "Peticiones totales"
+msgstr ""
+
+msgid "Pide a las plataformas que lo respetan que no usen tus textos ni tus imágenes para IA."
+msgstr ""
+
+msgid "Pie del informe"
+msgstr ""
+
+msgid "Piloto off"
+msgstr ""
+
+msgid "Piloto on"
+msgstr ""
+
+msgid "Plataforma"
+msgstr ""
+
+msgid "Plugins y tema"
+msgstr ""
+
+msgid "Pon nombre y etiquetas a cada web."
+msgstr ""
+
+msgid "Pone al visitante en la lista blanca: ninguna regla le afecta nunca."
+msgstr ""
+
+msgid "Pone al visitante en seguimiento con tus notas."
+msgstr ""
+
+msgid "Pone en seguimiento a todos los que marques."
+msgstr ""
+
+msgid "Primero las que necesitan atención"
+msgstr ""
+
+msgid "Privacidad guardada"
+msgstr ""
+
+msgid "Privacidad y RGPD"
+msgstr ""
+
+msgid "Probar reglas con tráfico real"
+msgstr ""
+
+msgid "Protección antibots"
+msgstr ""
+
+msgid "Protección avanzada y privacidad"
+msgstr ""
+
+msgid "Protección completa sin conocimientos técnicos."
+msgstr ""
+
+msgid "Protección real, automática y con informes."
+msgstr ""
+
+msgid "Protección temprana"
+msgstr ""
+
+msgid "Protección temprana activada"
+msgstr ""
+
+msgid "Protección temprana desactivada"
+msgstr ""
+
+msgid "Proteger"
+msgstr ""
+
+msgid "Protegidas"
+msgstr ""
+
+msgid "Proveedores de los atacantes"
+msgstr ""
+
+msgid "Prueba cualquier regla contra las visitas reales antes de activarla."
+msgstr ""
+
+msgid "Prueba de tarjetas"
+msgstr ""
+
+msgid "Pruebas de tarjetas, bots en el checkout y pedidos falsos."
+msgstr ""
+
+msgid "Pruebas y compatibilidad"
+msgstr ""
+
+msgid "Pruébalo"
+msgstr ""
+
+msgid "Próximo envío"
+msgstr ""
+
+#, python-format
+msgid "Próximo mantenimiento: %s."
+msgstr ""
+
+msgid "Publica TDMRep (cabecera, meta y /.well-known/tdmrep.json): la reserva de derechos del art. 4 de la Directiva 2019/790."
+msgstr ""
+
+msgid "Publica llms.txt, la reserva TDMRep de la UE y las etiquetas noai."
+msgstr ""
+
+msgid "Publicar /llms.txt"
+msgstr ""
+
+msgid "Puede volver"
+msgstr ""
+
+msgid "Páginas por las que entran"
+msgstr ""
+
+msgid "Pégalo aquí"
+msgstr ""
+
+msgid "Quita al visitante del seguimiento."
+msgstr ""
+
+msgid "Quita una web del panel."
+msgstr ""
+
+msgid "Quitar del panel"
+msgstr ""
+
+msgid "Quitar también de las listas"
+msgstr ""
+
+msgid "Quién ataca ahora"
+msgstr ""
+
+msgid "Quién la hace"
+msgstr ""
+
+msgid "Quiénes somos"
+msgstr ""
+
+msgid "Qué empresas de inteligencia artificial leen tu web, para qué usan tu contenido, cuánto te cuestan y cuántas visitas te devuelven. Decide quién entra, quién va despacio y quién no."
+msgstr ""
+
+msgid "Qué intentan hacer"
+msgstr ""
+
+msgid "Qué obtienes"
+msgstr ""
+
+msgid "Qué te avisamos"
+msgstr ""
+
+msgid "Rangos"
+msgstr ""
+
+msgid "Rechazar emails desechables"
+msgstr ""
+
+msgid "Red completa"
+msgstr ""
+
+#, python-format
+msgid "Red con %d IPs atacantes"
+msgstr ""
+
+msgid "Reglas con condiciones que solo puede evaluar WordPress (riesgo, verificación DNS, comportamiento…)"
+msgstr ""
+
+msgid "Reglas para servidor y CDN"
+msgstr ""
+
+msgid "Reglas para tu servidor o CDN"
+msgstr ""
+
+msgid "Reintentar"
+msgstr ""
+
+msgid "Rellenó el campo invisible"
+msgstr ""
+
+msgid "Repetir pruebas"
+msgstr ""
+
+msgid "Reserva de minería de textos y datos (UE)"
+msgstr ""
+
+msgid "Reseñas"
+msgstr ""
+
+msgid "Respondes a solicitudes de acceso o borrado en un minuto."
+msgstr ""
+
+msgid "Respuesta de la portada"
+msgstr ""
+
+msgid "Resuelve cada amenaza detectada con un botón."
+msgstr ""
+
+msgid "Revisión"
+msgstr ""
+
+msgid "Revisión periódica"
+msgstr ""
+
+msgid "Ruta de exploit"
+msgstr ""
+
+msgid "Sabes exactamente a quién afectaría: cero falsos positivos."
+msgstr ""
+
+msgid "Scraper de precios"
+msgstr ""
+
+msgid "Se aplican antes de cargar WordPress y se deshacen con un clic."
+msgstr ""
+
+msgid "Se bloquearán las redes completas de los visitantes seleccionados. Podría incluir a otros usuarios del mismo proveedor."
+msgstr ""
+
+msgid "Se borra el último bloque de la IP (x.x.x.0). Las IPs de atacantes se conservan para tu seguridad (interés legítimo)."
+msgstr ""
+
+msgid "Se borrarán los registros de los visitantes seleccionados. No se puede deshacer."
+msgstr ""
+
+msgid "Se borrarán todas las peticiones, perfiles y decisiones de esta IP. No se puede deshacer."
+msgstr ""
+
+msgid "Se creará el archivo wp-content/mu-plugins/bot-shield-early.php. Si alguna vez algo va mal, bórralo o añade WPBL_SHIELD_DISABLE en wp-config.php."
+msgstr ""
+
+msgid "Se descarga una vez al día"
+msgstr ""
+
+msgid "Se elimina al desactivar el plugin. Interruptor de emergencia: WPBL_SHIELD_DISABLE."
+msgstr ""
+
+msgid "Se genera solo con tus páginas, artículos recientes y tu política de IA."
+msgstr ""
+
+msgid "Se llevan"
+msgstr ""
+
+msgid "Seguridad web"
+msgstr ""
+
+msgid "Según el user-agent"
+msgstr ""
+
+msgid "Seleccionar todos"
+msgstr ""
+
+msgid "Separadas por comas, para filtrar."
+msgstr ""
+
+msgid "Servidor gastado en bots"
+msgstr ""
+
+msgid "Servidores DNS"
+msgstr ""
+
+msgid "Siempre"
+msgstr ""
+
+msgid "Simulado"
+msgstr ""
+
+msgid "Simulador de peticiones"
+msgstr ""
+
+msgid "Simular"
+msgstr ""
+
+msgid "Sin ataques en este periodo"
+msgstr ""
+
+msgid "Sin conectar"
+msgstr ""
+
+msgid "Sin conexión"
+msgstr ""
+
+msgid "Sin datos de país todavía"
+msgstr ""
+
+msgid "Sin datos de proveedor todavía"
+msgstr ""
+
+msgid "Sin datos personales"
+msgstr ""
+
+msgid "Sin decisiones todavía"
+msgstr ""
+
+msgid "Sin descargar"
+msgstr ""
+
+msgid "Sin logo"
+msgstr ""
+
+msgid "Sin permisos de escritura"
+msgstr ""
+
+msgid "Sin piloto"
+msgstr ""
+
+msgid "Sin regla para todo el grupo"
+msgstr ""
+
+msgid "Sin user-agent"
+msgstr ""
+
+msgid "Sin visitas en los últimos 5 minutos."
+msgstr ""
+
+msgid "Solo actúa en modo Protección y se actualiza sola al cambiar tus listas."
+msgstr ""
+
+msgid "Solo con las alertas de Telegram activas"
+msgstr ""
+
+msgid "Solo registrada"
+msgstr ""
+
+msgid "Solo se lleva"
+msgstr ""
+
+msgid "Solo si conectas la web a un panel de agencia"
+msgstr ""
+
+msgid "Solo si eliges la geolocalización por API"
+msgstr ""
+
+msgid "Solo te envía"
+msgstr ""
+
+msgid "Spam de reseñas y comentarios"
+msgstr ""
+
+msgid "Stock"
+msgstr ""
+
+msgid "Tablas completas"
+msgstr ""
+
+msgid "También desde Herramientas → Exportar / Borrar datos personales de WordPress: Bots Lab Pro localiza sus IPs por sus comentarios y pedidos."
+msgstr ""
+
+msgid "Tareas programadas"
+msgstr ""
+
+msgid "Te avisa por email cuando CPU, memoria, disco o base de datos superan tus umbrales."
+msgstr ""
+
+msgid "Te compensa"
+msgstr ""
+
+msgid "Te enteras antes que tus clientes."
+msgstr ""
+
+msgid "Te enteras en el móvil, estés donde estés."
+msgstr ""
+
+msgid "Te envían"
+msgstr ""
+
+msgid "Terceros que reciben datos"
+msgstr ""
+
+msgid "Texto para tu política de privacidad"
+msgstr ""
+
+msgid "Tienda de Juan"
+msgstr ""
+
+msgid "Todavía no ha llegado nadie desde un asistente de IA"
+msgstr ""
+
+msgid "Todo funciona como debe"
+msgstr ""
+
+msgid "Todos menos amenazas"
+msgstr ""
+
+msgid "Token del bot"
+msgstr ""
+
+msgid "Trampa invisible para bots"
+msgstr ""
+
+msgid "Tráfico hostil y frenado"
+msgstr ""
+
+msgid "Tráfico hostil, últimas 24 horas"
+msgstr ""
+
+msgid "Tráfico normal"
+msgstr ""
+
+msgid "Tu agencia la gestiona sin pedirte contraseñas."
+msgstr ""
+
+msgid "Tu cliente lo tiene en su bandeja en segundos."
+msgstr ""
+
+msgid "Tu lista de vigilancia queda limpia."
+msgstr ""
+
+msgid "Tu nivel de protección sube al momento."
+msgstr ""
+
+msgid "Tu panel siempre ordenado."
+msgstr ""
+
+msgid "Tu web sigue protegida aunque no entres en meses, con un resumen semanal."
+msgstr ""
+
+msgid "Tus datos en Excel o en tu herramienta favorita."
+msgstr ""
+
+msgid "Tus integraciones quedan a salvo de cualquier regla."
+msgstr ""
+
+msgid "Tus servicios, integraciones y socios nunca se bloquean por error."
+msgstr ""
+
+msgid "URL de tu política de licencias (opcional)"
+msgstr ""
+
+msgid "Un bot bloqueado cuesta una fracción de una visita normal."
+msgstr ""
+
+msgid "Un campo oculto que solo rellenan los bots, y un tiempo mínimo para completar el pago."
+msgstr ""
+
+msgid "Un documento profesional para ti o para tus clientes."
+msgstr ""
+
+msgid "Un pequeño must-use plugin lee tu lista de bloqueo compilada (sin consultas a la base de datos) y responde 403 al instante. Un bot bloqueado cuesta una fracción de una visita normal. Las reglas, la política de IA y los límites de la tienda siguen en el cortafuegos normal."
+msgstr ""
+
+msgid "Una vez al día"
+msgstr ""
+
+msgid "User-agent"
+msgstr ""
+
+msgid "Varios separados por comas."
+msgstr ""
+
+msgid "Ver PDF"
+msgstr ""
+
+msgid "Ver campañas"
+msgstr ""
+
+msgid "Ver el detalle de todos los bots"
+msgstr ""
+
+msgid "Verificación con las IPs oficiales"
+msgstr ""
+
+msgid "Versión moderna y rápida."
+msgstr ""
+
+msgid "Verás su estado y podrás activar la protección, el piloto automático o enviar su informe desde este panel."
+msgstr ""
+
+msgid "Ves IP, agente, red, rutas y sesiones de cada uno, y los bloqueas con un clic."
+msgstr ""
+
+msgid "Ves toda su actividad nueva en Control de amenazas y decides con datos."
+msgstr ""
+
+msgid "Vigilada"
+msgstr ""
+
+msgid "Vigilados"
+msgstr ""
+
+msgid "Vigilar seleccionados"
+msgstr ""
+
+msgid "Visitantes legítimos"
+msgstr ""
+
+msgid "Visitas que te envían"
+msgstr ""
+
+msgid "Visitas que te envían las IA"
+msgstr ""
+
+msgid "Vista de ejemplo con datos ficticios."
+msgstr ""
+
+msgid "Vista de ejemplo con datos ficticios. Así lo verás con tus datos reales en Bots Lab Pro."
+msgstr ""
+
+msgid "Vista de ejemplo."
+msgstr ""
+
+msgid "Vista de ejemplo. En Bots Lab Pro las listas se descargan y comprueban cada día."
+msgstr ""
+
+msgid "Vista previa"
+msgstr ""
+
+msgid "Web conectada"
+msgstr ""
+
+msgid "WooCommerce detectado"
+msgstr ""
+
+msgid "acceso y supresión (arts. 15 y 17 del RGPD)"
+msgstr ""
+
+msgid "activado"
+msgstr ""
+
+msgid "adáptalo y añádelo a tu página de privacidad"
+msgstr ""
+
+msgid "anonimización, conservación por tipo de dato y derechos de los usuarios"
+msgstr ""
+
+msgid "anteriores"
+msgstr ""
+
+msgid "antes"
+msgstr ""
+
+msgid "ataques"
+msgstr ""
+
+msgid "auto"
+msgstr ""
+
+msgid "avisos"
+msgstr ""
+
+msgid "avisos instantáneos en tu móvil, sin abrir el email"
+msgstr ""
+
+msgid "aún sin bloquear"
+msgstr ""
+
+msgid "bloquea tu lista negra antes de que WordPress cargue plugins"
+msgstr ""
+
+msgid "bloquear"
+msgstr ""
+
+msgid "bloqueos deshechos"
+msgstr ""
+
+msgid "cada 6 horas"
+msgstr ""
+
+msgid "cada cifra frente a los"
+msgstr ""
+
+msgid "cada petición hostil, clasificada"
+msgstr ""
+
+msgid "campaña coordinada"
+msgstr ""
+
+msgid "campañas coordinadas"
+msgstr ""
+
+msgid "carga temprana, reglas para tu servidor y herramientas RGPD"
+msgstr ""
+
+msgid "cliente premium, tienda"
+msgstr ""
+
+msgid "cobrados"
+msgstr ""
+
+msgid "comprobaciones en"
+msgstr ""
+
+msgid "comprueba cada pieza en directo y simula cualquier petición"
+msgstr ""
+
+msgid "con riesgo"
+msgstr ""
+
+msgid "con tus reglas y listas actuales"
+msgstr ""
+
+msgid "correctas"
+msgstr ""
+
+msgid "críticas"
+msgstr ""
+
+msgid "datacenter"
+msgstr ""
+
+msgid "de PHP"
+msgstr ""
+
+msgid "de los pagos fallan"
+msgstr ""
+
+msgid "de suplantadores"
+msgstr ""
+
+msgid "decide de una vez para cada uso: se aplica a todos sus rastreadores, salvo los que configures uno a uno"
+msgstr ""
+
+msgid "decisiones"
+msgstr ""
+
+msgid "del de la tienda"
+msgstr ""
+
+msgid "del tiempo de PHP"
+msgstr ""
+
+msgid "deshechas"
+msgstr ""
+
+msgid "durante"
+msgstr ""
+
+msgid "ejemplo"
+msgstr ""
+
+msgid "el informe llega solo a quien tú digas"
+msgstr ""
+
+msgid "elige un caso y pulsa «Simular»"
+msgstr ""
+
+msgid "en 30 min"
+msgstr ""
+
+msgid "en 7 días"
+msgstr ""
+
+msgid "en 7 días, todas las webs"
+msgstr ""
+
+msgid "en modo monitor solo se registraría"
+msgstr ""
+
+msgid "en pagos fallidos"
+msgstr ""
+
+msgid "hace"
+msgstr ""
+
+msgid "indefinido"
+msgstr ""
+
+msgid "informativas"
+msgstr ""
+
+msgid "la ficha de tu web para los asistentes de IA"
+msgstr ""
+
+msgid "limitar"
+msgstr ""
+
+msgid "llms.txt y señales legales"
+msgstr ""
+
+msgid "min de bloqueo"
+msgstr ""
+
+msgid "modo Protección"
+msgstr ""
+
+msgid "modo monitor: 0 reales"
+msgstr ""
+
+msgid "ninguno peligroso"
+msgstr ""
+
+msgid "no bloquean nada"
+msgstr ""
+
+msgid "no necesitas conocimientos técnicos"
+msgstr ""
+
+msgid "omitidos (buscadores verificados o tu IP)"
+msgstr ""
+
+msgid "pagos fallidos"
+msgstr ""
+
+msgid "para pruebas de tarjetas y pedidos falsos en el propio pago"
+msgstr ""
+
+msgid "para tu registro de actividades de tratamiento"
+msgstr ""
+
+msgid "países por peticiones hostiles"
+msgstr ""
+
+msgid "pedidos con pago fallido en"
+msgstr ""
+
+msgid "pedidos por hora"
+msgstr ""
+
+msgid "pega este código en el panel de tu agencia (Bots Lab Pro → Agencia → Conectar una web)"
+msgstr ""
+
+msgid "peligrosos"
+msgstr ""
+
+msgid "personas"
+msgstr ""
+
+msgid "personas que llegan desde ChatGPT, Perplexity, Gemini, Copilot…"
+msgstr ""
+
+msgid "pet."
+msgstr ""
+
+msgid "pet./min"
+msgstr ""
+
+msgid "peticiones 7 d"
+msgstr ""
+
+msgid "peticiones automáticas por país"
+msgstr ""
+
+msgid "peticiones de sus rastreadores y visitas que llegan desde sus asistentes"
+msgstr ""
+
+msgid "peticiones hostiles."
+msgstr ""
+
+msgid "peticiones hostiles; lo normal en 15 minutos es"
+msgstr ""
+
+msgid "peticiones por minuto; el resto recibe «vuelve más tarde» (429). Cada rastreador puede tener su propio límite en su ficha."
+msgstr ""
+
+msgid "protección"
+msgstr ""
+
+msgid "protegidas"
+msgstr ""
+
+msgid "qué bloqueó, cuándo, por qué y con qué pruebas"
+msgstr ""
+
+msgid "qué está pasando, de dónde viene y cómo evoluciona"
+msgstr ""
+
+msgid "qué haría Bots Lab Pro con una visita, sin enviarla"
+msgstr ""
+
+msgid "qué se cambió, cuándo y quién"
+msgstr ""
+
+msgid "rangos"
+msgstr ""
+
+msgid "red multisitio detectada: sus webs aparecen solas"
+msgstr ""
+
+msgid "redes (ASN) con más IPs hostiles"
+msgstr ""
+
+msgid "registros eliminados."
+msgstr ""
+
+msgid "robots.txt dinámico"
+msgstr ""
+
+msgid "rutas"
+msgstr ""
+
+msgid "segundos mínimos"
+msgstr ""
+
+msgid "seleccionadas"
+msgstr ""
+
+msgid "seleccionados"
+msgstr ""
+
+msgid "señales legales que leen las empresas de IA"
+msgstr ""
+
+msgid "sin conexión"
+msgstr ""
+
+msgid "solo en WordPress"
+msgstr ""
+
+msgid "suplantadores"
+msgstr ""
+
+msgid "tu lista negra y tus reglas simples, listas para Nginx, Apache o Cloudflare"
+msgstr ""
+
+msgid "tu logo, tus colores y el nombre de tu cliente"
+msgstr ""
+
+msgid "umbral de riesgo"
+msgstr ""
+
+msgid "user-agents"
+msgstr ""
+
+msgid "v"
+msgstr ""
+
+msgid "visita cada"
+msgstr ""
+
+msgid "visita por petición de IA"
+msgstr ""
+
+msgid "visitantes actualizados"
+msgstr ""
+
+msgid "visitas de vuelta"
+msgstr ""
+
+msgid "web en el panel"
+msgstr ""
+
+msgid "webs con nivel alto ahora"
+msgstr ""
+
+msgid "webs en el panel"
+msgstr ""
+
+msgid "Último"
+msgstr ""
+
+msgid "Último contacto del panel"
+msgstr ""
+
+msgid "Último mensaje"
+msgstr ""
+
+msgid "Últimos"
+msgstr ""
+
+msgid "Últimos envíos"
+msgstr ""
+
+msgid "últimos 15 minutos · se actualiza solo"
+msgstr ""
+
+msgid "últimos 30 minutos · se actualiza cada 10 segundos"
+msgstr ""
+
+msgid "últimos 5 minutos"
+msgstr ""
+
+msgid "Abuso confirmado: bloqueo temporal"
+msgstr ""
+
+msgid "Algunas se hacen pasar por buscadores"
+msgstr ""
+
+msgid "Aplica el punto de partida y ajusta abajo lo que quieras. Nada cambia hasta que guardes."
+msgstr ""
+
+msgid "Aplica los límites de verdad"
+msgstr ""
+
+msgid "Añade sus IPs a la lista negra: reciben un 403 antes de que se ejecuten tu tema y el resto de plugins."
+msgstr ""
+
+msgid "Bloquea al visitante: su IP entra en la lista negra y recibe un 403 antes de que se ejecuten tu tema y el resto de plugins."
+msgstr ""
+
+msgid "Bloquea tu lista negra antes de que se carguen los plugins normales y el tema."
+msgstr ""
+
+msgid "Bloqueo antes de que se ejecuten tu tema y tus plugins"
+msgstr ""
+
+msgid "Bloqueo directo: cualquier exceso bloquea la IP al momento (salvo clientes con pedidos anteriores)."
+msgstr ""
+
+msgid "Catálogo de rastreadores actualizado cada día"
+msgstr ""
+
+msgid "Clientes con pedidos pagados desde esa conexión: nunca se bloquean, como mucho se frenan un momento."
+msgstr ""
+
+msgid "Comparten un user-agent poco común"
+msgstr ""
+
+msgid "Compradores reales: triple de margen en precios, catálogo, búsquedas y AJAX, doble en carrito y pago. Se reconocen por varias señales (sesión de la tienda, carrito, cabeceras de navegador, JavaScript, desafío superado), nunca solo por JavaScript."
+msgstr ""
+
+msgid "Confianza baja:"
+msgstr ""
+
+msgid "Confianza de la detección"
+msgstr ""
+
+msgid "Configuración rápida"
+msgstr ""
+
+msgid "Conservador"
+msgstr ""
+
+msgid "Coordinación muy probable"
+msgstr ""
+
+msgid "Coordinación probable"
+msgstr ""
+
+msgid "Durante los minutos de la columna «Bloqueo». Los avisos se olvidan tras 24 horas sin excesos."
+msgstr ""
+
+msgid "Empezaron casi a la vez"
+msgstr ""
+
+msgid "Empieza en Monitor: revisa durante unos días quién habría superado los límites y pasa a Proteger cuando estés tranquilo."
+msgstr ""
+
+msgid "Equilibrado"
+msgstr ""
+
+msgid "Estricto"
+msgstr ""
+
+msgid "Está en tu lista de bloqueo: sus próximas visitas se cortarán antes de que se ejecuten tu tema y el resto de plugins."
+msgstr ""
+
+msgid "Guardada en modo Monitor: solo registra lo que haría."
+msgstr ""
+
+msgid "Guardada. Se aplica antes de que se ejecuten el tema y los demás plugins."
+msgstr ""
+
+msgid "La mayor parte de su tráfico son ataques"
+msgstr ""
+
+msgid "La tienda está en Proteger, pero el cortafuegos general sigue en modo Monitor: hasta que lo cambies todo se simula."
+msgstr ""
+
+msgid "Las empresas de IA publican desde qué IPs rastrean. Un «GPTBot» o un «ClaudeBot» desde otra IP es un suplantador."
+msgstr ""
+
+msgid "Las páginas piden una comprobación invisible de navegador; las llamadas de la tienda se frenan más tiempo."
+msgstr ""
+
+msgid "Los límites recomendados para una tienda normal."
+msgstr ""
+
+msgid "Los límites se aplican. Los clientes con pedidos anteriores nunca pasan del primer aviso."
+msgstr ""
+
+msgid "Los rastreadores de IA reparten su trabajo entre decenas o cientos de IPs: un límite por IP casi nunca se alcanzaría. Por eso el contador es conjunto: con 20 pet./min, GPTBot puede hacer 20 peticiones por minuto en total, vengan de una IP o de cincuenta."
+msgstr ""
+
+msgid "Los rastreadores que no publican sus IPs se reconocen solo por su nombre. Bloquéalos o limítalos si no te interesan: un suplantador recibe lo mismo que el original."
+msgstr ""
+
+msgid "Los rastreadores serios (OpenAI, Google, Anthropic, Apple…) lo respetan, pero nada obliga a un bot malicioso a leerlo. Lo que de verdad lo frena es el cortafuegos: las opciones Bloquear y Limitar de esta página se aplican a cada petición, lo respeten o no."
+msgstr ""
+
+msgid "Límites el doble de amplios. Ideal para empezar: solo frena abusos muy claros."
+msgstr ""
+
+msgid "Límites más ajustados y bloqueos más largos, para tiendas muy atacadas."
+msgstr ""
+
+msgid "Modo de la protección de la tienda"
+msgstr ""
+
+msgid "Más margen a los compradores reales"
+msgstr ""
+
+msgid "Pasarelas de pago y webhooks de la lista (Stripe, WooPayments, PayPal, Square, Mollie…): nunca se cuentan."
+msgstr ""
+
+msgid "Piden las mismas URLs poco habituales"
+msgstr ""
+
+msgid "Por qué el límite es por rastreador y no por IP"
+msgstr ""
+
+msgid "Posible coincidencia"
+msgstr ""
+
+msgid "Primer exceso: se frena"
+msgstr ""
+
+msgid "Punto de partida para los límites"
+msgstr ""
+
+msgid "Qué pasa al superar un límite"
+msgstr ""
+
+msgid "Recibe «vuelve más tarde» (429) durante la ventana del límite."
+msgstr ""
+
+msgid "Recomendado para empezar"
+msgstr ""
+
+msgid "Reconocido por el catálogo diario: sigue la política de su uso"
+msgstr ""
+
+msgid "Registra lo que haría sin frenar a nadie"
+msgstr ""
+
+msgid "Reincidencia: desafío"
+msgstr ""
+
+msgid "Respuesta progresiva (recomendado)"
+msgstr ""
+
+msgid "Riesgo alto en la mayoría"
+msgstr ""
+
+msgid "Salen de la misma red"
+msgstr ""
+
+msgid "Se aplica antes de que se ejecuten tu tema y el resto de plugins"
+msgstr ""
+
+msgid "Se aplican antes de que se ejecuten tu tema y el resto de plugins, y se deshacen con un clic."
+msgstr ""
+
+msgid "Se bloqueará esta IP de forma permanente: sus visitas se cortarán antes de que se ejecuten tu tema y el resto de plugins."
+msgstr ""
+
+msgid "Se descarga con las listas oficiales: los rastreadores de IA que aparezcan se reconocen sin esperar a una actualización del plugin."
+msgstr ""
+
+msgid "Sin lista ni DNS, no hay prueba"
+msgstr ""
+
+msgid "Solo comparten red: pueden ser vecinos del mismo proveedor (hosting compartido, operador móvil) y no una campaña"
+msgstr ""
+
+msgid "Total por minuto, sumando todas sus IPs"
+msgstr ""
+
+msgid "Varias IPs coinciden en más de una señal"
+msgstr ""
+
+msgid "Verificación de identidad"
+msgstr ""
+
+msgid "actualizado"
+msgstr ""
+
+msgid "bloquea tu lista negra antes de que se carguen los plugins normales y el tema"
+msgstr ""
+
+msgid "elige cómo actúa la protección de la tienda y un punto de partida para los límites"
+msgstr ""
+
+msgid "estas IPs podrían no tener relación entre sí. Revisa la campaña antes de bloquearla entera."
+msgstr ""
+
+msgid "pet./min en total"
+msgstr ""
+
+msgid "peticiones por minuto en total para cada rastreador, sumando todas sus IPs; el resto recibe «vuelve más tarde» (429). Cada rastreador puede tener su propio límite en su ficha."
+msgstr ""
+
+msgid "por IP. Al superarlo: primero se frena, si repite se desafía y si insiste se bloquea el tiempo indicado."
+msgstr ""
+
+msgid "rastreadores de IA nuevos reconocidos además de los integrados"
+msgstr ""
+
+msgid "robots.txt es una petición, no un bloqueo"
+msgstr ""
+
+msgid "se comprueban igual que Google o Bing: la IP debe resolver a un dominio de su empresa y volver a la misma IP."
+msgstr ""
+
+msgid "Bloquea a quien usa el nombre de un rastreador verificable (GPTBot, ClaudeBot, PerplexityBot, Applebot, CCBot, Amazonbot…) desde una IP que no es oficial o que no supera la comprobación DNS."
+msgstr ""
+
+msgid "Anotado"
+msgstr ""
+
+msgid "Clave de ip-api Pro (opcional)"
+msgstr ""
+
+msgid "Cliente conocido con pagos fallidos"
+msgstr ""
+
+msgid "El checkout clásico siempre incluye esa marca: un pedido sin ella no viene de la página de pago. Algunos checkouts personalizados no la incluyen; revisa el registro antes de rechazar."
+msgstr ""
+
+msgid "Incluye todos los lugares donde Bots Lab Pro guarda esta IP: tablas, registros, colas de avisos y cachés temporales. No incluye los pedidos de WooCommerce ni los comentarios (tienen sus propias herramientas de privacidad) ni los emails o mensajes de Telegram ya enviados."
+msgstr ""
+
+msgid "La IP sigue en la lista de bloqueo por seguridad (interés legítimo)."
+msgstr ""
+
+msgid "La lista temprana no se pudo actualizar"
+msgstr ""
+
+msgid "Pagos fallidos vigilados"
+msgstr ""
+
+msgid "Pedido sin la marca de tiempo del formulario"
+msgstr ""
+
+msgid "Pedido sin pasar por el formulario"
+msgstr ""
+
+msgid "Rechazar en modo Protección"
+msgstr ""
+
+msgid "Se bloquea la IP con varios pagos fallidos seguidos que además muestran el patrón de una prueba de tarjetas (varios titulares o emails, importes muy pequeños, intentos seguidos sin cuenta) o que duplican el límite. Los clientes con pedidos pagados nunca se bloquean: solo se anota."
+msgstr ""
+
+msgid "Se borrará todo lo que Bots Lab Pro guarda de esta IP: peticiones, perfiles, logs analizados, historial de bloqueos, colas de avisos, registro de fraude, vigilancia y cachés temporales. La lista de bloqueo solo se toca si marcas «Quitar también de las listas». No se puede deshacer."
+msgstr ""
+
+msgid "Sin clave, el servicio gratuito de ip-api.com solo funciona por HTTP: las IPs viajan sin cifrar. Con una clave Pro se usa su conexión cifrada (HTTPS). Desactivado por defecto; si no lo necesitas, déjalo en «Local»."
+msgstr ""
+
+msgid "Solo registrar (recomendado)"
+msgstr ""
+
+msgid "seguridad"
+msgstr ""
+
+msgid "Bloqueo directo: cualquier exceso bloquea la IP al momento."
+msgstr ""
+
+msgid "Los límites se aplican. Los clientes con sesión iniciada nunca se cuentan."
+msgstr ""
+
+msgid "Mostrar"
+msgstr ""
+
+msgid "Ocultar"
+msgstr ""
+
+msgid "Se bloquea la IP con varios pagos fallidos que además se hacen como una prueba de tarjetas (importes muy pequeños, intentos con segundos de diferencia, el mismo carrito con datos distintos) o que llegan a muchos más fallos. Los pagos fallidos de clientes con pedidos pagados (por cuenta o email) no cuentan; la IP sola nunca se toma como prueba de que alguien es cliente."
+msgstr ""
+
+msgid "Una compra anterior desde la misma IP solo da algo más de margen, nunca exime: oficinas, universidades, wifis públicas, VPN y operadores móviles comparten una IP entre muchas personas."
+msgstr ""
+
+msgid "Borrar este perfil"
+msgstr ""
+
+msgid "Desde Herramientas → Exportar / Borrar datos personales de WordPress, WP Bots Lab Pro entrega y borra lo vinculado a la persona (controles antifraude de sus pedidos) e indica las IPs de sus pedidos y comentarios con cuántos registros técnicos tienen. Esos registros no se atribuyen ni se borran solos, porque la IP puede ser compartida: revísalos aquí."
+msgstr ""
+
+msgid "Exportar este perfil"
+msgstr ""
+
+msgid "IP probablemente compartida"
+msgstr ""
+
+msgid "Las compras anteriores desde la misma IP no dan margen ni eximen: oficinas, universidades, wifis públicas, VPN y operadores móviles comparten una IP entre muchas personas."
+msgstr ""
+
+msgid "Perfiles de visitante en esta IP"
+msgstr ""
+
+msgid "Se bloquea la IP con varios pagos fallidos que además se hacen como una prueba de tarjetas (importes muy pequeños, intentos con segundos de diferencia, el mismo carrito con datos distintos) o que llegan a muchos más fallos. Solo dejan de contar los de una cuenta de cliente con pedidos pagados; un email conocido solo baja algo el riesgo, porque cualquiera puede escribirlo, y la IP nunca prueba que alguien sea cliente."
+msgstr ""
+
+msgid "Se borrarán este perfil de visitante y sus peticiones. Los demás perfiles de la misma IP no se tocan. No se puede deshacer."
+msgstr ""
+
+msgid "navegadores o dispositivos distintos usan esta IP. Puede ser una oficina, una universidad, una wifi pública, un operador móvil o una VPN: borrar o entregar la IP entera afectaría a otras personas. Usa los perfiles de abajo para actuar solo sobre los de quien lo solicita."
+msgstr ""
+
+msgid "última visita"
+msgstr ""
+
+msgid "Las listas oficiales de IPs de cada empresa se descargan y comprueban cada día en Bots Lab Pro."
+msgstr ""
+
+msgid "IPs actualizadas"
+msgstr ""
+
+msgid "Listas oficiales actualizadas"
+msgstr ""
+
+msgid "Punto de partida aplicado. Revisa los límites y guarda."
+msgstr ""
+
+msgid "Se bloquearán las redes completas de las IPs seleccionadas. Podría incluir a otros usuarios del mismo proveedor."
+msgstr ""
+
+msgid "WooCommerce: prueba de tarjetas"
+msgstr ""
+
+msgid "omitidas (buscadores verificados o tu IP)"
+msgstr ""
+
+msgid "Disponible en el plugin Pro independiente."
+msgstr ""
+
+msgid "La señal opcional usa sessionStorage y envía el indicador webdriver al propio sitio para mejorar el análisis. Actívala solo si dispones de la base legal o consentimiento necesario."
+msgstr ""
+
+msgid "Clave de ip-api para HTTPS"
+msgstr ""
+
+msgid "La API externa requiere una clave de ip-api compatible con HTTPS. Sin clave se utiliza solo la geolocalización local."
+msgstr ""
+
+msgid "En la versión Pro permite reducir escrituras durante una avalancha. Esta versión solo analiza tráfico."
+msgstr ""
+
+msgid "Desactivar el análisis"
+msgstr ""
+
+msgid "Elige Desactivado en el ajuste Modo y guarda los cambios."
+msgstr ""
+
+msgid "Conexión cifrada HTTPS obligatoria."
+msgstr ""
+
+msgid "El servidor debe impedir el acceso web directo a los archivos privados antes de subirlos."
+msgstr ""
+
+msgid "Análisis de tráfico desactivado"
+msgstr ""
+
+msgid "El análisis está desactivado por la configuración del sitio."
+msgstr ""
+
+msgid "La protección activa está disponible únicamente en el plugin Pro independiente."
+msgstr ""
+
+msgid "Configura el análisis de tráfico en siete pasos."
+msgstr ""
+
+msgid "¿Qué quieres registrar?"
+msgstr ""
+
+msgid "Elige qué peticiones se guardan en la base de datos."
+msgstr ""
+
+msgid "¿Cuánto tráfico normal quieres guardar?"
+msgstr ""
+
+msgid "El muestreo reduce el uso de la base de datos."
+msgstr ""
+
+msgid "¿Quieres enriquecer las IP mediante DNS inverso?"
+msgstr ""
+
+msgid "Consulta DNS opcional para identificar redes de centros de datos."
+msgstr ""
+
+msgid "¿Quieres activar la señal JavaScript?"
+msgstr ""
+
+msgid "Actívala solo con la base legal o consentimiento necesario. Usa sessionStorage y envía el indicador webdriver a tu sitio."
+msgstr ""
+
+msgid "¿Cuántos días quieres guardar el tráfico normal?"
+msgstr ""
+
+msgid "Puedes modificar la retención después en Ajustes."
+msgstr ""
+
+msgid "¿Quieres iniciar el análisis?"
+msgstr ""
+
+msgid "La versión gratuita nunca bloquea tráfico."
+msgstr ""
+
+msgid "Activar análisis"
+msgstr ""
+
+msgid "Guardar ajustes de análisis"
+msgstr ""
+
+msgid "No enviar señales JavaScript"
+msgstr ""
+
+msgid "No consultar DNS adicional"
+msgstr ""
+
+msgid "Consulta DNS opcional"
+msgstr ""
+
+msgid "Enviar señal JavaScript"
+msgstr ""
+
+msgid "Bienvenido a Bots Lab Pro"
+msgstr ""
+
+msgid "ANÁLISIS DE TRÁFICO REAL"
+msgstr ""
+
+msgid "Tu análisis acaba de empezar"
+msgstr ""
+
+msgid "El plugin necesita recibir visitas reales antes de ofrecer estadísticas representativas. Los datos no se generan de forma retroactiva."
+msgstr ""
+
+msgid "Recopilación"
+msgstr ""
+
+msgid "Registra las peticiones que llegan a tu web mientras el análisis está activo."
+msgstr ""
+
+msgid "Identificación"
+msgstr ""
+
+msgid "Distingue visitantes, bots y señales de riesgo a medida que llegan."
+msgstr ""
+
+msgid "Resultados"
+msgstr ""
+
+msgid "Consulta los gráficos y perfiles cuando haya suficiente tráfico."
+msgstr ""
+
+msgid "Dale tiempo al análisis"
+msgstr ""
+
+msgid "Vuelve dentro de unas horas. En webs con poco tráfico puede ser necesario esperar más. Puedes cerrar este panel: el análisis continúa en segundo plano si está activo. Esta edición no bloquea visitas."
+msgstr ""
+
+msgid "Entendido, ir al panel"
+msgstr ""
+
+msgid "Opcional: envía IP de visitantes al resolvedor DNS de tu servidor para identificar redes de centros de datos."
+msgstr ""
+
+msgid "Posición del menú de administración"
+msgstr ""
+
+msgid "Estándar: junto a Ajustes (predeterminada)"
+msgstr ""
+
+msgid "Intermedia: después de Comentarios"
+msgstr ""
+
+msgid "Superior: debajo de Escritorio"
+msgstr ""
+
+msgid "Elige la ubicación del acceso al plugin en el menú lateral de WordPress. El cambio se aplica al guardar los ajustes."
+msgstr ""
+
+msgid "Actualizar a Pro"
+msgstr ""
+
+msgid "Bloquea automáticamente las nuevas amenazas y las redes atacantes para mantener tu web protegida sin intervención manual."
+msgstr ""
+
+#: includes/views/shell.php:73
+msgid "Desbloquear protección completa"
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Prueba de detección simulada"
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Tus reglas detectan una petición de sqlmap a /wp-config.php.bak. Esta edición solo monitoriza: la petición se registra como simulada y no se bloquea."
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Ninguna regla activa detectaría una petición de sqlmap a /wp-config.php.bak."
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Actualiza WordPress: algunas funciones necesitan la 6.2 o superior."
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Checkout de bloques: se analizan la velocidad de pedidos y los emails desechables; la trampa invisible es del checkout clásico. Esta edición solo monitoriza, no bloquea."
+msgstr ""
+
+#: includes/class-wpbl-selftest.php
+msgid "Checkout clásico: se analizan todas las señales antifraude. Esta edición solo monitoriza, no bloquea."
+msgstr ""
+
+msgid "Verificación automática de buscadores desactivada"
+msgstr ""
+
+msgid "No se envía ninguna IP al DNS de forma automática. Puedes activarla en Ajustes o verificar un visitante concreto con el botón \"Verificar DNS\"."
+msgstr ""
+
+msgid "IP de los visitantes que dicen ser buscadores, si activas la verificación automática o pulsas \"Verificar DNS\"; también IPs de otros visitantes si se activa el enriquecimiento DNS opcional."
+msgstr ""
+
+msgid "Solo si lo activas o lo pides manualmente"
+msgstr ""
+
+msgid "Verificar buscadores automáticamente (DNS)"
+msgstr ""
+
+msgid "Opcional: consulta en el resolvedor DNS de tu servidor la IP de los visitantes que dicen ser Google, Bing, etc. para detectar falsos buscadores. Desactivado, no se envía ninguna IP para esta comprobación."
+msgstr ""
+
+msgid "¿Quieres verificar automáticamente los buscadores por DNS?"
+msgstr ""
+
+msgid "Consulta en el DNS de tu servidor la IP de quien dice ser Google, Bing, etc. Es opcional y puedes cambiarlo después en Ajustes."
+msgstr ""
+
+msgid "No verificar automáticamente"
+msgstr ""
+
+msgid "Verificar buscadores por DNS"
+msgstr ""
+
+msgid "Consulta su IP en el DNS de tu servidor para comprobar si es quien dice ser (Google, Bing…) y su proveedor."
+msgstr ""
+
+msgid "Consulta la IP de este visitante en el DNS de tu servidor."
+msgstr ""
+
+msgid "El DNS no permitió confirmarlo. No se marca como falso; puedes volver a intentarlo más tarde."
+msgstr ""
+
+msgid "Sin verificar"
+msgstr ""
